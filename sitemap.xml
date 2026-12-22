@@ -5,6 +5,21 @@
     <lastmod>2026-12-22</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/"/>
@@ -18,6 +33,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/"/>
@@ -31,6 +47,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/"/>
@@ -44,6 +61,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/"/>
@@ -57,6 +75,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/"/>
@@ -70,6 +89,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/"/>
@@ -83,6 +103,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/"/>
@@ -96,6 +117,21 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/original-o-copia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/original-ou-reproduction/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi-baski-mi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/original-ou-copia/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/originale-o-stampa/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/original-or-print/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/original-o-copia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi-baski-mi/"/>
@@ -109,6 +145,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/original-o-copia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi-baski-mi/"/>
@@ -122,6 +159,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/original-o-copia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi-baski-mi/"/>
@@ -135,6 +173,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/original-o-copia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi-baski-mi/"/>
@@ -148,6 +187,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/original-o-copia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi-baski-mi/"/>
@@ -161,6 +201,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/original-o-copia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi-baski-mi/"/>
@@ -174,6 +215,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/original-or-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/original-o-copia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi-baski-mi/"/>
@@ -187,6 +229,21 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechnik-bestimmen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/identificar-tecnica/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/identifier-la-technique/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/teknik-bulucu/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/identificar-tecnica/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/riconoscere-la-tecnica/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/medium-finder/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechnik-bestimmen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechnik-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/identificar-tecnica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/identifier-la-technique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/teknik-bulucu/"/>
@@ -200,6 +257,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechnik-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/identificar-tecnica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/identifier-la-technique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/teknik-bulucu/"/>
@@ -213,6 +271,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechnik-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/identificar-tecnica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/identifier-la-technique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/teknik-bulucu/"/>
@@ -226,6 +285,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechnik-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/identificar-tecnica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/identifier-la-technique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/teknik-bulucu/"/>
@@ -239,6 +299,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechnik-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/identificar-tecnica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/identifier-la-technique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/teknik-bulucu/"/>
@@ -252,6 +313,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechnik-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/identificar-tecnica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/identifier-la-technique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/teknik-bulucu/"/>
@@ -265,6 +327,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/medium-finder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechnik-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/identificar-tecnica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/identifier-la-technique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/teknik-bulucu/"/>
@@ -278,6 +341,21 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/"/>
@@ -291,6 +369,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/"/>
@@ -304,6 +383,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/"/>
@@ -317,6 +397,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/"/>
@@ -330,6 +411,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/"/>
@@ -343,6 +425,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/"/>
@@ -356,6 +439,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/"/>
@@ -369,6 +453,21 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/"/>
@@ -382,6 +481,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/"/>
@@ -395,6 +495,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/"/>
@@ -408,6 +509,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/"/>
@@ -421,6 +523,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/"/>
@@ -434,6 +537,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/"/>
@@ -447,6 +551,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/"/>
@@ -460,6 +565,21 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/"/>
@@ -473,6 +593,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/"/>
@@ -486,6 +607,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/"/>
@@ -499,6 +621,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/"/>
@@ -512,6 +635,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/"/>
@@ -525,6 +649,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/"/>
@@ -538,6 +663,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/"/>
@@ -551,6 +677,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oelmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-al-oleo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-huile/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya/"/>
@@ -564,6 +691,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/acrylmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-acrilica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/akrilik-boya/"/>
@@ -577,6 +705,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya/"/>
@@ -590,6 +719,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/guaj/"/>
@@ -603,6 +733,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tempera/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/temple-al-huevo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/tempera-a-l-oeuf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yumurta-temperasi/"/>
@@ -616,6 +747,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/fresko/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/fresco/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/fresque/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/fresk/"/>
@@ -629,6 +761,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/pastell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pastel/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/pastel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/pastel/"/>
@@ -642,6 +775,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tuschmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-a-tinta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-encre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/murekkep-resim/"/>
@@ -655,6 +789,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/oleo-o-acrilico/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/huile-ou-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya-mi-akrilik-mi/"/>
@@ -668,6 +803,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela-o-gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle-ou-gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya-mi-guaj-mi/"/>
@@ -681,6 +817,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/original-o-reproduccion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/orijinal-mi-baski-mi-anlama/"/>
@@ -694,6 +831,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/giclee-y-reproducciones/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/giclee-et-reproductions/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/giclee-ve-reproduksiyon/"/>
@@ -707,6 +845,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/encontrar-la-firma-del-pintor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/signature-du-peintre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/ressam-imzasi-bulma/"/>
@@ -720,6 +859,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/que-antiguedad-tiene-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dater-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-kac-yillik/"/>
@@ -733,6 +873,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/reverso-del-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dos-du-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablonun-arkasi/"/>
@@ -746,6 +887,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/craquelado-grietas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/craquelures/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/craquelure-catlaklar/"/>
@@ -759,6 +901,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/tiene-valor-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/mon-tableau-a-t-il-de-la-valeur/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablom-degerli-mi/"/>
@@ -772,6 +915,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/cuidado-y-limpieza-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/entretenir-et-nettoyer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-bakimi-ve-temizligi/"/>
@@ -785,6 +929,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/como-identificar-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/identifier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-nasil-tanimlanir/"/>
@@ -798,6 +943,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-imagen/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-l-image/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/gorselle-tablo-bulma/"/>
@@ -811,6 +957,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-descripcion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-description/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tarifle-tablo-bulma/"/>
@@ -824,6 +971,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/cuadros-sin-firma/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/tableau-non-signe/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/imzasiz-tablolar/"/>
@@ -837,6 +985,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/revisar-estado-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/constat-d-etat-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-durum-kontrol-listesi/"/>
@@ -850,6 +999,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/fotografiar-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/photographier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-fotografi-cekme/"/>
@@ -863,6 +1013,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/tasacion-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/faire-estimer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/sanat-eseri-ekspertizi/"/>
@@ -876,6 +1027,371 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/procedencia-de-un-cuadro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/provenance-d-un-tableau/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablonun-provenansi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/procedencia-de-um-quadro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/provenienza-di-un-dipinto/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/oelmalerei/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oelmalerei/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-al-oleo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-huile/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/pintura-a-oleo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/pittura-a-olio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/acrylmalerei/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/acrylmalerei/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-acrilica/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-acrylique/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/akrilik-boya/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/pintura-acrilica/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/pittura-acrilica/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/aquarell/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/aquarela/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/acquerello/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/gouache/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/guaj/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/guache/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/guazzo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/tempera/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/temple-al-huevo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/tempera-a-l-oeuf/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yumurta-temperasi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/tempera-a-ovo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/tempera-all-uovo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/fresko/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/fresko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/fresque/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/fresk/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/afresco/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/affresco/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/pastell/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/pastell/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/pastello/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/tuschmalerei/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tuschmalerei/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-a-tinta/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-encre/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/murekkep-resim/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/pintura-a-nanquim/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/pittura-a-inchiostro/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/oleo-o-acrilico/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/huile-ou-acrylique/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya-mi-akrilik-mi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/oleo-ou-acrilica/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/olio-o-acrilico/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela-o-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle-ou-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya-mi-guaj-mi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/tecnicas-de-pintura/aquarela-ou-guache/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/tecniche-pittoriche/acquerello-o-guazzo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/original-o-reproduccion/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/original-ou-reproduction/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/orijinal-mi-baski-mi-anlama/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/original-ou-reproducao/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/originale-o-stampa-come-capire/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/giclee-y-reproducciones/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/giclee-et-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/giclee-ve-reproduksiyon/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/giclee-e-reproducoes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/giclee-e-riproduzioni/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/encontrar-la-firma-del-pintor/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/signature-du-peintre/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/ressam-imzasi-bulma/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/encontrar-a-assinatura-do-pintor/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/firma-del-pittore/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/que-antiguedad-tiene-mi-cuadro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dater-un-tableau/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-kac-yillik/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/qual-a-idade-do-meu-quadro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/quanti-anni-ha-un-quadro/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/reverso-del-cuadro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dos-du-tableau/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablonun-arkasi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/verso-do-quadro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/retro-del-quadro/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/craquelado-grietas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/craquelures/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/craquelure-catlaklar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/craquele-rachaduras/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/craquelure-crettature/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/tiene-valor-mi-cuadro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/mon-tableau-a-t-il-de-la-valeur/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablom-degerli-mi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/meu-quadro-tem-valor/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/il-mio-quadro-ha-valore/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/cuidado-y-limpieza-de-cuadros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/entretenir-et-nettoyer-un-tableau/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-bakimi-ve-temizligi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/e-original/cuidados-e-limpeza-de-quadros/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/e-originale/cura-e-pulizia-dei-dipinti/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/como-identificar-un-cuadro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/identifier-un-tableau/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-nasil-tanimlanir/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/como-identificar-um-quadro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/come-riconoscere-un-quadro/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-imagen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-l-image/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/gorselle-tablo-bulma/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/encontrar-quadro-por-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/trovare-un-quadro-da-immagine/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-descripcion/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-description/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tarifle-tablo-bulma/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/encontrar-quadro-por-descricao/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/trovare-un-quadro-dalla-descrizione/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/cuadros-sin-firma/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/tableau-non-signe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/imzasiz-tablolar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/quadros-sem-assinatura/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/quadri-non-firmati/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/revisar-estado-de-un-cuadro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/constat-d-etat-d-un-tableau/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-durum-kontrol-listesi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/checklist-estado-de-conservacao/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/stato-di-conservazione-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/fotografiar-cuadros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/photographier-un-tableau/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-fotografi-cekme/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/fotografar-quadros/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/fotografare-un-dipinto/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/tasacion-de-cuadros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/faire-estimer-un-tableau/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/sanat-eseri-ekspertizi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://paintingidentifier.com/pt/guias/avaliacao-de-quadros/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://paintingidentifier.com/it/guide/stima-di-un-quadro/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paintingidentifier.com/ja/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+  </url>
+  <url>
+    <loc>https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/procedencia-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/provenance-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablonun-provenansi/"/>
@@ -889,6 +1405,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oelmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-al-oleo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-huile/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya/"/>
@@ -902,6 +1419,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/acrylmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-acrilica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/akrilik-boya/"/>
@@ -915,6 +1433,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya/"/>
@@ -928,6 +1447,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/guaj/"/>
@@ -941,6 +1461,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tempera/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/temple-al-huevo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/tempera-a-l-oeuf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yumurta-temperasi/"/>
@@ -954,6 +1475,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/fresko/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/fresco/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/fresque/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/fresk/"/>
@@ -967,6 +1489,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/pastell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pastel/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/pastel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/pastel/"/>
@@ -980,6 +1503,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tuschmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-a-tinta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-encre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/murekkep-resim/"/>
@@ -993,6 +1517,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/oleo-o-acrilico/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/huile-ou-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya-mi-akrilik-mi/"/>
@@ -1006,6 +1531,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela-o-gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle-ou-gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya-mi-guaj-mi/"/>
@@ -1019,6 +1545,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/original-o-reproduccion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/orijinal-mi-baski-mi-anlama/"/>
@@ -1032,6 +1559,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/giclee-y-reproducciones/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/giclee-et-reproductions/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/giclee-ve-reproduksiyon/"/>
@@ -1045,6 +1573,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/encontrar-la-firma-del-pintor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/signature-du-peintre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/ressam-imzasi-bulma/"/>
@@ -1058,6 +1587,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/que-antiguedad-tiene-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dater-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-kac-yillik/"/>
@@ -1071,6 +1601,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/reverso-del-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dos-du-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablonun-arkasi/"/>
@@ -1084,6 +1615,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/craquelado-grietas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/craquelures/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/craquelure-catlaklar/"/>
@@ -1097,6 +1629,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/tiene-valor-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/mon-tableau-a-t-il-de-la-valeur/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablom-degerli-mi/"/>
@@ -1110,6 +1643,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/cuidado-y-limpieza-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/entretenir-et-nettoyer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-bakimi-ve-temizligi/"/>
@@ -1123,6 +1657,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/como-identificar-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/identifier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-nasil-tanimlanir/"/>
@@ -1136,6 +1671,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-imagen/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-l-image/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/gorselle-tablo-bulma/"/>
@@ -1149,6 +1685,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-descripcion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-description/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tarifle-tablo-bulma/"/>
@@ -1162,6 +1699,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/cuadros-sin-firma/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/tableau-non-signe/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/imzasiz-tablolar/"/>
@@ -1175,6 +1713,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/revisar-estado-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/constat-d-etat-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-durum-kontrol-listesi/"/>
@@ -1188,6 +1727,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/fotografiar-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/photographier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-fotografi-cekme/"/>
@@ -1201,6 +1741,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/tasacion-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/faire-estimer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/sanat-eseri-ekspertizi/"/>
@@ -1214,6 +1755,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/procedencia-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/provenance-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablonun-provenansi/"/>
@@ -1227,6 +1769,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oelmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-al-oleo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-huile/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya/"/>
@@ -1240,6 +1783,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/acrylmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-acrilica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/akrilik-boya/"/>
@@ -1253,6 +1797,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya/"/>
@@ -1266,6 +1811,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/guaj/"/>
@@ -1279,6 +1825,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tempera/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/temple-al-huevo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/tempera-a-l-oeuf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yumurta-temperasi/"/>
@@ -1292,6 +1839,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/fresko/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/fresco/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/fresque/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/fresk/"/>
@@ -1305,6 +1853,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/pastell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pastel/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/pastel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/pastel/"/>
@@ -1318,6 +1867,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tuschmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-a-tinta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-encre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/murekkep-resim/"/>
@@ -1331,6 +1881,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/oleo-o-acrilico/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/huile-ou-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya-mi-akrilik-mi/"/>
@@ -1344,6 +1895,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela-o-gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle-ou-gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya-mi-guaj-mi/"/>
@@ -1357,6 +1909,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/original-o-reproduccion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/orijinal-mi-baski-mi-anlama/"/>
@@ -1370,6 +1923,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/giclee-y-reproducciones/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/giclee-et-reproductions/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/giclee-ve-reproduksiyon/"/>
@@ -1383,6 +1937,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/encontrar-la-firma-del-pintor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/signature-du-peintre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/ressam-imzasi-bulma/"/>
@@ -1396,6 +1951,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/que-antiguedad-tiene-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dater-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-kac-yillik/"/>
@@ -1409,6 +1965,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/reverso-del-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dos-du-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablonun-arkasi/"/>
@@ -1422,6 +1979,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/craquelado-grietas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/craquelures/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/craquelure-catlaklar/"/>
@@ -1435,6 +1993,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/tiene-valor-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/mon-tableau-a-t-il-de-la-valeur/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablom-degerli-mi/"/>
@@ -1448,6 +2007,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/cuidado-y-limpieza-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/entretenir-et-nettoyer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-bakimi-ve-temizligi/"/>
@@ -1461,6 +2021,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/como-identificar-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/identifier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-nasil-tanimlanir/"/>
@@ -1474,6 +2035,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-imagen/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-l-image/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/gorselle-tablo-bulma/"/>
@@ -1487,6 +2049,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-descripcion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-description/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tarifle-tablo-bulma/"/>
@@ -1500,6 +2063,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/cuadros-sin-firma/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/tableau-non-signe/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/imzasiz-tablolar/"/>
@@ -1513,6 +2077,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/revisar-estado-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/constat-d-etat-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-durum-kontrol-listesi/"/>
@@ -1526,6 +2091,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/fotografiar-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/photographier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-fotografi-cekme/"/>
@@ -1539,6 +2105,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/tasacion-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/faire-estimer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/sanat-eseri-ekspertizi/"/>
@@ -1552,6 +2119,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/procedencia-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/provenance-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablonun-provenansi/"/>
@@ -1565,6 +2133,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oelmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-al-oleo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-huile/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya/"/>
@@ -1578,6 +2147,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/acrylmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-acrilica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/akrilik-boya/"/>
@@ -1591,6 +2161,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya/"/>
@@ -1604,6 +2175,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/guaj/"/>
@@ -1617,6 +2189,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tempera/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/temple-al-huevo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/tempera-a-l-oeuf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yumurta-temperasi/"/>
@@ -1630,6 +2203,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/fresko/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/fresco/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/fresque/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/fresk/"/>
@@ -1643,6 +2217,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/pastell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pastel/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/pastel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/pastel/"/>
@@ -1656,6 +2231,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tuschmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-a-tinta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-encre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/murekkep-resim/"/>
@@ -1669,6 +2245,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/oleo-o-acrilico/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/huile-ou-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya-mi-akrilik-mi/"/>
@@ -1682,6 +2259,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela-o-gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle-ou-gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya-mi-guaj-mi/"/>
@@ -1695,6 +2273,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/original-o-reproduccion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/orijinal-mi-baski-mi-anlama/"/>
@@ -1708,6 +2287,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/giclee-y-reproducciones/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/giclee-et-reproductions/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/giclee-ve-reproduksiyon/"/>
@@ -1721,6 +2301,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/encontrar-la-firma-del-pintor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/signature-du-peintre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/ressam-imzasi-bulma/"/>
@@ -1734,6 +2315,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/que-antiguedad-tiene-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dater-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-kac-yillik/"/>
@@ -1747,6 +2329,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/reverso-del-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dos-du-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablonun-arkasi/"/>
@@ -1760,6 +2343,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/craquelado-grietas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/craquelures/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/craquelure-catlaklar/"/>
@@ -1773,6 +2357,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/tiene-valor-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/mon-tableau-a-t-il-de-la-valeur/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablom-degerli-mi/"/>
@@ -1786,6 +2371,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/cuidado-y-limpieza-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/entretenir-et-nettoyer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-bakimi-ve-temizligi/"/>
@@ -1799,6 +2385,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/como-identificar-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/identifier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-nasil-tanimlanir/"/>
@@ -1812,6 +2399,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-imagen/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-l-image/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/gorselle-tablo-bulma/"/>
@@ -1825,6 +2413,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-descripcion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-description/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tarifle-tablo-bulma/"/>
@@ -1838,6 +2427,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/cuadros-sin-firma/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/tableau-non-signe/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/imzasiz-tablolar/"/>
@@ -1851,6 +2441,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/revisar-estado-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/constat-d-etat-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-durum-kontrol-listesi/"/>
@@ -1864,6 +2455,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/fotografiar-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/photographier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-fotografi-cekme/"/>
@@ -1877,6 +2469,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/tasacion-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/faire-estimer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/sanat-eseri-ekspertizi/"/>
@@ -1890,6 +2483,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/procedencia-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/provenance-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablonun-provenansi/"/>
@@ -1903,6 +2497,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oelmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-al-oleo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-huile/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya/"/>
@@ -1916,6 +2511,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/acrylmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-acrilica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/akrilik-boya/"/>
@@ -1929,6 +2525,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya/"/>
@@ -1942,6 +2539,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/guaj/"/>
@@ -1955,6 +2553,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tempera/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/temple-al-huevo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/tempera-a-l-oeuf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yumurta-temperasi/"/>
@@ -1968,6 +2567,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/fresko/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/fresco/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/fresque/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/fresk/"/>
@@ -1981,6 +2581,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/pastell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pastel/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/pastel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/pastel/"/>
@@ -1994,6 +2595,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tuschmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-a-tinta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-encre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/murekkep-resim/"/>
@@ -2007,6 +2609,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/oleo-o-acrilico/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/huile-ou-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya-mi-akrilik-mi/"/>
@@ -2020,6 +2623,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela-o-gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle-ou-gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya-mi-guaj-mi/"/>
@@ -2033,6 +2637,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/original-o-reproduccion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/orijinal-mi-baski-mi-anlama/"/>
@@ -2046,6 +2651,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/giclee-y-reproducciones/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/giclee-et-reproductions/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/giclee-ve-reproduksiyon/"/>
@@ -2059,6 +2665,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/encontrar-la-firma-del-pintor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/signature-du-peintre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/ressam-imzasi-bulma/"/>
@@ -2072,6 +2679,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/que-antiguedad-tiene-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dater-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-kac-yillik/"/>
@@ -2085,6 +2693,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/reverso-del-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dos-du-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablonun-arkasi/"/>
@@ -2098,6 +2707,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/craquelado-grietas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/craquelures/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/craquelure-catlaklar/"/>
@@ -2111,6 +2721,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/tiene-valor-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/mon-tableau-a-t-il-de-la-valeur/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablom-degerli-mi/"/>
@@ -2124,6 +2735,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/cuidado-y-limpieza-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/entretenir-et-nettoyer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-bakimi-ve-temizligi/"/>
@@ -2137,6 +2749,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/como-identificar-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/identifier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-nasil-tanimlanir/"/>
@@ -2150,6 +2763,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-imagen/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-l-image/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/gorselle-tablo-bulma/"/>
@@ -2163,6 +2777,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-descripcion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-description/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tarifle-tablo-bulma/"/>
@@ -2176,6 +2791,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/cuadros-sin-firma/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/tableau-non-signe/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/imzasiz-tablolar/"/>
@@ -2189,6 +2805,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/revisar-estado-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/constat-d-etat-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-durum-kontrol-listesi/"/>
@@ -2202,6 +2819,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/fotografiar-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/photographier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-fotografi-cekme/"/>
@@ -2215,6 +2833,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/tasacion-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/faire-estimer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/sanat-eseri-ekspertizi/"/>
@@ -2228,6 +2847,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/procedencia-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/provenance-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablonun-provenansi/"/>
@@ -2241,6 +2861,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oelmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-al-oleo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-huile/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya/"/>
@@ -2254,6 +2875,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/acrylmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-acrilica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/akrilik-boya/"/>
@@ -2267,6 +2889,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya/"/>
@@ -2280,6 +2903,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/guaj/"/>
@@ -2293,6 +2917,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tempera/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/temple-al-huevo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/tempera-a-l-oeuf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yumurta-temperasi/"/>
@@ -2306,6 +2931,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/fresko/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/fresco/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/fresque/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/fresk/"/>
@@ -2319,6 +2945,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/pastell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pastel/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/pastel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/pastel/"/>
@@ -2332,6 +2959,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tuschmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-a-tinta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-encre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/murekkep-resim/"/>
@@ -2345,6 +2973,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/oleo-o-acrilico/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/huile-ou-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya-mi-akrilik-mi/"/>
@@ -2358,6 +2987,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela-o-gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle-ou-gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya-mi-guaj-mi/"/>
@@ -2371,6 +3001,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/original-o-reproduccion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/orijinal-mi-baski-mi-anlama/"/>
@@ -2384,6 +3015,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/giclee-y-reproducciones/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/giclee-et-reproductions/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/giclee-ve-reproduksiyon/"/>
@@ -2397,6 +3029,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/encontrar-la-firma-del-pintor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/signature-du-peintre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/ressam-imzasi-bulma/"/>
@@ -2410,6 +3043,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/que-antiguedad-tiene-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dater-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-kac-yillik/"/>
@@ -2423,6 +3057,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/reverso-del-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dos-du-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablonun-arkasi/"/>
@@ -2436,6 +3071,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/craquelado-grietas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/craquelures/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/craquelure-catlaklar/"/>
@@ -2449,6 +3085,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/tiene-valor-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/mon-tableau-a-t-il-de-la-valeur/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablom-degerli-mi/"/>
@@ -2462,6 +3099,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/cuidado-y-limpieza-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/entretenir-et-nettoyer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-bakimi-ve-temizligi/"/>
@@ -2475,6 +3113,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/como-identificar-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/identifier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-nasil-tanimlanir/"/>
@@ -2488,6 +3127,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-imagen/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-l-image/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/gorselle-tablo-bulma/"/>
@@ -2501,6 +3141,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-descripcion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-description/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tarifle-tablo-bulma/"/>
@@ -2514,6 +3155,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/cuadros-sin-firma/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/tableau-non-signe/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/imzasiz-tablolar/"/>
@@ -2527,6 +3169,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/revisar-estado-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/constat-d-etat-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-durum-kontrol-listesi/"/>
@@ -2540,6 +3183,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/fotografiar-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/photographier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-fotografi-cekme/"/>
@@ -2553,6 +3197,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/tasacion-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/faire-estimer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/sanat-eseri-ekspertizi/"/>
@@ -2566,6 +3211,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/procedencia-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/provenance-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablonun-provenansi/"/>
@@ -2579,6 +3225,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oelmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-al-oleo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-huile/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya/"/>
@@ -2592,6 +3239,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/acrylic-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/acrylmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-acrilica/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/akrilik-boya/"/>
@@ -2605,6 +3253,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya/"/>
@@ -2618,6 +3267,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/guaj/"/>
@@ -2631,6 +3281,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/tempera/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tempera/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/temple-al-huevo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/tempera-a-l-oeuf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yumurta-temperasi/"/>
@@ -2644,6 +3295,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/fresco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/fresko/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/fresco/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/fresque/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/fresk/"/>
@@ -2657,6 +3309,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/pastel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/pastell/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pastel/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/pastel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/pastel/"/>
@@ -2670,6 +3323,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/ink-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/tuschmalerei/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/pintura-a-tinta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/peinture-a-l-encre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/murekkep-resim/"/>
@@ -2683,6 +3337,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/oil-vs-acrylic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/oel-oder-acryl/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/oleo-o-acrilico/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/huile-ou-acrylique/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/yagli-boya-mi-akrilik-mi/"/>
@@ -2696,6 +3351,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/painting-techniques/watercolor-vs-gouache/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/maltechniken/aquarell-oder-gouache/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/tecnicas-de-pintura/acuarela-o-gouache/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/techniques-de-peinture/aquarelle-ou-gouache/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/resim-teknikleri/suluboya-mi-guaj-mi/"/>
@@ -2709,6 +3365,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/original-vs-print/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/original-oder-kunstdruck/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/original-o-reproduccion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/original-ou-reproduction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/orijinal-mi-baski-mi-anlama/"/>
@@ -2722,6 +3379,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/giclee-and-reproductions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/giclee-und-reproduktionen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/giclee-y-reproducciones/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/giclee-et-reproductions/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/giclee-ve-reproduksiyon/"/>
@@ -2735,6 +3393,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/find-the-artist-signature/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/kuenstlersignatur-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/encontrar-la-firma-del-pintor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/signature-du-peintre/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/ressam-imzasi-bulma/"/>
@@ -2748,6 +3407,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/how-old-is-my-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/que-antiguedad-tiene-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dater-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-kac-yillik/"/>
@@ -2761,6 +3421,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/back-of-the-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/reverso-del-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/dos-du-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablonun-arkasi/"/>
@@ -2774,6 +3435,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/craquelure-cracks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/craquele-risse/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/craquelado-grietas/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/craquelures/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/craquelure-catlaklar/"/>
@@ -2787,6 +3449,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/is-my-painting-valuable/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/tiene-valor-mi-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/mon-tableau-a-t-il-de-la-valeur/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablom-degerli-mi/"/>
@@ -2800,6 +3463,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/is-it-original/painting-care-and-cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/es-original/cuidado-y-limpieza-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/est-ce-un-original/entretenir-et-nettoyer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/orijinal-mi/tablo-bakimi-ve-temizligi/"/>
@@ -2813,6 +3477,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/how-to-identify-a-painting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/como-identificar-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/identifier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-nasil-tanimlanir/"/>
@@ -2826,6 +3491,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-image/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-per-bild-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-imagen/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-l-image/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/gorselle-tablo-bulma/"/>
@@ -2839,6 +3505,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/find-a-painting-by-description/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-nach-beschreibung-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/buscar-un-cuadro-por-descripcion/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/retrouver-un-tableau-par-description/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tarifle-tablo-bulma/"/>
@@ -2852,6 +3519,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/unsigned-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/unsignierte-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/cuadros-sin-firma/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/tableau-non-signe/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/imzasiz-tablolar/"/>
@@ -2865,6 +3533,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-condition-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/zustand-gemaelde-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/revisar-estado-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/constat-d-etat-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-durum-kontrol-listesi/"/>
@@ -2878,6 +3547,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/photographing-paintings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-fotografieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/fotografiar-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/photographier-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablo-fotografi-cekme/"/>
@@ -2891,6 +3561,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/art-appraisal-basics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/gemaelde-schaetzen-lassen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/tasacion-de-cuadros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/faire-estimer-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/sanat-eseri-ekspertizi/"/>
@@ -2904,6 +3575,7 @@
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://paintingidentifier.com/guides/painting-provenance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://paintingidentifier.com/de/ratgeber/provenienz-gemaelde/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paintingidentifier.com/es/guias/procedencia-de-un-cuadro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://paintingidentifier.com/fr/guides/provenance-d-un-tableau/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://paintingidentifier.com/tr/rehber/tablonun-provenansi/"/>

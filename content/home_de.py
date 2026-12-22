@@ -118,7 +118,7 @@ HOME = dict(
             "welche Techniken leicht verwechselt werden und wie Sie prüfen, ohne etwas zu beschädigen."),
         k2=("Ist mein Gemälde ein Original? Prüfungen für zu Hause",
             "Original oder Druck, Giclée oder handgemalt, wie alt es ist, wessen Signatur es trägt und was die "
-            "Rückseite verrät: praktische Prüfungen vor dem Gang zum Experten.",
+            "Rückseite verrät: Prüfungen vor dem Gang zum Experten.",
             "Original oder Druck? Ihr eigenes Gemälde bestimmen",
             "Ein Bild auf dem Dachboden gefunden, geerbt oder auf dem Flohmarkt gekauft? Dann beginnen Sie hier. "
             "Diese Ratgeber führen Sie durch die Spuren auf Vorderseite, Kanten und Rückseite, erklären, was sie "
@@ -133,7 +133,7 @@ HOME = dict(
     ),
     t1=dict(
         title="Original oder Druck? Kostenloser Check mit 8 Fragen",
-        desc=("Ist Ihr Bild handgemalt oder eine Reproduktion? Beantworten Sie 8 Fragen zu Struktur, Rasterpunkten, "
+        desc=("Handgemalt oder Reproduktion? Beantworten Sie 8 Fragen zu Struktur, Rasterpunkten, "
               "Kanten, Nummerierung und Rückseite und sehen Sie das Ergebnis."),
         h1="Original oder Druck? Checkliste mit 8 Fragen",
         intro=("Betrachten Sie das Bild bei gutem Licht, wenn möglich mit Lupe oder dem Zoom Ihres Handys, und "
@@ -211,7 +211,7 @@ HOME = dict(
     ),
     t2=dict(
         title="Maltechnik bestimmen: Öl, Acryl, Aquarell oder Gouache?",
-        desc=("Sie wissen nicht, womit Ihr Bild gemalt ist? Beantworten Sie 5 Fragen zu Malgrund, Glanz, Struktur, "
+        desc=("Womit ist Ihr Bild gemalt? Beantworten Sie 5 Fragen zu Malgrund, Glanz, Struktur, "
               "Farbe und Rissen und finden Sie die wahrscheinlichste Technik."),
         h1="Maltechnik bestimmen: Womit wurde dieses Bild gemalt?",
         intro=("Betrachten Sie das Bild bei Tageslicht und aus flachem Winkel und wählen Sie jeweils die passendste "

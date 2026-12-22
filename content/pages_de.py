@@ -7,7 +7,7 @@ dict(
     key="oil-painting", kind="k1", lang="de", path="/de/maltechniken/oelmalerei/",
     title="Ölmalerei erkennen: Woran man ein Ölgemälde erkennt",
     desc=("Ist es ein Ölgemälde? Glanz, Tiefe, pastoser Auftrag, Risse, Leinwand und Rückseite. Dazu "
-          "Verwechslungen, berühmte Beispiele und typische Fehler bei der Prüfung."),
+          "Verwechslungen, berühmte Beispiele und typische Fehler."),
     h1="Ölmalerei: So erkennen Sie ein Ölgemälde",
     intro=("Ölfarbe ist Pigment, gebunden in einem trocknenden Öl, meist Leinöl, und sie prägt die europäische "
            "Tafelmalerei seit mehr als fünf Jahrhunderten. Ihre langsame Trocknung, die tiefe Farbigkeit und die "
@@ -119,7 +119,7 @@ dict(
     key="watercolor", kind="k1", lang="de", path="/de/maltechniken/aquarell/",
     title="Aquarellmalerei erkennen: Woran man ein Aquarell erkennt",
     desc=("So erkennen Sie ein Aquarell: transparente Lavierungen, durchscheinendes Papier, Ausblühungen und "
-          "weiche Ränder. Unterschiede zu Gouache und Drucken, mit Beispielen."),
+          "weiche Ränder. Abgrenzung zu Gouache und Drucken."),
     h1="Aquarell: So erkennen Sie es",
     intro=("Aquarell ist fein geriebenes Pigment, gebunden mit Gummi arabicum und in transparenten Lavierungen "
            "aufgetragen, fast immer auf Papier. Sein wichtigstes Merkmal: Das Licht im Bild kommt vom Weiß des "
@@ -230,7 +230,7 @@ dict(
     key="tempera", kind="k1", lang="de", path="/de/maltechniken/tempera/",
     title="Eitempera erkennen: Woran man Temperamalerei erkennt",
     desc=("So erkennen Sie Eitempera: matte, leuchtende Farben in feinen Schraffuren auf grundierter Holztafel, "
-          "oft mit Blattgold. Geschichte, Beispiele und Verwechslungen."),
+          "oft mit Blattgold. Geschichte, Beispiele, Verwechslungen."),
     h1="Eitempera: So erkennen Sie sie",
     intro=("Eitempera ist Pigment, gebunden mit Eigelb und mit Wasser verdünnt – die wichtigste Technik der "
            "europäischen Tafelmalerei, bevor sich Öl durchsetzte. Sie trocknet in Sekunden, daher bauten Maler "
@@ -334,7 +334,7 @@ dict(
     key="pastel", kind="k1", lang="de", path="/de/maltechniken/pastell/",
     title="Pastellmalerei erkennen: Soft- und Ölpastell unterscheiden",
     desc=("So erkennen Sie ein Pastell: pudrige, kreideartige Striche reiner Farbe auf getöntem Papier, hinter "
-          "Glas gerahmt. Soft- und Ölpastell, berühmte Künstler, Pflege."),
+          "Glas gerahmt. Soft- und Ölpastell, Künstler, Pflege."),
     h1="Pastell: So erkennen Sie es",
     intro=("Softpastell ist fast reines Pigmentpulver, mit einer winzigen Menge Bindemittel zu Stiften gepresst, "
            "sodass die Farbe als lockerer Staub auf dem Papier liegt. Das macht Pastelle farbstark und bei "
@@ -442,7 +442,7 @@ dict(
     key="oil-vs-acrylic", kind="k1", lang="de", path="/de/maltechniken/oel-oder-acryl/",
     title="Öl oder Acryl? So erkennen Sie den Unterschied",
     desc=("Öl oder Acryl? Vergleichen Sie Glanz, Struktur, Übergänge, Trocknung, Risse, Geruch und Datierung. Mit "
-          "Vergleichstabelle und sicheren Prüfungen für eigene Gemälde."),
+          "Tabelle und sicheren Prüfungen für eigene Bilder."),
     h1="Öl oder Acryl: So unterscheiden Sie die beiden",
     intro=("Fertige Öl- und Acrylbilder können sich verblüffend ähneln, besonders auf modernen Leinwänden. Mehrere "
            "kleine Hinweise zusammen weisen meist in eine Richtung, und das Entstehungsdatum kann die Frage sogar "
@@ -557,7 +557,7 @@ dict(
     key="original-vs-print", kind="k2", lang="de", path="/de/original-oder-druck-erkennen/original-oder-kunstdruck/",
     title="Original oder Druck? So erkennen Sie es bei Ihrem Gemälde",
     desc=("So erkennen Sie, ob ein Bild ein Original oder ein Druck ist: Streiflicht, Rasterpunkte unter der Lupe, "
-          "Kanten, Signatur, Auflagennummer, Rückseite, Sonderfälle."),
+          "Kanten, Signatur, Auflagennummer und Rückseite."),
     h1="Original oder Druck? So prüfen Sie es zu Hause",
     intro=("Die meisten gerahmten Bilder in Wohnungen sind Reproduktionen, und moderner Druck kann sehr überzeugend "
            "sein. Eine Taschenlampe, eine Lupe und zehn Minuten genaues Hinsehen verraten Ihnen meist, was Sie "
@@ -610,8 +610,8 @@ dict(
 dict(
     key="giclee-and-reproductions", kind="k2", lang="de", path="/de/original-oder-druck-erkennen/giclee-und-reproduktionen/",
     title="Was ist ein Giclée? Giclée-Drucke und Reproduktionen erklärt",
-    desc=("Giclée einfach erklärt: ein Tintenstrahldruck auf Papier oder Leinwand. Wie sich Giclées, Öldrucke, "
-          "Leinwandtransfers und überarbeitete Drucke vom Original unterscheiden."),
+    desc=("Giclée erklärt: ein Tintenstrahldruck auf Papier oder Leinwand. Wie sich Giclées, Öldrucke, "
+          "Leinwandtransfers und Co. vom Original unterscheiden."),
     h1="Was ist ein Giclée? Reproduktionen erklärt",
     intro=("Ein Giclée (gesprochen „schi-KLEH“) ist ein hochwertiger Tintenstrahldruck, meist auf Kunstdruckpapier "
            "oder Leinwand. Das Wort klingt edel, bezeichnet aber immer einen Druck, nie ein handgemaltes Bild."),
@@ -662,8 +662,8 @@ dict(
 dict(
     key="find-the-artist-signature", kind="k2", lang="de", path="/de/original-oder-druck-erkennen/kuenstlersignatur-finden/",
     title="Künstlersignatur auf einem Gemälde finden und entziffern",
-    desc=("Wo die Signatur auf einem Gemälde sitzt, wie man Monogramme und lateinische Vermerke liest, nachträglich "
-          "gesetzte oder gedruckte Signaturen erkennt und den Namen recherchiert."),
+    desc=("Wo die Signatur auf einem Gemälde sitzt, wie man Monogramme und Latein liest, nachträgliche oder "
+          "gedruckte Signaturen erkennt und den Namen recherchiert."),
     h1="Künstlersignatur finden und entziffern",
     intro=("Eine Signatur ist oft der erste Hinweis darauf, wer ein Bild gemalt hat, doch sie kann schwer zu finden, "
            "schwer zu lesen und manchmal nachträglich hinzugefügt sein. So suchen Sie sie, entziffern sie und "
@@ -721,7 +721,7 @@ dict(
     key="how-old-is-my-painting", kind="k2", lang="de", path="/de/original-oder-druck-erkennen/wie-alt-ist-mein-gemaelde/",
     title="Wie alt ist mein Gemälde? Hinweise zur Datierung",
     desc=("So datieren Sie ein Gemälde anhand von Leinwand, Keilrahmen, Nägeln, Klammern, Malgrund, Etiketten, "
-          "Pigmenten und Craquelé. Praktische Hinweise und ihre Grenzen."),
+          "Pigmenten und Craquelé. Praktische Hinweise, klare Grenzen."),
     h1="Wie alt ist mein Gemälde? Hinweise zur Datierung",
     intro=("Das Alter eines Gemäldes steckt ebenso in seinen Materialien wie in seinem Stil. Leinwand, Keilrahmen, "
            "Befestigung, Etiketten und sogar die Pigmente begrenzen, wann es entstanden sein kann."),
@@ -777,7 +777,7 @@ dict(
     key="back-of-the-painting", kind="k2", lang="de", path="/de/original-oder-druck-erkennen/rueckseite-des-gemaeldes/",
     title="Rückseite eines Gemäldes: Etiketten, Stempel und Vermerke",
     desc=("Was die Rückseite eines Gemäldes verrät: Galerie- und Ausstellungsetiketten, Auktionsvermerke, "
-          "Leinwandstempel, Aufschriften und Doublierung. Lesen und dokumentieren."),
+          "Stempel, Aufschriften und Doublierung richtig lesen."),
     h1="Die Rückseite eines Gemäldes: Etiketten, Stempel, Vermerke",
     intro=("Die Rückseite eines Gemäldes ist oft aufschlussreicher als die Vorderseite. Etiketten, Stempel, "
            "Kreidezeichen und Aufschriften sammeln sich im Lauf seines Lebens an und können Alter, Besitzer und "
@@ -831,3 +831,635 @@ dict(
           "älteren Gemälden eine übliche Behandlung und deutet meist auf Alter und frühere Restaurierung hin.")],
     related=["painting-provenance", "how-old-is-my-painting", "find-the-artist-signature"],
 ),
+dict(
+    key="craquelure-cracks", kind="k2", lang="de", path="/de/original-oder-druck-erkennen/craquele-risse/",
+    title="Craquelé: Was Risse in einem Gemälde verraten",
+    desc=("Was Craquelé ist, warum Ölgemälde reißen, wie sich Altersrisse von Trocknungsrissen und künstlichem "
+          "Krakelee unterscheiden und wann ein Restaurator hilft."),
+    h1="Craquelé: Die Risse in einem Gemälde lesen",
+    intro=("Craquelé ist das Netz feiner Risse, das sich mit dem Altern eines Gemäldes in Farbe und Firnis bildet. "
+           "Sein Muster kann auf Alter, Materialien und sogar die Herkunft eines Bildes hinweisen, lässt sich aber "
+           "auch fälschen."),
+    facts=[("Ursache", "Bewegung des Bildträgers, Versprödung von Farbe und Firnis"),
+           ("Zeit", "Altersrisse brauchen meist Jahrzehnte"),
+           ("Verwechslungen", "Trocknungsrisse, Krakelierlack, gedruckte Risse"),
+           ("Warnzeichen", "Sich hebende, schüsselnde oder abblätternde Farbe")],
+    body="""<h2>Warum Gemälde reißen</h2>
+<p>Ein Gemälde ist ein Schichtenpaket: Bildträger, Grundierung, Farbe und Firnis. Leinwand und Holz dehnen sich mit Luftfeuchte und Temperatur aus und ziehen sich zusammen, während alte Ölfarbe und Firnis langsam hart und spröde werden. Über die Jahre bricht die Bewegung des Trägers die starren Schichten in ein Netz von Inseln. Diese <b>Altersrisse</b> laufen meist durch alle Schichten bis zur Grundierung, haben scharfe Kanten und bilden recht gleichmäßige Muster.</p>
+<h2>Arten von Rissen</h2>
+<ul>
+<li><b>Altersrisse.</b> Feine, scharfe, flächige Netze. Auf Leinwand bilden sie oft annähernd quadratische oder rechteckige Muster und konzentrische Muster um Spannungspunkte; auf Tafeln folgen sie oft der Holzmaserung.</li>
+<li><b>Trocknungsrisse.</b> Breite Risse mit gerundeten Kanten, die früh entstehen, wenn eine schnell trocknende Schicht über eine langsam trocknende gelegt wurde oder die Farbe zu viel Öl oder Bitumen enthält. Starke Trocknungsrisse sehen aus wie Krokodilhaut und sind typisch für manche Gemälde des 19. Jahrhunderts.</li>
+<li><b>Mechanische Risse.</b> Spiralen oder Sternmuster durch einen Stoß von hinten, Linien entlang der Innenkante der Keilrahmenleisten oder diagonale Risse an zu straff gespannten Ecken.</li>
+<li><b>Firnisrisse.</b> Risse nur in der Firnisschicht, manchmal mit weißlich-trübem Aussehen.</li>
+</ul>
+<p>Forschungen haben gezeigt, dass Craquelé-Muster je nach Material und Aufbau variieren, sodass Spezialisten etwa zwischen italienischen und flämischen Tafeln Unterschiede finden. Das ist ein ergänzender Hinweis für Experten, kein Test für zu Hause.</p>
+<h2>Echt oder gefälscht?</h2>
+<p>Fälscher und Dekorateure ahmen Craquelé seit Langem nach: indem sie Bilder backen, Leinwände über einen Zylinder rollen, zweikomponentige Krakelierlacke auftragen, Risse mit feiner Feder zeichnen oder dunklen Schmutz in ein künstliches Netz reiben. Hinweise, dass Risse nicht echt sind:</p>
+<ol class="checks">
+<li>Risse nur im obersten Firnis, während die Farbe darunter intakt ist.</li>
+<li>Ein zu regelmäßiges oder in sehr unterschiedlichen Bereichen identisches Muster, wie bei einer Krakelee-Lasur.</li>
+<li>Gezeichnete oder gedruckte Risse: Unter der Lupe ist die Oberfläche nicht gebrochen.</li>
+<li>Risse, die den Bildträger ignorieren, etwa keine maserungsfolgenden Risse auf einer „alten“ Tafel.</li>
+<li>Eine Signatur oder Details über den Rissen, was zeigt, dass Farbe erst nach der Rissbildung hinzukam.</li>
+</ol>
+<h2>Gedrucktes Craquelé</h2>
+<p>Viele Reproduktionen von Gemälden Alter Meister werden nach Fotos der Originale gedruckt, sodass das Craquelé des Originals im Bild erscheint. Unter der Lupe bestehen diese „Risse“ aus Druckpunkten, und die Oberfläche ist flach.</p>
+<h2>Wann Risse ein Problem sind</h2>
+<p>Stabiles Craquelé ist normal und wird meist nicht behandelt. Ein Fall für den Restaurator sind Farbe, die <b>schüsselt</b> (die Ränder der Inseln wölben sich auf), sich <b>hebt</b> oder <b>abblättert</b>, lose Schollen im Rahmen oder frische Fehlstellen. Halten Sie das Bild flach und ruhig, berühren Sie die Oberfläche nicht und versuchen Sie nicht, zu kleben oder zu bügeln. Eine stabile Luftfeuchte, idealerweise etwa 40 bis 60 Prozent mit langsamen Schwankungen, verringert weitere Rissbildung.</p>
+<p>Painting Identifier kann ein bekanntes Gemälde erkennen und Ihnen Datum, Technik und Geschichte nennen, sodass Sie wissen, welches Rissbild Sie erwarten können, und Sie können im Chat nachfragen. Um Risse an Ihrem eigenen Bild zu beurteilen, und für Echtheit oder Wert, wenden Sie sich an einen Gemälderestaurator oder qualifizierten Sachverständigen.</p>""",
+    faq=[("Bedeuten Risse, dass ein Gemälde alt ist?",
+          "Echte Altersrisse brauchen meist Jahrzehnte, sie deuten also auf ein gewisses Alter. Risse können aber "
+          "gefälscht, gedruckt oder durch schlechte Materialien verursacht sein; sie sind nur ein Hinweis unter "
+          "vielen."),
+         ("Kann man Risse in einem Gemälde reparieren?",
+          "Stabile Risse lässt man normalerweise, wie sie sind. Ein Restaurator kann sich hebende oder "
+          "abblätternde Farbe festigen und Fehlstellen retuschieren, Risse werden aber meist nicht gefüllt oder "
+          "kaschiert."),
+         ("Was ist Krakelierlack?",
+          "Ein zweikomponentiger Dekorlack, der beim Trocknen reißt und Möbeln, Bastelarbeiten und Reproduktionen "
+          "ein gealtertes Aussehen gibt. Er erzeugt Risse nur in der obersten Schicht."),
+         ("Muss ich mir wegen abblätternder Farbe Sorgen machen?",
+          "Ja. Abblättern heißt, dass sich Farbe löst. Halten Sie das Bild flach, sammeln Sie lose Schollen in "
+          "einem Umschlag und wenden Sie sich zügig an einen Gemälderestaurator.")],
+    related=["how-old-is-my-painting", "painting-condition-checklist", "painting-care-and-cleaning"],
+),
+dict(
+    key="is-my-painting-valuable", kind="k2", lang="de", path="/de/original-oder-druck-erkennen/ist-mein-gemaelde-wertvoll/",
+    title="Ist mein Gemälde wertvoll? Was den Wert eines Bildes bestimmt",
+    desc=("Was ein Gemälde wertvoll macht: Künstler, Echtheit, Zustand, Provenienz, Motiv und Markt. Wie Sie selbst "
+          "recherchieren und wann sich ein Gutachten lohnt."),
+    h1="Ist mein Gemälde wertvoll? Was wirklich zählt",
+    intro=("Die meisten Gemälde in Haushalten haben einen bescheidenen Wert, einige wenige sind sehr viel wert, und "
+           "der Unterschied ist selten auf den ersten Blick zu erkennen. Wer versteht, was den Wert bestimmt, kann "
+           "besser entscheiden, ob sich ein Gutachten lohnt."),
+    facts=[("Wichtigster Faktor", "Wer es gemalt hat und ob sich das belegen lässt"),
+           ("Außerdem wichtig", "Zustand, Provenienz, Motiv, Größe, Technik, Seltenheit"),
+           ("Zuerst", "Druck ausschließen; fotografieren und dokumentieren"),
+           ("Wer bewertet", "Unabhängiger Sachverständiger oder Experte eines Auktionshauses")],
+    body="""<h2>Schritt 1: Ist es überhaupt ein Gemälde?</h2>
+<p>Reproduktionen, Giclées und dekorative Leinwanddrucke haben selten nennenswerten Wiederverkaufswert, wie beeindruckend der Rahmen auch sein mag. Beginnen Sie mit unserer Checkliste Original oder Druck. Ist es handgemalt, lesen Sie weiter.</p>
+<h2>Was den Wert bestimmt</h2>
+<ol class="checks">
+<li><b>Der Künstler.</b> Der mit Abstand wichtigste Faktor. Ein dokumentierter Künstler mit aktivem Auktionsmarkt ist eine Recherche wert; das Werk eines unbekannten Amateurs wird meist als Dekoration bewertet.</li>
+<li><b>Echtheit und Zuschreibung.</b> Ein Gemälde, das als Werk des Künstlers anerkannt ist, ist ein Vielfaches dessen wert, was ein „zugeschrieben“, „Umkreis“ oder „nach“ desselben Künstlers erzielt. Die Aufnahme in ein Werkverzeichnis, die wissenschaftliche Liste aller Werke eines Künstlers, kann entscheidend sein.</li>
+<li><b>Zustand.</b> Risse in der Leinwand, starke Restaurierungen, Übermalungen, abblätternde Farbe oder eine schlecht gereinigte Oberfläche mindern den Wert.</li>
+<li><b>Provenienz.</b> Eine dokumentierte Geschichte von Besitzern, Ausstellungen und Publikationen schafft Vertrauen und Wert. Lücken zwischen 1933 und 1945 müssen geprüft werden.</li>
+<li><b>Motiv und Qualität.</b> Innerhalb des Werks eines Künstlers verkaufen sich manche Motive und Schaffensphasen deutlich besser. Ein Hauptwerk ist mehr wert als eine schnelle Skizze.</li>
+<li><b>Größe und Technik.</b> Ölbilder erzielen meist mehr als Arbeiten auf Papier desselben Künstlers, mit vielen Ausnahmen.</li>
+<li><b>Markt und Mode.</b> Geschmäcker ändern sich, und manche einst beliebte Malschulen erzielen heute weit weniger.</li>
+</ol>
+<h2>Selbst recherchieren</h2>
+<ul>
+<li>Bestimmen Sie den Künstler, wenn möglich: Signatur, Etiketten, Stil und Hilfsmittel wie Painting Identifier, das anhand eines Fotos Künstler, Datum, Technik und Epoche vorschlägt und Rückfragen erlaubt.</li>
+<li>Schlagen Sie den Künstler in Museumssammlungen und Künstlerlexika nach.</li>
+<li>Suchen Sie Auktionsergebnisse vergleichbarer Werke: gleicher Künstler, gleiche Technik, Größe und Motiv. Mehrere Auktionshäuser veröffentlichen frühere Ergebnisse, und Preisdatenbanken sammeln sie, oft gegen Gebühr.</li>
+<li>Sammeln Sie Unterlagen: Quittungen, Briefe, Etiketten, alte Fotos und Familiengeschichte.</li>
+</ul>
+<p>Denken Sie daran, dass Angebotspreise im Internet keine Verkaufspreise sind und ein berühmter Name im Titel eines Angebots nicht bedeutet, dass das Bild von diesem Künstler stammt.</p>
+<h2>Eine fachliche Einschätzung einholen</h2>
+<p>Es gibt zwei übliche Wege:</p>
+<ul>
+<li><b>Experten von Auktionshäusern</b> geben oft kostenlose mündliche Schätzungen, was ein Werk bei einer Auktion erzielen könnte, in der Hoffnung, es für Sie zu verkaufen.</li>
+<li><b>Unabhängige Sachverständige</b> erstellen gegen Honorar ein schriftliches Gutachten für Versicherung, Nachlass, Steuer, Schenkung oder Erbteilung. Achten Sie auf öffentlich bestellte und vereidigte Sachverständige für Gemälde, die etwa über die Industrie- und Handelskammern zu finden sind, oder auf Mitglieder anerkannter Sachverständigenverbände.</li>
+</ul>
+<p>Ein seriöser Sachverständiger berechnet ein Pauschal- oder Stundenhonorar, keinen Prozentsatz des Werts, und sollte nicht anbieten, das begutachtete Werk zu kaufen. Fragen Sie, welche Art von Wert ermittelt wird, denn Versicherungswert und Verkehrswert können weit auseinanderliegen.</p>
+<h2>Anzeichen, die einen genaueren Blick lohnen</h2>
+<p>Bestimmte Merkmale rechtfertigen fachlichen Rat, noch bevor Sie den Künstler kennen: eine gut dokumentierte Provenienz, alte Ausstellungs- oder Händleretiketten, eine geübte Hand, die klar über dekorative Malerei hinausgeht, oder eine Signatur, die einem anerkannten Künstler in Museumssammlungen entspricht.</p>
+<h2>Den Wert bis dahin schützen</h2>
+<ul>
+<li>Das Bild nicht reinigen, firnissen, neu rahmen oder reparieren.</li>
+<li>Keine Etiketten oder Rückwände entfernen.</li>
+<li>Aufrecht lagern, fern von Hitze, Feuchtigkeit und direkter Sonne.</li>
+</ul>
+<p>Painting Identifier erkennt und erklärt Gemälde; es bewertet oder authentifiziert sie nicht. Nutzen Sie das Gelernte, um sich auf das Gespräch mit einem qualifizierten Sachverständigen vorzubereiten.</p>""",
+    faq=[("Kann mir eine App sagen, wie viel mein Gemälde wert ist?",
+          "Keine App kann ein Gemälde anhand eines Fotos zuverlässig bewerten. Painting Identifier erkennt und "
+          "erklärt Gemälde, nennt aber keine Werte. Ein qualifizierter Sachverständiger untersucht das Werk "
+          "persönlich."),
+         ("Was kostet ein Gutachten für ein Gemälde?",
+          "Die Kosten hängen von Land, Sachverständigem und Aufwand ab. Seriöse Sachverständige berechnen ein "
+          "Pauschal- oder Stundenhonorar, nie einen Prozentsatz vom Wert. Auktionshäuser geben oft kostenlose "
+          "Schätzungen."),
+         ("Ist ein altes Gemälde automatisch wertvoll?",
+          "Nein. Alter allein schafft keinen Wert. Viele alte Gemälde unbekannter Künstler erzielen bescheidene "
+          "Summen, während manche neuere Werke weit mehr wert sind."),
+         ("Was bedeutet „zugeschrieben“?",
+          "Es bedeutet, dass ein Experte das Werk wahrscheinlich für eine Arbeit des Künstlers hält, sich aber "
+          "nicht sicher ist. Begriffe wie „Werkstatt“, „Umkreis“ und „nach“ bezeichnen zunehmend lockerere "
+          "Verbindungen.")],
+    related=["art-appraisal-basics", "painting-provenance", "original-vs-print"],
+),
+dict(
+    key="painting-care-and-cleaning", kind="k2", lang="de", path="/de/original-oder-druck-erkennen/gemaelde-pflegen-und-reinigen/",
+    title="Gemälde richtig pflegen und sicher reinigen",
+    desc=("Gemälde zu Hause pflegen: sicher abstauben, richtig aufhängen, Licht, Luftfeuchte, Lagerung. Warum "
+          "Selbstreinigung riskant ist und wann ein Restaurator hilft."),
+    h1="Ein Gemälde pflegen und reinigen",
+    intro=("Die meisten Schäden an Gemälden im Haushalt entstehen durch gut gemeintes Reinigen, falsches Aufhängen "
+           "und schwankende Bedingungen. Ein paar einfache Gewohnheiten schützen ein Bild, und alles, was über "
+           "leichtes Abstauben hinausgeht, gehört in die Hände eines Restaurators."),
+    facts=[("Sicher zu Hause", "Leichtes Abstauben mit weichem, trockenem Pinsel"),
+           ("Luftfeuchte", "Stabil, idealerweise etwa 40 bis 60 Prozent"),
+           ("Meiden", "Direkte Sonne, Heizkörper, Kamine, Bäder, Küchen"),
+           ("Hilfsmittel", "Weicher Pinsel, Nitrilhandschuhe, gepolsterte Unterlage"),
+           ("Zur Reinigung", "Ein qualifizierter Gemälderestaurator")],
+    body="""<h2>Die sichere Routine für zu Hause</h2>
+<ol class="checks">
+<li><b>Vorsichtig abstauben.</b> Alle paar Monate mit einem sauberen, weichen, trockenen Pinsel, etwa einem breiten Hake- oder Make-up-Pinsel, leicht über die Oberfläche streichen. Lassen Sie das ganz, wenn sich irgendwo Farbe hebt oder abblättert.</li>
+<li><b>Keine Tücher verwenden.</b> Staubwedel und Tücher können an erhabener Farbe hängen bleiben und Schollen abreißen.</li>
+<li><b>Mit sauberen Händen oder Nitrilhandschuhen anfassen.</b> Halten Sie den Rahmen, nie die Leinwand, und tragen Sie das Bild mit beiden Händen, die Bildseite zu Ihnen.</li>
+<li><b>Die Aufhängung prüfen.</b> Verwenden Sie zwei kräftige Haken, intakten Draht oder Aufhängeösen und prüfen Sie sie jährlich. Viele Bilder werden beschädigt, wenn alte Schnüre oder Drähte reißen.</li>
+</ol>
+<h2>Warum nicht selbst reinigen?</h2>
+<p>Das Internet ist voller Hausmittel: Seifenwasser, Brot, rohe Kartoffel, Speichel, Zitronensaft, Feuchttücher, Olivenöl. Sie alle können schaden. Wasser kann Leinwand quellen und schrumpfen lassen und Farbe abheben, Gouache und Aquarell anlösen und auf Firnis einen weißen Schleier erzeugen. Lebensmittelreste ziehen Schimmel und Schädlinge an. Haushaltsreiniger können Firnis anlösen oder abnehmen und Lasuren oder spätere Retuschen entfernen, die sich nicht zurückholen lassen. Selbst wenn eine Probeecke gut aussieht, kann der Schaden Wochen später sichtbar werden.</p>
+<p>Was wie Schmutz aussieht, ist oft <b>vergilbter Firnis</b>. Ein Restaurator kann ihn mit getesteten Lösungsmitteln und kontrollierten Methoden gezielt abnehmen und die ursprünglichen Farben freilegen. Das ist Facharbeit, die von den Materialien jedes einzelnen Bildes abhängt.</p>
+<h2>Licht, Wärme und Luftfeuchte</h2>
+<ul>
+<li><b>Licht.</b> Direkte Sonne bleicht Pigmente und Papier aus und erwärmt die Oberfläche. Arbeiten auf Papier sind besonders empfindlich.</li>
+<li><b>Wärme.</b> Hängen Sie Bilder nicht über Heizkörper oder Kamine oder in die Nähe von Heizungsauslässen und heißen Strahlern.</li>
+<li><b>Luftfeuchte.</b> Schnelle Wechsel lassen Leinwand und Holz arbeiten, was Risse und Abblättern verursacht. Bäder, Küchen und feuchte Außenwände sind schlechte Orte. Streben Sie stabile Bedingungen an, etwa 40 bis 60 Prozent relative Luftfeuchte.</li>
+<li><b>Rauch und Fett.</b> Zigarettenrauch, Kerzen und Kochdünste hinterlassen einen klebrigen Film auf Gemälden.</li>
+</ul>
+<h2>Lagerung</h2>
+<ul>
+<li>Lagern Sie Bilder aufrecht auf gepolsterten Klötzen, nicht flach auf dem Boden oder Bildseite an Bildseite gestapelt.</li>
+<li>Trennen Sie sie mit steifem Karton und schützen Sie die Bildseite mit säurefreiem Seidenpapier oder einem Staubtuch, das die Farbe nicht berührt.</li>
+<li>Meiden Sie Dachböden, Keller und Garagen, wo Temperatur und Luftfeuchte stark schwanken.</li>
+<li>Wickeln Sie ein Bild nie lange eng in Plastik, das Feuchtigkeit einschließen kann.</li>
+</ul>
+<h2>Rahmung und Verglasung</h2>
+<p>Rahmen schützen Gemälde ebenso, wie sie sie präsentieren. Achten Sie darauf, dass das Bild auf weicher Polsterung im Falz liegt und mit flexiblen Haltern statt mit in den Keilrahmen geschlagenen Nägeln befestigt ist. Eine Rückwand am Keilrahmen hält Staub ab und federt Stöße auf die Leinwand ab. Arbeiten auf Papier brauchen säurefreie Passepartouts und eine Verglasung, die die Oberfläche nicht berührt.</p>
+<h2>Wann Sie einen Restaurator rufen sollten</h2>
+<p>Wenden Sie sich an einen Gemälderestaurator, wenn Sie abblätternde, schüsselnde oder lose Farbe, Risse, Dellen oder Beulen in der Leinwand, Schimmel, einen weißen Schleier auf dem Firnis, Insektenschäden oder Wasser- oder Brandschäden sehen. Berufsverbände wie der Verband der Restauratoren (VDR) in Deutschland sowie die entsprechenden Verbände in Österreich und der Schweiz bieten Verzeichnisse qualifizierter Restauratoren.</p>
+<p>Painting Identifier kann Ihnen anhand eines Fotos Technik und Datum eines bekannten Gemäldes nennen, was hilft, seine Bedürfnisse zu verstehen, und Sie können Rückfragen zu den Materialien stellen. Für Behandlung, Zustand, Echtheit oder Wert verlassen Sie sich auf einen qualifizierten Restaurator oder Sachverständigen.</p>""",
+    faq=[("Kann ich ein Ölgemälde mit Brot oder einer Kartoffel reinigen?",
+          "Nein. Diese alten Tricks hinterlassen stärkehaltige Rückstände, die Schimmel und Schädlinge anziehen, "
+          "und können die Oberfläche abreiben. Ein weicher, trockener Pinsel ist die einzige sichere Methode für zu "
+          "Hause."),
+         ("Wie entferne ich vergilbten Firnis von einem Gemälde?",
+          "Firnisabnahme ist Sache des Restaurators. Lösungsmittel, die stark genug sind, um Firnis zu entfernen, "
+          "können ohne Ausbildung und Tests auch Farbe, Lasuren und frühere Retuschen abnehmen."),
+         ("Wo sollte ich ein Gemälde nicht aufhängen?",
+          "Meiden Sie direkte Sonne, Plätze über Heizkörpern oder Kaminen, Bäder, Küchen und feuchte Außenwände. "
+          "Stabile, gemäßigte Bedingungen sind am besten.")],
+    related=["painting-condition-checklist", "craquelure-cracks", "oil-painting"],
+),
+dict(
+    key="how-to-identify-a-painting", kind="k3", lang="de", path="/de/ratgeber/gemaelde-bestimmen/",
+    title="Gemälde bestimmen: Schritt-für-Schritt-Anleitung",
+    desc=("So bestimmen Sie ein Gemälde per Foto oder vor Ort: Apps, umgekehrte Bildersuche, Signatur, Technik, "
+          "Etiketten und Museumsdatenbanken, Schritt für Schritt."),
+    h1="Ein Gemälde bestimmen, Schritt für Schritt",
+    intro=("Ob es im Museum hängt, in einem Buch abgebildet ist oder auf Ihrem Dachboden steht: Ein Gemälde lässt "
+           "sich meist bestimmen, wenn man einige Schritte der Reihe nach durchgeht. Beginnen Sie mit den "
+           "schnellsten Prüfungen und gehen Sie nur bei Bedarf zur ausführlichen Recherche über."),
+    facts=[],
+    body="""<h2>1. Ein gutes Foto machen</h2>
+<p>Alles beginnt mit einem klaren Bild. Fotografieren Sie das Gemälde gerade von vorn, bildfüllend, bei gleichmäßigem Tageslicht, ohne Blitz und ohne Spiegelungen. Hängt es hinter Glas, stellen Sie sich leicht schräg, um Reflexe zu vermeiden. Machen Sie dann Nahaufnahmen von Signatur, Aufschriften und Rückseite. Unser Ratgeber zum Fotografieren von Gemälden geht ins Detail.</p>
+<h2>2. Eine Erkennungs-App ausprobieren</h2>
+<p>Painting Identifier ist für diesen Schritt gemacht. Nehmen Sie ein Foto auf oder laden Sie eines hoch, und die App antwortet im Chat mit Künstler, Datum, Technik, Ort, Epoche, heutigem Standort und Geschichte. Bei einem berühmten Werk wie Munchs <b>Der Schrei</b>, Davids <b>Napoleon beim Überschreiten der Alpen</b> oder Bruegels <b>Der Turmbau zu Babel</b> ist das oft schon die ganze Antwort. Danach können Sie nachfragen: was die Symbole bedeuten, warum der Künstler es gemalt hat oder was er sonst geschaffen hat. Bei einem unbekannten Gemälde gibt die Beschreibung von Stil, Epoche und wahrscheinlicher Technik einen Ausgangspunkt.</p>
+<h2>3. Eine umgekehrte Bildersuche starten</h2>
+<p>Suchmaschinen können Ihr Foto mit Bildern im Netz abgleichen. Google Lens, die visuelle Suche von Bing und TinEye arbeiten unterschiedlich, probieren Sie also mehr als eine. Schneiden Sie das Foto auf die bemalte Fläche zu. Ein Treffer auf der Website eines Museums oder in einem Auktionskatalog ist eine starke Spur; ein Treffer in einem Postershop sagt nur, dass die Komposition bekannt ist. Siehe unseren Ratgeber Gemälde per Bild finden.</p>
+<h2>4. Signatur und Aufschriften lesen</h2>
+<p>Suchen Sie in den Ecken und entlang der Ränder, nutzen Sie Streiflicht und fotografieren Sie, was Sie finden. Suchen Sie den Namen zusammen mit „Maler“ und in Schreibvarianten. Unser Ratgeber zur Signatur erklärt Monogramme und lateinische Vermerke wie <b>pinxit</b> und <b>fecit</b>.</p>
+<h2>5. Technik und Bildträger bestimmen</h2>
+<p>Ist es Öl, Acryl, Aquarell, Gouache, Tempera, Pastell oder Tusche? Auf Leinwand, Holz, Papier oder Karton? Die Technik grenzt Zeitraum und Art des Künstlers ein. Probieren Sie unser Tool zur Bestimmung der Maltechnik und die Technik-Ratgeber.</p>
+<h2>6. Die Rückseite untersuchen</h2>
+<p>Etiketten von Galerien, Ausstellungen und Auktionen, Händlerstempel und handschriftliche Notizen können Künstler oder Titel direkt nennen. Fotografieren und notieren Sie alle.</p>
+<h2>7. Prüfen, ob es ein Original ist</h2>
+<p>Gehört Ihnen das Werk, schließen Sie mit Lupe und Streiflicht einen Druck oder eine Reproduktion aus, bevor Sie Zeit in Recherche stecken. Unsere Checkliste Original oder Druck dauert nur wenige Minuten.</p>
+<h2>8. Museums- und Auktionsdatenbanken durchsuchen</h2>
+<p>Viele Museen veröffentlichen ihre Sammlungen online mit Suche nach Künstler, Motiv und Datum, und viele gemeinfreie Abbildungen sind frei zugänglich. Auktionshäuser veröffentlichen frühere Kataloge. Haben Sie einen wahrscheinlichen Künstler, kann ein <b>Werkverzeichnis</b>, die wissenschaftliche Liste aller bekannten Werke eines Künstlers, Ihr Bild oder ein verwandtes zeigen.</p>
+<h2>9. Einen Experten fragen</h2>
+<p>Führt die Spur zu einem bedeutenden Künstler oder brauchen Sie Gewissheit, wenden Sie sich an einen Kurator, den Experten eines Auktionshauses oder einen unabhängigen Sachverständigen. Bringen Sie Fotos, Maße, Notizen zur Rückseite und alle Unterlagen mit.</p>
+<h2>Typische Stolperfallen</h2>
+<ul>
+<li><b>Beim ersten Treffer aufhören.</b> Eine Bildersuche, die dieselbe Komposition findet, zeigt vielleicht ein berühmtes Original, während Sie eine Kopie besitzen.</li>
+<li><b>Allein der Signatur vertrauen.</b> Namen können später hinzugefügt worden sein oder zu einem anderen Künstler gleichen Nachnamens gehören.</li>
+<li><b>Vor dem Bestimmen reinigen.</b> Lassen Sie die Oberfläche in Ruhe; Spuren und Wert können verloren gehen.</li>
+</ul>
+<p>Die Bestimmung dient der Information: Weder die App noch Online-Tools authentifizieren ein Gemälde oder nennen einen Wert. Für diese Fragen wenden Sie sich an einen qualifizierten Sachverständigen oder Restaurator.</p>""",
+    faq=[("Wie kann ich ein Gemälde am schnellsten bestimmen?",
+          "Machen Sie ein klares, gerades Foto und nutzen Sie eine Erkennungs-App wie Painting Identifier; "
+          "bestätigen Sie das Ergebnis dann mit einer umgekehrten Bildersuche und der Sammlungsseite des Museums."),
+         ("Kann ich ein Gemälde ohne Signatur bestimmen?",
+          "Ja. Stil, Motiv, Technik, Etiketten auf der Rückseite und Bildersuchen können zu einer Bestimmung "
+          "führen. Viele berühmte Gemälde sind unsigniert."),
+         ("Verrät mir die Bestimmung, ob meines das Original ist?",
+          "Nein. Die Bestimmung der Komposition sagt, was sie zeigt und wer das Original schuf. Ob Ihres das "
+          "Original, eine Kopie oder ein Druck ist, erfordert eine Untersuchung, bei bedeutenden Werken durch "
+          "einen Experten.")],
+    related=["find-a-painting-by-image", "find-a-painting-by-description", "original-vs-print"],
+),
+dict(
+    key="find-a-painting-by-image", kind="k3", lang="de", path="/de/ratgeber/gemaelde-per-bild-finden/",
+    title="Gemälde per Bild finden: Bildersuche für Kunstwerke",
+    desc=("So finden Sie ein Gemälde anhand eines Fotos: umgekehrte Bildersuche mit Google Lens, Bing und TinEye, "
+          "eine Erkennungs-App, Museumsdatenbanken und Tipps."),
+    h1="Ein Gemälde per Bild finden",
+    intro=("Haben Sie ein Foto eines Gemäldes, finden Sie Titel, Künstler und Standort oft in wenigen Minuten. Der "
+           "Trick besteht darin, Suchwerkzeugen ein sauberes Bild zu geben und ihre Ergebnisse richtig zu lesen."),
+    facts=[],
+    body="""<h2>Das Bild vorbereiten</h2>
+<ul>
+<li><b>Auf das Gemälde zuschneiden.</b> Entfernen Sie Rahmen, Wand und Umgebung. Suchwerkzeuge gleichen das Bild ab, nicht den Raum.</li>
+<li><b>Gerade ausrichten.</b> Korrigieren Sie die Perspektive, sodass das Gemälde ein Rechteck ist und kein Trapez. Die meisten Foto-Apps auf dem Handy können das.</li>
+<li><b>Das Licht korrigieren.</b> Vermeiden Sie Spiegelungen, Blitz und starke Farbstiche. Fotografieren Sie notfalls bei Tageslicht neu.</li>
+<li><b>Details probieren.</b> Findet das ganze Bild nichts, schneiden Sie auf eine markante Figur, ein Gesicht oder ein Gebäude zu und suchen Sie erneut.</li>
+</ul>
+<h2>Eine App zur Gemäldeerkennung nutzen</h2>
+<p>Painting Identifier ist für Gemälde gemacht, nicht für beliebige Bilder. Nehmen Sie ein Foto auf oder laden Sie eines hoch, und die App antwortet im Chat mit Künstler, Datum, Technik, Ort, Epoche, heutigem Standort und Geschichte. Da Sie Rückfragen stellen können, kommen Sie über den Namen hinaus: Fragen Sie, was die Szene darstellt, was die Symbole bedeuten oder welche anderen Fassungen es gibt. Munchs <b>Der Schrei</b> etwa existiert in mehreren gemalten und Pastellfassungen sowie als Lithografie.</p>
+<h2>Die umgekehrte Bildersuche nutzen</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Werkzeug</th><th>Stärken</th></tr></thead>
+<tbody>
+<tr><td>Google Lens</td><td>Sehr großer Index; gut bei berühmten Werken und visuell ähnlichen Bildern</td></tr>
+<tr><td>Bing visuelle Suche</td><td>Anderer Index; findet oft alternative Quellen und Shopseiten</td></tr>
+<tr><td>TinEye</td><td>Findet exakte und nahezu exakte Kopien eines Bildes, mit dem Datum des ersten Auftauchens</td></tr>
+</tbody></table></div>
+<p>Probieren Sie alle drei, denn jedes findet Treffer, die die anderen übersehen. Achten Sie zuerst auf Ergebnisse von Museumswebsites, Wikimedia Commons, Auktionshäusern und wissenschaftlichen Quellen, die meist korrekte Titel, Daten und Maße nennen.</p>
+<h2>Museumssammlungen direkt durchsuchen</h2>
+<p>Große Museen wie das Metropolitan Museum of Art, das Rijksmuseum, die National Gallery in London oder die Staatlichen Kunstsammlungen Dresden haben durchsuchbare Online-Sammlungen, viele mit frei nutzbaren Abbildungen. Vermuten Sie einen Künstler, sehen Sie dort seine Werke durch. Auch Wikidata und Wikimedia Commons erschließen sehr viele gemeinfreie Gemälde nach Künstler und Motiv.</p>
+<h2>Die Ergebnisse sorgfältig lesen</h2>
+<ul>
+<li><b>Gleiches Bild, viele Seiten.</b> Poster- und Druckshops verwenden Museumsabbildungen. Verfolgen Sie die Spur zurück zur Institution, der das Gemälde gehört.</li>
+<li><b>Ähnlich ist nicht gleich.</b> „Visuell ähnliche“ Ergebnisse können andere Gemälde im selben Stil sein. Vergleichen Sie Details: Zahl der Figuren, Position der Gegenstände, Signatur.</li>
+<li><b>Fassungen und Kopien.</b> Viele Künstler malten mehrere Fassungen, und Werkstätten fertigten Repliken. Prüfen Sie Maße und Technik.</li>
+<li><b>Ihr Bild und das berühmte.</b> Passt ein berühmtes Museumsbild zu Ihrem, ist Ihres fast sicher eine Kopie oder Reproduktion. Auch das ist eine nützliche Information.</li>
+</ul>
+<h2>Mehrmals suchen</h2>
+<p>Die Ergebnisse ändern sich mit jedem Ausschnitt. Suchen Sie das ganze Bild, dann die Hauptfigur, dann ein Hintergrunddetail. Ist das Gemälde ein Porträt, kann ein Ausschnitt des Gesichts andere Bildnisse derselben Person finden, was manchmal zum Künstler führt.</p>
+<h2>Wenn nichts passt</h2>
+<p>Viele Gemälde, besonders von weniger bekannten oder regionalen Künstlern, wurden nie online abgebildet. Gehen Sie dann zu Signatur, Rückseite und Technik über und suchen Sie per Beschreibung mit Motiv, Stil und wahrscheinlicher Epoche. Online-Gemeinschaften von Kunsthistorikern und Sammlern helfen ebenfalls, wenn Sie klare Fotos von Vorderseite, Rückseite und Signatur einstellen.</p>
+<p>Denken Sie daran, dass Bestimmen nicht Authentifizieren ist. Deutet Ihre Suche auf einen bedeutenden Künstler, fragen Sie einen qualifizierten Sachverständigen oder den zuständigen Spezialisten, bevor Sie Schlüsse über Echtheit oder Wert ziehen.</p>""",
+    faq=[("Kann Google ein Gemälde anhand eines Fotos erkennen?",
+          "Google Lens findet berühmte Gemälde oft und verweist auf Seiten darüber. Am besten klappt es mit einem "
+          "zugeschnittenen, geraden, spiegelungsfreien Foto, weniger gut bei unbekannten Gemälden."),
+         ("Was, wenn die umgekehrte Bildersuche nichts findet?",
+          "Schneiden Sie auf Details zu, probieren Sie andere Suchmaschinen und eine App zur Gemäldeerkennung. "
+          "Recherchieren Sie dann Signatur, Etiketten auf der Rückseite und Stil und durchsuchen Sie "
+          "Museumssammlungen per Beschreibung."),
+         ("Kann ich ein Gemälde aus einem Screenshot oder Buch finden?",
+          "Ja. Ein Screenshot oder ein gerades Foto einer Buchseite eignet sich gut zur Bestimmung, solange es "
+          "scharf ist und nicht durch Spiegelungen oder die Wölbung der Seite verzerrt wird.")],
+    related=["how-to-identify-a-painting", "find-a-painting-by-description", "photographing-paintings"],
+),
+dict(
+    key="find-a-painting-by-description", kind="k3", lang="de", path="/de/ratgeber/gemaelde-nach-beschreibung-finden/",
+    title="Gemälde nach Beschreibung finden, wenn kein Foto da ist",
+    desc=("So finden Sie ein Gemälde per Beschreibung: Suchbegriffe, die funktionieren, Museumssammlungen, "
+          "Motiv- und Stilbegriffe, Ikonografie und wen Sie fragen."),
+    h1="Ein Gemälde nach Beschreibung finden",
+    intro=("Sie erinnern sich an ein Gemälde, haben aber kein Foto? Eine sorgfältige Beschreibung, die richtigen "
+           "Suchbegriffe und einige spezialisierte Datenbanken führen Sie oft schneller ans Ziel, als Sie denken."),
+    facts=[],
+    body="""<h2>Notieren Sie, woran Sie sich erinnern</h2>
+<p>Schreiben Sie vor der Suche alles auf, was Ihnen einfällt, auch wenn Sie unsicher sind:</p>
+<ul>
+<li><b>Motiv:</b> Wer oder was ist dargestellt, wie viele Figuren, was tun sie?</li>
+<li><b>Umgebung:</b> Landschaft, Innenraum, Meer, Stadt, Nacht oder Tag, Jahreszeit.</li>
+<li><b>Farben und Stimmung:</b> dunkel und dramatisch, blass und dunstig, hell und flächig.</li>
+<li><b>Stil:</b> realistisch, impressionistisch mit sichtbaren Pinselstrichen, sehr detailliert, flach und dekorativ.</li>
+<li><b>Hinweise auf die Zeit:</b> Kleidung, Gebäude, Schiffe, Fahrzeuge.</li>
+<li><b>Zusammenhang:</b> wo Sie es gesehen haben (welches Museum, welche Stadt, welches Buch, welcher Film, welches Plattencover) und ungefähr wann.</li>
+</ul>
+<h2>Suchbegriffe, die funktionieren</h2>
+<p>Suchmaschinen reagieren am besten auf die Begriffe, die Kunsthistoriker verwenden würden. Kombinieren Sie Motiv, Epoche und Stil:</p>
+<ul>
+<li>„Gemälde Frau liest Brief am Fenster niederländisch 17. Jahrhundert“</li>
+<li>„Gemälde Schiffbruch Sturm Romantik 19. Jahrhundert“</li>
+<li>„Gemälde Turm viele Arbeiter biblisch flämisch“ (führt zu Bruegels <b>Turmbau zu Babel</b>)</li>
+<li>„Gemälde Mann auf steigendem Pferd überquert Berge“ (führt zu Davids <b>Napoleon beim Überschreiten der Alpen</b>)</li>
+</ul>
+<p>Nutzen Sie die Bildersuche, um viele Kandidaten schnell zu überfliegen. Fügen Sie jeweils einen Begriff hinzu oder entfernen Sie ihn: „Ölgemälde“, „Museum“, ein Jahrhundert, ein Land oder eine Kunstrichtung.</p>
+<h2>Ikonografische Begriffe nutzen</h2>
+<p>Viele Gemälde zeigen bekannte Geschichten aus Bibel, Mythologie oder Geschichte, und diese haben feste Titel. Eine Frau mit einem Männerkopf auf einer Schale ist <b>Salome</b> oder <b>Judith</b>; ein Engel, der zu einer knienden Frau spricht, ist die <b>Verkündigung</b>; eine Gruppe an einer langen Tafel ist das <b>Abendmahl</b>; Totenschädel, erloschene Kerze und Früchte zusammen bilden ein <b>Vanitas</b>-Stillleben. Die Suche nach dem Bildthema plus einem Jahrhundert grenzt die Treffer stark ein. Das Klassifikationssystem Iconclass, das viele Museen verwenden, erschließt Motive im Detail und hilft beim richtigen Begriff.</p>
+<h2>Museumssammlungen durchsuchen</h2>
+<p>Kennen oder vermuten Sie das Museum, in dem Sie es gesehen haben, durchsuchen Sie seine Online-Sammlung nach Stichwort, Datum und Abteilung. Große Sammlungen wie das Metropolitan Museum of Art, das Rijksmuseum oder die National Gallery in London erlauben die Stichwortsuche in Titeln und Beschreibungen. Wissen Sie nicht, welches Museum, nutzen Sie eine breitere Datenbank wie Wikimedia Commons oder Wikidata, wo Gemälde nach Motiv und dargestellten Gegenständen verschlagwortet sind.</p>
+<h2>Menschen fragen</h2>
+<p>Kunstgeschichtsforen und Online-Gemeinschaften, die sich auf das Bestimmen von Kunstwerken spezialisiert haben, erkennen Gemälde erstaunlich gut nach Beschreibungen. Stellen Sie Ihre vollständige Beschreibung ein, dazu wo und wann Sie es gesehen haben und was Sie schon ausgeschlossen haben. Auch Informationstheken in Museen und Bibliothekare helfen, besonders bei Werken aus der eigenen Sammlung.</p>
+<h2>Wenn Sie einen Kandidaten haben</h2>
+<p>Öffnen Sie die Museumsseite des Gemäldes und vergleichen Sie Details. Finden Sie es ausgestellt, in einem Buch oder auf einem Poster, fotografieren Sie es und nutzen Sie Painting Identifier: Die App nennt Künstler, Datum, Technik, Epoche, heutigen Standort und Geschichte, und Sie können im Chat nachfragen. Die App arbeitet mit einem Foto, sie ist also der nächste Schritt, sobald Ihre Suche per Beschreibung ein Bild gefunden hat.</p>
+<h2>Typische Stolperfallen</h2>
+<ul>
+<li><b>Ähnliche Werke verwechseln.</b> Künstler malten dasselbe Motiv oft mehrmals, und verschiedene Künstler malten dieselben Geschichten.</li>
+<li><b>Erinnerung verschiebt sich.</b> Farben, Größen und Details verändern sich im Gedächtnis. Bleiben Sie bei den Suchbegriffen flexibel.</li>
+<li><b>Film- und Plattencover.</b> Viele Bilder, an die man sich erinnert, sind Ausschnitte von Gemälden auf Covern oder in Filmen; die Suche nach Film oder Album kann zum Gemälde führen.</li>
+</ul>
+<p>Ist das gesuchte Gemälde eines, das Sie oder Ihre Familie besaßen, ziehen Sie alte Fotos, Briefe und Quittungen hinzu. Um Geschichte und Wert eines eigenen Werks zu klären, wenden Sie sich an einen Provenienzforscher oder qualifizierten Sachverständigen.</p>""",
+    faq=[("Wie finde ich ein Gemälde, wenn ich nur noch weiß, wie es aussieht?",
+          "Suchen Sie mit Begriffen zu Motiv, Umgebung, Stil und Epoche zusammen, überfliegen Sie die Ergebnisse "
+          "mit der Bildersuche und durchsuchen Sie Museumssammlungen. Online-Gemeinschaften zur Kunstbestimmung "
+          "helfen ebenfalls."),
+         ("Welche Suchbegriffe eignen sich, um ein Gemälde zu finden?",
+          "Kombinieren Sie, was dargestellt ist (Motiv, Geschichte), wie es aussieht (Stil, Farben), wann es "
+          "wahrscheinlich entstand (Jahrhundert) und wo (Land oder Schule), dazu das Wort „Gemälde“."),
+         ("Kann Painting Identifier ein Gemälde nach Beschreibung finden?",
+          "Die App arbeitet mit einem Foto. Finden Sie zuerst per Beschreibung ein Bild, fotografieren Sie es "
+          "dann oder laden Sie es hoch, um Künstler, Datum, Technik und Geschichte zu erhalten und Rückfragen zu "
+          "stellen.")],
+    related=["find-a-painting-by-image", "how-to-identify-a-painting", "unsigned-paintings"],
+),
+dict(
+    key="unsigned-paintings", kind="k3", lang="de", path="/de/ratgeber/unsignierte-gemaelde/",
+    title="Unsignierte Gemälde: So finden Sie heraus, wer es malte",
+    desc=("So recherchieren Sie ein unsigniertes Gemälde: Stil, Materialien, Etiketten, Bildersuche und "
+          "Zuschreibungen wie zugeschrieben, Werkstatt, Umkreis, nach."),
+    h1="Unsignierte Gemälde: den Künstler bestimmen",
+    intro=("Eine fehlende Signatur ist normal, besonders bei älteren Werken, und bedeutet nicht, dass ein Gemälde "
+           "unbedeutend ist. Zuschreibungen entstehen aus vielen verschiedenen Indizien, und mit dem Sammeln "
+           "können Sie selbst beginnen."),
+    facts=[],
+    body="""<h2>Warum so viele Gemälde unsigniert sind</h2>
+<p>Vor dem 18. Jahrhundert war Signieren keineswegs selbstverständlich. Viele Maler arbeiteten im Auftrag, und der Auftraggeber wusste, wer das Werk geschaffen hatte. Werkstätten fertigten Gemälde gemeinschaftlich, unter dem Namen des Meisters, aber von vielen Händen. Altarbilder, Bildnisse und dekorative Werke trugen oft gar keine Signatur. Auch später ließen Künstler Skizzen, Studien und Werke, die sie für unvollendet hielten, unsigniert. Signaturen können zudem unter dem Rahmen verborgen, bei alten Restaurierungen verloren gegangen oder auf die Rückseite gemalt sein.</p>
+<h2>Zuerst nach einer verborgenen Signatur suchen</h2>
+<ul>
+<li>Untersuchen Sie jede Ecke und die Ränder im Streiflicht.</li>
+<li>Bitten Sie einen Rahmenmacher, den Rahmen abzunehmen, damit Sie den verdeckten Streifen sehen.</li>
+<li>Prüfen Sie Leinwandrückseite, Keilrahmenleisten und Tafel auf Aufschriften.</li>
+<li>Ein Restaurator kann die Oberfläche unter UV- oder Infrarotlicht untersuchen, was manchmal verblasste oder übermalte Aufschriften sichtbar macht.</li>
+</ul>
+<h2>Weitere Indizien sammeln</h2>
+<ol class="checks">
+<li><b>Etiketten und Geschichte.</b> Etiketten von Galerien, Ausstellungen und Auktionen, Familienunterlagen, Quittungen oder alte Versicherungslisten nennen oft den Künstler.</li>
+<li><b>Bildersuche.</b> Starten Sie eine umgekehrte Bildersuche und nutzen Sie Painting Identifier, das anhand eines Fotos Künstler, Datum, Technik und Epoche vorschlägt. Sie können nachfragen, etwa welche Maler in einem ähnlichen Stil arbeiteten.</li>
+<li><b>Materialien.</b> Bildträger, Leinwand, Keilrahmen, Pigmente und Technik ergeben einen Zeitraum und manchmal eine Region.</li>
+<li><b>Motiv.</b> Lokale Landschaften, erkennbare Gebäude oder Dargestellte können auf einen Ort und einen Künstlerkreis hinweisen.</li>
+<li><b>Stil und Malweise.</b> Wie Gesichter, Hände, Laub und Himmel gemalt sind, ist die Grundlage der Kennerschaft, des fachkundigen Vergleichs eines Gemäldes mit dokumentierten Werken.</li>
+</ol>
+<h2>Wie Zuschreibungen formuliert werden</h2>
+<p>Auktionshäuser und Museen verwenden feste Begriffe, um auszudrücken, wie sicher eine Zuschreibung ist. Auch wenn jedes Haus sie in seinem Katalog definiert, gelten allgemein folgende Bedeutungen:</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Katalogformulierung</th><th>Allgemeine Bedeutung</th></tr></thead>
+<tbody>
+<tr><td>Voller Name (z. B. Rembrandt van Rijn)</td><td>Nach Meinung des Experten vom Künstler</td></tr>
+<tr><td>Zugeschrieben</td><td>Wahrscheinlich vom Künstler, aber weniger sicher</td></tr>
+<tr><td>Werkstatt</td><td>Im Atelier des Künstlers entstanden, eventuell unter seiner Aufsicht</td></tr>
+<tr><td>Umkreis</td><td>Von unbekannter Hand aus dem engen Umfeld des Künstlers, zeitgenössisch</td></tr>
+<tr><td>Nachfolge / Art des</td><td>Im Stil des Künstlers, von einem zeitgenössischen oder späteren Maler</td></tr>
+<tr><td>Nach</td><td>Kopie eines bekannten Werks des Künstlers, aus beliebiger Zeit</td></tr>
+</tbody></table></div>
+<p>Die Unterschiede sind für den Wert enorm. Ein Gemälde „nach“ einem Meister kann nur einen kleinen Bruchteil eines Bildes wert sein, das demselben Meister „zugeschrieben“ ist.</p>
+<h2>Realistische Erwartungen</h2>
+<p>Viele unsignierte Gemälde lassen sich einer Epoche, Region oder Schule zuordnen, etwa „Niederländische Schule, 17. Jahrhundert“ oder „Süddeutsch, um 1840“, ohne je einen Namen zu bekommen. Das ist ein legitimes und nützliches Ergebnis. Seien Sie vorsichtig bei jedem, der einem unsignierten Werk schnell einen berühmten Namen gibt, besonders wenn er es auch kaufen oder verkaufen möchte.</p>
+<h2>Wann Sie einen Experten hinzuziehen sollten</h2>
+<p>Deuten Ihre Indizien auf einen bekannten Künstler, wenden Sie sich an einen Spezialisten für diesen Künstler oder diese Epoche, an das Komitee oder den Wissenschaftler, der ein eventuell vorhandenes Werkverzeichnis betreut, oder an ein renommiertes Auktionshaus. Ein unabhängiger Sachverständiger kann das Gemälde bewerten, sobald die Zuschreibung geklärt ist. Painting Identifier bietet eine informative Bestimmung und authentifiziert keine Werke.</p>""",
+    faq=[("Ist ein unsigniertes Gemälde weniger wert?",
+          "Nicht unbedingt. Viele bedeutende Gemälde Alter Meister sind unsigniert. Der Wert hängt von "
+          "Zuschreibung, Qualität, Zustand und Provenienz ab, und eine Signatur ist nur ein Indiz unter vielen."),
+         ("Was bedeutet „Umkreis“ bei einem Gemälde?",
+          "Es bedeutet, dass das Werk von einem nicht identifizierten Künstler derselben Zeit stammt, der eng mit "
+          "dem genannten Künstler verbunden war, aber nicht vom Künstler selbst."),
+         ("Kann eine Signatur unter dem Rahmen versteckt sein?",
+          "Ja. Der Rahmenfalz verdeckt einen Streifen am Rand, und dort verbergen sich manchmal Signaturen. Ein "
+          "Rahmenmacher kann den Rahmen sicher abnehmen, damit Sie nachsehen können.")],
+    related=["find-the-artist-signature", "how-to-identify-a-painting", "painting-provenance"],
+),
+dict(
+    key="painting-condition-checklist", kind="k3", lang="de", path="/de/ratgeber/zustand-gemaelde-checkliste/",
+    title="Zustand eines Gemäldes prüfen: Checkliste",
+    desc=("Checkliste zum Zustand eines Gemäldes, Schritt für Schritt: Rahmen, Leinwand, Farbe, Firnis, "
+          "Rückseite, alte Restaurierungen und wann ein Restaurator nötig ist."),
+    h1="Checkliste: Zustand eines Gemäldes prüfen",
+    intro=("Ob Sie ein Gemälde kaufen, erben, versichern oder einfach pflegen: Eine strukturierte Zustandsprüfung "
+           "hilft, Probleme früh zu bemerken und sie einem Experten genau zu beschreiben."),
+    facts=[],
+    body="""<h2>Bevor Sie beginnen</h2>
+<p>Arbeiten Sie bei gutem, gleichmäßigem Licht auf einem sauberen, gepolsterten Tisch. Waschen und trocknen Sie Ihre Hände oder tragen Sie Nitrilhandschuhe. Halten Sie eine Taschenlampe für Streiflicht, eine Lupe und Ihr Handy bereit, um alles zu fotografieren. Berühren Sie die bemalte Oberfläche nicht, und ist irgendwo Farbe lose, hören Sie auf, das Bild zu bewegen, und lassen Sie es flach liegen.</p>
+<h2>Die Checkliste</h2>
+<ol class="checks">
+<li><b>Rahmen.</b> Ist er stabil? Sind die Ecken intakt, die Aufhänger fest, und sitzt das Bild fest, aber nicht zu eng im Falz? Loses Glas oder abgeplatzter Kreidegrund und Vergoldung können das Bild beschädigen.</li>
+<li><b>Planlage.</b> Halten Sie das Auge auf Höhe der Oberfläche. Ist die Leinwand flach und gespannt, oder hängt sie durch, wellt oder beult sie sich? Gibt es Dellen oder Knicke, besonders entlang der Keilrahmenleisten?</li>
+<li><b>Risse und Löcher.</b> Suchen Sie von vorn und hinten nach Durchstichen, Rissen und alten Flicken.</li>
+<li><b>Malschicht.</b> Suchen Sie im Streiflicht nach Rissen, schüsselnder, sich hebender oder abblätternder Farbe und nach Fehlstellen, wo Grundierung oder Leinwand sichtbar sind.</li>
+<li><b>Firnis.</b> Glänzt er gleichmäßig? Ist er vergilbt, trüb, angelaufen (weißer Schleier), zerkratzt oder fleckig? Liegen Schmutz, Rauchfilm oder Fliegenschmutz darauf?</li>
+<li><b>Frühere Restaurierung.</b> Suchen Sie nach Bereichen, deren Farbe oder Glanz nicht passt, glatten Kittungen in einer rissigen Oberfläche oder Farbflecken über den Rissen. Unter UV-Licht erscheinen Retuschen oft als dunkle Flecken; Restauratoren nutzen das routinemäßig.</li>
+<li><b>Die Rückseite.</b> Prüfen Sie die Leinwand auf Flecken, Schimmel, Insektenschäden, Risse, Flicken oder Doublierung. Prüfen Sie Keilrahmenkeile, Etiketten und Aufschriften.</li>
+<li><b>Arbeiten auf Papier.</b> Achten Sie auf Stockflecken (braune Punkte), verfärbte Passepartouts, Lichtschäden, Wellen, Risse, Klebeband und Schimmel.</li>
+<li><b>Tafeln.</b> Achten Sie auf Risse entlang der Maserung, Verwölbung, Wurmlöcher und sich hebende Farbe an den Fugen.</li>
+</ol>
+<h2>Was häufige Probleme bedeuten</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Anzeichen</th><th>Wahrscheinliche Bedeutung</th><th>Dringlichkeit</th></tr></thead>
+<tbody>
+<tr><td>Feines, stabiles Craquelé</td><td>Normale Alterung</td><td>Beobachten</td></tr>
+<tr><td>Schüsseln, Heben, Abblättern</td><td>Farbe löst sich von der Grundierung</td><td>Hoch: Restaurator rufen</td></tr>
+<tr><td>Weißer Schleier auf dem Firnis</td><td>Anlaufen oder Blooming, oft durch Feuchtigkeit</td><td>Mittel</td></tr>
+<tr><td>Gelbbrauner Gesamtton</td><td>Gealterter Firnis und Schmutz</td><td>Niedrig: kosmetisch, behandelbar</td></tr>
+<tr><td>Durchhängende oder wellige Leinwand</td><td>Nachlassende Spannung, Feuchteschwankungen</td><td>Mittel</td></tr>
+<tr><td>Riss oder Loch</td><td>Mechanischer Schaden</td><td>Mittel bis hoch</td></tr>
+<tr><td>Schimmel oder pelzige Flecken</td><td>Feuchte Lagerung</td><td>Hoch: isolieren und Rat einholen</td></tr>
+<tr><td>Braune Punkte auf Papier</td><td>Stockflecken</td><td>Niedrig bis mittel</td></tr>
+</tbody></table></div>
+<h2>Halten Sie fest, was Sie finden</h2>
+<p>Schreiben Sie einen kurzen Bericht mit Datum, Maßen des Gemäldes und einer Beschreibung jedes Problems und seiner Lage, etwa „oben links, 3 cm langer Riss, rückseitig geflickt“. Fügen Sie Gesamtfotos von Vorder- und Rückseite, Streiflichtfotos und Nahaufnahmen hinzu. Wiederholen Sie die Prüfung alle ein bis zwei Jahre und nach Umzügen, damit Sie sehen, ob sich etwas verändert. Genau solche Zustandsnotizen verlangen Versicherer, Sachverständige und Restauratoren.</p>
+<h2>Zustand und Wert</h2>
+<p>Der Zustand beeinflusst den Wert stark. Alte, ehrliche Gebrauchsspuren sind zu erwarten, doch umfangreiche Übermalungen, aggressive Reinigung oder eine gegenüber dem Originalformat beschnittene Leinwand können den Wert erheblich mindern. Deshalb beschreiben Sachverständige und Auktionshäuser den Zustand ausführlich.</p>
+<h2>Was Sie nicht tun sollten</h2>
+<ul>
+<li>Keine Schollen andrücken, Risse mit Klebeband flicken oder Leinwände bügeln.</li>
+<li>Nicht reinigen, firnissen oder retuschieren.</li>
+<li>Keilrahmenkeile nicht nachschlagen, während das Bild im Rahmen ist; fragen Sie einen Restaurator.</li>
+</ul>
+<p>Painting Identifier kann Ihnen Technik, Datum und Geschichte eines bekannten Werks nennen, was hilft, altersgemäße Spuren einzuordnen, und Sie können Rückfragen stellen. Für ein professionelles Zustandsprotokoll, eine Behandlung oder eine Bewertung wenden Sie sich an einen qualifizierten Restaurator oder Sachverständigen.</p>""",
+    faq=[("Woran erkenne ich, ob mein Gemälde restauriert werden muss?",
+          "Sich hebende oder abblätternde Farbe, Risse, Schimmel, Beulen in der Leinwand und Wasserschäden "
+          "brauchen einen Restaurator. Vergilbter Firnis und Schmutz sind kosmetisch und können warten, doch ein "
+          "Restaurator kann beraten."),
+         ("Wie sieht ein angelaufener Firnis aus?",
+          "Wie ein weißlicher, milchiger Schleier in Firnis oder Farbe, oft nach Kontakt mit Feuchtigkeit. Ein "
+          "Restaurator kann ihn meist behandeln; versuchen Sie nicht, ihn wegzureiben."),
+         ("Wie erkenne ich frühere Restaurierungen?",
+          "Achten Sie auf Bereiche mit anderer Farbe, anderem Glanz oder anderer Struktur, glatte Stellen in einer "
+          "rissigen Oberfläche und Farbe über Rissen. Eine UV-Untersuchung durch einen Restaurator zeigt deutlich "
+          "mehr.")],
+    related=["craquelure-cracks", "painting-care-and-cleaning", "photographing-paintings"],
+),
+dict(
+    key="photographing-paintings", kind="k3", lang="de", path="/de/ratgeber/gemaelde-fotografieren/",
+    title="Gemälde fotografieren: Licht, Spiegelungen und Details",
+    desc=("So fotografieren Sie ein Gemälde mit dem Handy: gleichmäßiges Licht, keine Spiegelungen, gerader "
+          "Ausschnitt, Streiflicht, Details, Rückseite und Signatur."),
+    h1="Ein Gemälde richtig fotografieren",
+    intro=("Ein gutes Foto ist die Grundlage, um ein Gemälde zu bestimmen, zu recherchieren, zu versichern oder zu "
+           "verkaufen. Mit Handy, Tageslicht und etwas Sorgfalt gelingen Bilder, die scharf, farbtreu und für "
+           "Experten brauchbar sind."),
+    facts=[],
+    body="""<h2>Das Licht einrichten</h2>
+<ul>
+<li><b>Weiches Tageslicht.</b> Helles, indirektes Tageslicht am Fenster, ohne direkte Sonne auf dem Bild, ist das einfachste gute Licht.</li>
+<li><b>Zwei Lampen im 45-Grad-Winkel.</b> Für mehr Kontrolle stellen Sie zwei gleiche Lampen links und rechts auf, jeweils etwa 45 Grad zum Bild, für gleichmäßiges Licht ohne Spiegelungen.</li>
+<li><b>Kein Blitz.</b> Der eingebaute Blitz erzeugt einen hellen Fleck und Reflexe, besonders auf Firnis und Glas.</li>
+<li><b>Mischlicht vermeiden.</b> Tageslicht plus warme Glühbirnen ergibt ungleichmäßige Farben. Schalten Sie das Raumlicht aus, wenn Sie am Fenster fotografieren.</li>
+</ul>
+<h2>Den Ausschnitt wählen</h2>
+<ol class="checks">
+<li><b>Gerade von vorn.</b> Halten Sie die Kamera auf die Bildmitte, das Objektiv parallel zur Oberfläche. Kippen verursacht stürzende Linien, das Rechteck wird zum Trapez.</li>
+<li><b>Zurücktreten und leicht zoomen.</b> 2-fach-Zoom aus größerem Abstand verringert die Weitwinkelverzerrung.</li>
+<li><b>Bildfüllend fotografieren.</b> Nehmen Sie das ganze Gemälde mit kleinem Rand auf. Machen Sie ein Foto mit Rahmen und eines auf das Bild zugeschnitten.</li>
+<li><b>Scharf bleiben.</b> Halten Sie das Handy mit beiden Händen ruhig, stützen Sie sich ab oder nutzen Sie Stativ und Selbstauslöser.</li>
+<li><b>Belichtung prüfen.</b> Tippen Sie zum Fokussieren auf das Gemälde und passen Sie die Helligkeit an, damit Weiß nicht ausfrisst und Dunkles nicht schwarz wird.</li>
+</ol>
+<h2>Glas und Spiegelungen</h2>
+<p>Bilder hinter Glas spiegeln Sie, Ihr Handy und den Raum. Verdunkeln Sie den Raum hinter sich, tragen Sie dunkle Kleidung und gehen Sie leicht aus der Mitte, bis die Spiegelung verschwindet; korrigieren Sie die Perspektive danach. Ist es sicher und das Werk nicht empfindlich, kann ein Rahmenmacher das Glas abnehmen. Nehmen Sie das Glas von einem Pastell oder einer empfindlichen Arbeit auf Papier nie selbst ab.</p>
+<h2>Fotos, die Experten brauchen</h2>
+<ul>
+<li><b>Vorderseite, ganzes Gemälde</b>, mit und ohne Rahmen.</li>
+<li><b>Streiflicht</b>: eine Lichtquelle von der Seite, fast parallel zur Oberfläche, um Struktur, Pinselführung und Risse zu zeigen.</li>
+<li><b>Details</b>: Gesichter, Hände, die Signatur, Aufschriften, beschädigte Stellen.</li>
+<li><b>Rückseite</b>: die ganze Rückseite plus jedes Etikett, jeden Stempel und jede Aufschrift.</li>
+<li><b>Kanten</b>: die Seiten von Leinwand oder Tafel, um Farbe, Nägel oder Klammern zu zeigen.</li>
+<li><b>Maßstab</b>: ein Foto mit Lineal oder Maßband, und notieren Sie Höhe und Breite genau.</li>
+</ul>
+<p>Für farbverbindliche Aufnahmen legen Sie bei einem Foto eine kleine Grau- oder Farbkarte an den Bildrand.</p>
+<h2>Fotos für die Bestimmung</h2>
+<p>Für Erkennungs-Apps und umgekehrte Bildersuchen ist das wichtigste Foto ein gerades, spiegelungsfreies, zugeschnittenes Bild des ganzen Gemäldes. In Painting Identifier fotografieren Sie direkt oder laden ein Bild aus Ihrer Galerie hoch; die App antwortet mit Künstler, Datum, Technik, Ort, Epoche, heutigem Standort und Geschichte, und Sie können im Chat nachfragen. Beachten Sie in Museen die Fotoregeln und verwenden Sie nie Blitz.</p>
+<h2>Dateien geordnet ablegen</h2>
+<p>Benennen Sie die Fotos eindeutig, etwa „landschaft-vorderseite.jpg“ und „landschaft-rueckseite-etikett-1.jpg“, und speichern Sie sie mit Ihren Notizen und Maßen. Ein guter Fotosatz ist nützlich für die Versicherung, für den ersten Blick eines Sachverständigen und als Nachweis, falls das Gemälde je beschädigt oder gestohlen wird.</p>
+<h2>Typische Fehler</h2>
+<ul>
+<li>Schräg fotografieren, um Spiegelungen zu vermeiden, und die Verzerrung nie korrigieren.</li>
+<li>Filter oder Beauty-Modi verwenden, die Farben verändern.</li>
+<li>Nur die Vorderseite fotografieren.</li>
+</ul>
+<p>Fotos helfen einem Experten zu entscheiden, ob sich ein genauerer Blick lohnt, ersetzen aber keine Untersuchung vor Ort, wenn Echtheit oder Wert infrage stehen. Wenden Sie sich dafür an einen qualifizierten Sachverständigen oder Restaurator.</p>""",
+    faq=[("Wie fotografiere ich ein Gemälde ohne Spiegelungen?",
+          "Nutzen Sie weiches Tageslicht oder zwei Lampen im 45-Grad-Winkel, schalten Sie den Blitz aus, "
+          "verdunkeln Sie den Raum hinter sich und gehen Sie bei verglasten Werken leicht aus der Mitte; "
+          "korrigieren Sie die Perspektive danach."),
+         ("Welche Fotos braucht ein Sachverständiger?",
+          "Meist die ganze Vorderseite, die Rückseite, die Signatur, alle Etiketten und Aufschriften, "
+          "Nahaufnahmen von Schäden und genaue Maße. Streiflichtfotos sind ebenfalls hilfreich."),
+         ("Soll ich das Gemälde zum Fotografieren aus dem Rahmen nehmen?",
+          "Nur wenn es sicher und einfach ist. Fragen Sie bei alten oder empfindlichen Werken einen Rahmenmacher. "
+          "Nehmen Sie das Glas von Pastellen oder empfindlichen Arbeiten auf Papier nie selbst ab.")],
+    related=["how-to-identify-a-painting", "find-a-painting-by-image", "painting-condition-checklist"],
+),
+dict(
+    key="art-appraisal-basics", kind="k3", lang="de", path="/de/ratgeber/gemaelde-schaetzen-lassen/",
+    title="Gemälde schätzen lassen: Grundlagen der Kunstbewertung",
+    desc=("So funktioniert die Bewertung von Gemälden: Wertarten, qualifizierte Sachverständige finden, Honorare, "
+          "Auktionsschätzungen, Vorbereitung und Warnsignale."),
+    h1="Grundlagen: Ein Gemälde schätzen lassen",
+    intro=("Ein Gutachten ist die fachliche Einschätzung des Werts eines Gemäldes für einen bestimmten Zweck, "
+           "erstellt von jemandem, der dafür qualifiziert ist. Wer weiß, wie Gutachten funktionieren, wählt den "
+           "richtigen Experten und erhält ein brauchbares Ergebnis."),
+    facts=[],
+    body="""<h2>Gutachten, Schätzung oder Echtheitsprüfung?</h2>
+<ul>
+<li><b>Gutachten.</b> Eine förmliche, meist schriftliche Wertermittlung für einen genannten Zweck und Stichtag, von einem Sachverständigen gegen Honorar erstellt.</li>
+<li><b>Auktionsschätzung.</b> Die Einschätzung eines Auktionsexperten, in welcher Spanne der Zuschlag wahrscheinlich liegt, wenn das Werk versteigert wird. Oft kostenlos und in der Hoffnung gegeben, das Werk einliefern zu dürfen.</li>
+<li><b>Echtheitsprüfung.</b> Ein Expertenurteil, ob das Werk von einem bestimmten Künstler stammt. Das ist oft eine eigene Frage für einen anerkannten Spezialisten zu diesem Künstler, auf die sich ein Sachverständiger stützen kann.</li>
+</ul>
+<h2>Verschiedene Wertarten</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Wertart</th><th>Typische Verwendung</th></tr></thead>
+<tbody>
+<tr><td>Versicherungswert (Wiederbeschaffungswert)</td><td>Was es kosten würde, das Werk im Handel durch ein vergleichbares zu ersetzen; für die Versicherung</td></tr>
+<tr><td>Verkehrswert (Marktwert)</td><td>Der Preis zwischen kaufwilligen und verkaufswilligen Parteien mit angemessener Kenntnis; für Nachlass, Steuer und Schenkung</td></tr>
+<tr><td>Veräußerungswert</td><td>Was Ihnen ein Verkauf in angemessener Zeit nach Kosten netto einbringen könnte</td></tr>
+</tbody></table></div>
+<p>Dasselbe Gemälde kann je nach Zweck ganz unterschiedliche Werte haben. Versicherungswerte liegen meist über dem, was Sie beim Verkauf erhalten würden.</p>
+<h2>Einen qualifizierten Sachverständigen finden</h2>
+<ul>
+<li>Achten Sie auf öffentlich bestellte und vereidigte Sachverständige für Gemälde, die Industrie- und Handelskammern in ihren Verzeichnissen führen, oder auf Mitglieder anerkannter Sachverständigenverbände mit Ausbildungsanforderungen und Berufsordnung.</li>
+<li>Für Gutachten gegenüber Finanzamt, Gericht oder Versicherung achten Sie auf nachvollziehbare Methodik und eine anerkannte Qualifikation.</li>
+<li>Wählen Sie jemanden, der auf Gemälde spezialisiert ist, idealerweise auf die betreffende Epoche oder Schule.</li>
+<li>Fragen Sie nach Erfahrung, Qualifikation, Honorar und der Form des Gutachtens.</li>
+</ul>
+<h2>Honorare und Warnsignale</h2>
+<p>Seriöse Sachverständige berechnen ein Pauschal- oder Stundenhonorar, nie einen Prozentsatz vom ermittelten Wert, der ihnen ein Interesse an einer hohen Zahl gäbe. Seien Sie vorsichtig, wenn ein Sachverständiger:</p>
+<ul>
+<li>anbietet, das gerade bewertete Gemälde zu kaufen.</li>
+<li>schnell eine hohe Zahl nennt, ohne das Werk gesehen oder nach Zustand und Geschichte gefragt zu haben.</li>
+<li>einen Prozentsatz vom Wert oder eine hohe Vorauszahlung für „Echtheitszertifikate“ verlangt.</li>
+<li>Sie drängt, über einen bestimmten Händler zu verkaufen.</li>
+</ul>
+<h2>So bereiten Sie sich vor</h2>
+<ol class="checks">
+<li>Messen Sie das Gemälde (Bildmaß und Rahmenmaß).</li>
+<li>Fotografieren Sie Vorderseite, Rückseite, Signatur, Etiketten und Schäden.</li>
+<li>Sammeln Sie Unterlagen: Quittungen, Briefe, Ausstellungskataloge, alte Fotos mit dem Bild in der Wohnung, Versicherungsunterlagen.</li>
+<li>Schreiben Sie auf, was Sie über seine Geschichte wissen, auch Familienerzählungen.</li>
+<li>Notieren Sie, was Sie über Künstler und Technik herausgefunden haben.</li>
+<li>Reinigen, reparieren oder rahmen Sie das Bild vorher nicht neu.</li>
+</ol>
+<h2>Was ein schriftliches Gutachten enthält</h2>
+<p>Ein ordentliches Gutachten enthält meist eine Beschreibung des Werks (Künstler oder Zuschreibung, Titel, Technik, Maße, Signatur), seinen Zustand, die Provenienz, Zweck und Art des Werts, den Stichtag, die Methode und herangezogene Vergleichsverkäufe, die Qualifikation des Sachverständigen und etwaige Einschränkungen. Bewahren Sie es bei Ihren übrigen Unterlagen auf und aktualisieren Sie Versicherungsgutachten alle paar Jahre, da sich Märkte ändern.</p>
+<h2>Wo die Bestimmung hineinpasst</h2>
+<p>Bevor Sie für ein Gutachten bezahlen, hilft es zu wissen, was Sie haben. Painting Identifier kann anhand eines Fotos Künstler, Datum, Technik und Epoche vorschlagen und erkennt berühmte Kompositionen, sodass Sie wissen, ob ein Bild eine Kopie eines bekannten Werks ist. Sie können im Chat nachfragen. Die App bewertet oder authentifiziert keine Gemälde; diese Fragen gehören zu einem qualifizierten Sachverständigen.</p>""",
+    faq=[("Was kostet es, ein Gemälde schätzen zu lassen?",
+          "Das hängt von Sachverständigem, Land, Zweck und Aufwand ab. Seriöse Sachverständige berechnen ein "
+          "Pauschal- oder Stundenhonorar statt eines Prozentsatzes. Auktionshäuser geben oft kostenlose "
+          "Schätzungen."),
+         ("Kann ich ein Gemälde online schätzen lassen?",
+          "Manche Sachverständige und Auktionshäuser geben anhand von Fotos eine erste Einschätzung. Für förmliche "
+          "Gutachten, besonders bei bedeutenden Werken, ist meist eine Untersuchung vor Ort nötig."),
+         ("Ist eine Auktionsschätzung dasselbe wie ein Gutachten?",
+          "Nein. Eine Auktionsschätzung sagt eine wahrscheinliche Preisspanne bei einer Versteigerung voraus. Ein "
+          "Gutachten ist eine förmliche Wertermittlung für einen genannten Zweck, etwa Versicherung oder "
+          "Nachlass."),
+         ("Prüfen Sachverständige die Echtheit von Gemälden?",
+          "Meist nicht allein. Die Echtheitsprüfung hängt oft von anerkannten Spezialisten für den Künstler, "
+          "naturwissenschaftlicher Analyse und Provenienz ab; darauf stützt sich der Sachverständige bei der "
+          "Bewertung.")],
+    related=["is-my-painting-valuable", "painting-provenance", "photographing-paintings"],
+),
+dict(
+    key="painting-provenance", kind="k3", lang="de", path="/de/ratgeber/provenienz-gemaelde/",
+    title="Provenienz: Die Geschichte eines Gemäldes recherchieren",
+    desc=("Was Provenienz ist und wie Sie die Besitzgeschichte eines Gemäldes erforschen: Unterlagen, Etiketten, "
+          "Auktionskataloge, Archive, 1933 bis 1945 und Raubkunst."),
+    h1="Provenienz: Die Geschichte eines Gemäldes erforschen",
+    intro=("Provenienz ist die dokumentierte Besitzgeschichte eines Gemäldes, vom Atelier des Künstlers bis heute. "
+           "Eine klare Provenienz stützt die Zuschreibung, steigert den Wert und schützt Sie davor, gestohlene oder "
+           "geraubte Kunst zu kaufen."),
+    facts=[],
+    body="""<h2>Warum Provenienz wichtig ist</h2>
+<ul>
+<li><b>Zuschreibung.</b> Eine Besitzkette, die zum Künstler oder einem frühen Sammler zurückführt, stützt die Zuschreibung.</li>
+<li><b>Wert.</b> Bedeutende Vorbesitzer, Ausstellungen und Publikationen steigern Wert und Vertrauen der Käufer.</li>
+<li><b>Eigentum.</b> Gestohlene oder geraubte Gemälde können von den rechtmäßigen Eigentümern oder ihren Erben zurückgefordert werden, auch nach Jahrzehnten.</li>
+<li><b>Verständnis.</b> Die Geschichte, wo ein Gemälde überall war, gehört zu seinem Reiz.</li>
+</ul>
+<h2>Beginnen Sie mit dem, was Sie haben</h2>
+<ol class="checks">
+<li><b>Familienwissen.</b> Notieren Sie, wem es gehörte, wo es hing und wie es erworben wurde, mit ungefähren Daten. Fragen Sie ältere Verwandte, solange es möglich ist.</li>
+<li><b>Unterlagen.</b> Quittungen, Rechnungen, Briefe, Testamente, Inventare, Versicherungslisten und alte Fotos, die das Gemälde in einem Raum zeigen.</li>
+<li><b>Die Rückseite.</b> Etiketten von Händlern, Ausstellungen und Auktionshäusern, schablonierte Losnummern, Inventarvermerke und Aufschriften. Fotografieren und schreiben Sie jedes ab.</li>
+</ol>
+<h2>Der Spur folgen</h2>
+<ul>
+<li><b>Händler.</b> Gibt es ein Galerieetikett, suchen Sie nach dem Namen der Galerie; manche historischen Händlerarchive liegen in Museen und Forschungsinstituten.</li>
+<li><b>Ausstellungen.</b> Suchen Sie nach Ausstellungstitel und Jahr; viele Ausstellungskataloge sind digitalisiert und nennen Leihgeber.</li>
+<li><b>Auktionen.</b> Frühere Auktionskataloge nennen oft die Provenienz, und Auktionshäuser können einen Verkauf aus ihren Unterlagen bestätigen.</li>
+<li><b>Werkverzeichnis.</b> Bei einem bekannten Künstler führt das Werkverzeichnis meist Provenienz, Ausstellungen und Literatur jedes Werks auf.</li>
+<li><b>Bibliotheken und Archive.</b> Kunstbibliotheken und Fotoarchive kunsthistorischer Institute bewahren Lagerbücher von Händlern, Auktionskataloge und Fotos von Werken.</li>
+</ul>
+<h2>Die Jahre 1933 bis 1945</h2>
+<p>Zwischen 1933 und 1945 wurden in Europa unzählige Gemälde beschlagnahmt, unter Zwang verkauft oder geraubt. Eine Lücke in der Geschichte eines Gemäldes in diesen Jahren oder ein Verkauf über bestimmte Händler oder Auktionen jener Zeit erfordert sorgfältige Prüfung. Dafür gibt es spezialisierte Quellen, darunter die Lost Art-Datenbank des Deutschen Zentrums Kulturgutverluste, das Art Loss Register und nationale Provenienzforschungsprojekte. Museen und Auktionshäuser prüfen diese Zeiträume routinemäßig, und ein Provenienzforscher kann bei Werken in Privatbesitz helfen.</p>
+<h2>Register für gestohlene Kunst prüfen</h2>
+<p>Prüfen Sie vor einem Kauf und bei der Recherche zu einem Werk mit lückenhafter Geschichte Register gestohlener Kunst wie das Art Loss Register und, wo relevant, nationale Polizeidatenbanken und die INTERPOL-Datenbank gestohlener Kunstwerke. Eine Suche ohne Treffer ist keine Garantie, aber gute Praxis.</p>
+<h2>Eine Provenienzakte anlegen</h2>
+<p>Bewahren Sie alles an einem Ort auf: Fotos von Vorder- und Rückseite, abgeschriebene Etiketten, Kopien von Unterlagen, eine Zeitleiste der Besitzer mit Daten und Quellen und Notizen dazu, was noch unbekannt ist. Seien Sie ehrlich bei Lücken. Sachverständige, Auktionshäuser und Käufer vertrauen einer Akte, die belegte Fakten von Familienüberlieferung unterscheidet.</p>
+<h2>Typische Stolperfallen</h2>
+<ul>
+<li><b>Etiketten ungeprüft übernehmen.</b> Etiketten können versetzt oder gefälscht sein; prüfen Sie, ob sie zum Gemälde passen.</li>
+<li><b>Fassungen verwechseln.</b> Eine online gefundene Provenienz kann zu einer anderen Fassung oder einer Kopie derselben Komposition gehören.</li>
+<li><b>Zertifikate ohne Substanz.</b> Ein Zertifikat des Verkäufers ist keine Provenienz.</li>
+</ul>
+<p>Bei einem bekannten Werk kann Ihnen Painting Identifier anhand eines Fotos Geschichte und heutigen Standort nennen, und Sie können im Chat nachfragen; das hilft zu prüfen, ob Ihr Gemälde dasselbe Werk oder eine Kopie sein könnte. Für rechtliche Fragen, Echtheit und Wert wenden Sie sich an einen Provenienzforscher, einen qualifizierten Sachverständigen oder einen auf Kunstrecht spezialisierten Anwalt.</p>""",
+    faq=[("Was ist Provenienz in der Kunst?",
+          "Provenienz ist die Besitzgeschichte eines Werks, idealerweise vom Künstler bis heute, belegt durch "
+          "Verkaufsunterlagen, Etiketten, Briefe, Ausstellungen und Publikationen."),
+         ("Wie finde ich heraus, wem mein Gemälde früher gehörte?",
+          "Beginnen Sie mit Familienunterlagen und den Etiketten auf der Rückseite und verfolgen Sie dann Händler, "
+          "Ausstellungen und Auktionen über Archive, digitalisierte Kataloge und gegebenenfalls das "
+          "Werkverzeichnis."),
+         ("Warum sind die Jahre 1933 bis 1945 für die Provenienz wichtig?",
+          "Damals wurden in Europa viele Kunstwerke beschlagnahmt, geraubt oder unter Zwang verkauft. Lücken in "
+          "diesen Jahren müssen mit Datenbanken verlorener und geraubter Kunst abgeglichen werden.")],
+    related=["back-of-the-painting", "art-appraisal-basics", "is-my-painting-valuable"],
+),
+]
