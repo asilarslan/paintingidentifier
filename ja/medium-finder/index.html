@@ -536,6 +536,10 @@ a.bgcard figcaption { background: #fff; color: var(--ink); }
 .device.small .btn-side.pw { right: -7px; }
 .device .glare { position: absolute; inset: 3.3%; border-radius: 13.2% / 6.1%; pointer-events: none;
   background: linear-gradient(118deg, rgba(255,255,255,.09) 0, rgba(255,255,255,.025) 30%, rgba(255,255,255,0) 44%); }
+/* store badges: same height, one row, centered in the CTA band */
+.badges { flex-wrap: nowrap; justify-content: inherit; }
+.badges .badge img { height: clamp(40px, 11vw, 52px) !important; width: auto !important; }
+.cta-band .ctas, .cta-band .badges { justify-content: center; }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://paintingidentifier.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "画材診断：この絵は何で描かれている？"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "画材診断：この絵は何で描かれている？", "url": "https://paintingidentifier.com/ja/medium-finder/", "applicationCategory": "EducationalApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1 枚の絵に複数の画材が使われることはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。ガッシュでハイライトを入れた水彩、テンペラの下描きに油彩のグレーズ、ガッシュの上にパステルなどはよくある組み合わせです。診断では全体の見た目に最も合う画材を示します。"}}, {"@type": "Question", "name": "絵を傷つけずに油彩とアクリルを見分けるには？", "acceptedAnswer": {"@type": "Answer", "text": "つや、質感、端を観察し、制作年とカンヴァスの裏側を確認して、油彩とアクリルの比較ガイドと照らし合わせてください。溶剤テストは避け、必要なら修復家に安全に行ってもらいましょう。"}}, {"@type": "Question", "name": "画材がわかると何に役立ちますか？", "acceptedAnswer": {"@type": "Answer", "text": "制作年代の推定に役立ち、クリーニング、額装、保管の方法の目安になります。鑑定士や修復家が最初に知りたがる情報のひとつでもあります。"}}]}</script>
 </head>

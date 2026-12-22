@@ -536,6 +536,10 @@ a.bgcard figcaption { background: #fff; color: var(--ink); }
 .device.small .btn-side.pw { right: -7px; }
 .device .glare { position: absolute; inset: 3.3%; border-radius: 13.2% / 6.1%; pointer-events: none;
   background: linear-gradient(118deg, rgba(255,255,255,.09) 0, rgba(255,255,255,.025) 30%, rgba(255,255,255,0) 44%); }
+/* store badges: same height, one row, centered in the CTA band */
+.badges { flex-wrap: nowrap; justify-content: inherit; }
+.badges .badge img { height: clamp(40px, 11vw, 52px) !important; width: auto !important; }
+.cta-band .ctas, .cta-band .badges { justify-content: center; }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://paintingidentifier.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "絵画を特定し、調べるためのガイド"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://paintingidentifier.com/ja/guides/how-to-identify-a-painting/", "name": "絵画の調べ方：ステップごとのガイド"}, {"@type": "ListItem", "position": 2, "url": "https://paintingidentifier.com/ja/guides/find-a-painting-by-image/", "name": "画像から絵画を探す方法"}, {"@type": "ListItem", "position": 3, "url": "https://paintingidentifier.com/ja/guides/find-a-painting-by-description/", "name": "説明から絵画を探す方法"}, {"@type": "ListItem", "position": 4, "url": "https://paintingidentifier.com/ja/guides/unsigned-paintings/", "name": "サインのない絵：作者を特定するには"}, {"@type": "ListItem", "position": 5, "url": "https://paintingidentifier.com/ja/guides/painting-condition-checklist/", "name": "絵画の状態チェックリスト"}, {"@type": "ListItem", "position": 6, "url": "https://paintingidentifier.com/ja/guides/photographing-paintings/", "name": "絵画の撮影方法"}, {"@type": "ListItem", "position": 7, "url": "https://paintingidentifier.com/ja/guides/art-appraisal-basics/", "name": "絵画鑑定の基本：評価を依頼するには"}, {"@type": "ListItem", "position": 8, "url": "https://paintingidentifier.com/ja/guides/painting-provenance/", "name": "絵画の来歴：絵の歴史を調べる"}]}</script>
 </head>

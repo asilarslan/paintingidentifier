@@ -536,6 +536,10 @@ a.bgcard figcaption { background: #fff; color: var(--ink); }
 .device.small .btn-side.pw { right: -7px; }
 .device .glare { position: absolute; inset: 3.3%; border-radius: 13.2% / 6.1%; pointer-events: none;
   background: linear-gradient(118deg, rgba(255,255,255,.09) 0, rgba(255,255,255,.025) 30%, rgba(255,255,255,0) 44%); }
+/* store badges: same height, one row, centered in the CTA band */
+.badges { flex-wrap: nowrap; justify-content: inherit; }
+.badges .badge img { height: clamp(40px, 11vw, 52px) !important; width: auto !important; }
+.cta-band .ctas, .cta-band .badges { justify-content: center; }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://paintingidentifier.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "本物か複製か？ 8 つの質問でチェック"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "本物か複製か？ 8 つの質問でチェック", "url": "https://paintingidentifier.com/ja/original-or-print/", "applicationCategory": "EducationalApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "プリントにも筆跡の凹凸があることはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。多くのカンヴァス複製は、厚塗りを真似るために透明ジェルやアクリルを筆で塗っており、本物の絵具で加筆したものもあります。凹凸が画像に沿っているか、平らな部分に網点がないかを確認しましょう。"}}, {"@type": "Question", "name": "番号入りのプリントには価値がないのですか？", "acceptedAnswer": {"@type": "Answer", "text": "そうとは限りません。作家が制作したオリジナル版画や、人気作家のサイン入り限定版には価値がある場合もあります。大量生産のインテリア用複製は、ほとんどの場合、転売価値は高くありません。"}}, {"@type": "Question", "name": "高得点なら本物だと証明されますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。手で絵具を塗った可能性を示すだけで、誰がいつ描いたかはわかりません。作者の特定や真贋には専門家による調査が必要です。"}}]}</script>
 </head>

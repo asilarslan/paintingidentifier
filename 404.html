@@ -536,6 +536,10 @@ a.bgcard figcaption { background: #fff; color: var(--ink); }
 .device.small .btn-side.pw { right: -7px; }
 .device .glare { position: absolute; inset: 3.3%; border-radius: 13.2% / 6.1%; pointer-events: none;
   background: linear-gradient(118deg, rgba(255,255,255,.09) 0, rgba(255,255,255,.025) 30%, rgba(255,255,255,0) 44%); }
+/* store badges: same height, one row, centered in the CTA band */
+.badges { flex-wrap: nowrap; justify-content: inherit; }
+.badges .badge img { height: clamp(40px, 11vw, 52px) !important; width: auto !important; }
+.cta-band .ctas, .cta-band .badges { justify-content: center; }
 </style>
 
 </head>
