@@ -281,7 +281,7 @@ dict(
     key="fresco", kind="k1", lang="es", path="/es/tecnicas-de-pintura/fresco/",
     title="Pintura al fresco: buon fresco, seco y cómo reconocerlos",
     desc=("Qué es el fresco y cómo reconocerlo: pigmento aplicado sobre enlucido de cal húmedo por jornadas. "
-          "Fresco auténtico frente a seco, grandes ciclos y frescos arrancados."),
+          "Fresco frente a seco, grandes ciclos y frescos arrancados."),
     h1="Fresco: cómo reconocer la pintura mural",
     intro=("En el fresco auténtico, los pigmentos mezclados con agua se pintan sobre un enlucido de cal fresco y "
            "húmedo, y al fraguar el color pasa a formar parte del muro. Es la gran técnica de la pintura mural "
@@ -328,7 +328,7 @@ dict(
     key="pastel", kind="k1", lang="es", path="/es/tecnicas-de-pintura/pastel/",
     title="Pintura al pastel: cómo reconocer pastel seco y al óleo",
     desc=("Cómo reconocer un pastel: trazos de color puro, polvorientos y como de tiza sobre papel tintado, "
-          "enmarcados con cristal. Pastel seco o graso, artistas y cuidados."),
+          "con cristal. Pastel seco o graso, artistas y cuidados."),
     h1="Pastel: cómo reconocerlo",
     intro=("El pastel seco es pigmento en polvo casi puro, prensado en barras con una cantidad mínima de "
            "aglutinante, de modo que el color queda sobre el papel como polvo suelto. Por eso los pasteles tienen "
@@ -382,7 +382,7 @@ dict(
     key="ink-painting", kind="k1", lang="es", path="/es/tecnicas-de-pintura/pintura-a-tinta/",
     title="Pintura a tinta: cómo reconocer la aguada oriental (sumi-e)",
     desc=("Cómo reconocer la pintura a tinta y la aguada: pincel y tinta sobre papel o seda, sellos, montajes en "
-          "rollo y aguadas tonales. Rollos pintados frente a impresos."),
+          "rollo y aguadas. Rollos pintados frente a impresos."),
     h1="Pintura a tinta: cómo reconocerla",
     intro=("La pintura a tinta usa un pincel y tinta, normalmente hecha de hollín aglutinado con cola animal, para "
            "crear desde líneas caligráficas nítidas hasta aguadas suaves y brumosas. Es central en las tradiciones "
@@ -569,7 +569,7 @@ dict(
 <h2>Paso 3: revisa los cantos y la firma</h2>
 <p>En un lienzo, mira los laterales. Un lienzo pintado a mano suele mostrar pintura que desborda el canto, cobertura irregular, tela imprimada desnuda o antiguos agujeros de tachuelas. Un lienzo impreso suele tener la imagen cortada limpiamente o una franja reflejada de la imagen rodeando el canto. En un original, la firma está hecha con pintura, a veces con relieve; en una lámina forma parte de la imagen plana, con los mismos puntos que todo lo demás.</p>
 <h2>Paso 4: busca marcas de edición</h2>
-<p>Un número a lápiz como <b>25/200</b>, las letras <b>P.A.</b> o <b>AP</b> (prueba de artista), un timbre en seco en el margen, o palabras como «giclée», «edición limitada» o el nombre de un editor indican que es una impresión. Un certificado de autenticidad de una galería para una «edición» sobre lienzo también significa que es una lámina.</p>
+<p>Un número a lápiz como <b>25/200</b>, las letras <b>P.A.</b> (prueba de artista, AP en inglés), un timbre en seco en el margen, o palabras como «giclée», «edición limitada» o el nombre de un editor indican que es una impresión. Un certificado de autenticidad de una galería para una «edición» sobre lienzo también significa que es una lámina.</p>
 <h2>Paso 5: dale la vuelta</h2>
 <p>El lienzo antiguo es más oscuro y blando, y a menudo tiene manchas, etiquetas e inscripciones. Un lienzo nuevo de un blanco brillante, una trasera de cartón con un código de barras impreso o un sistema de colgar grapado sugieren un producto moderno. Nuestra guía sobre el reverso del cuadro explica qué significan las marcas más comunes.</p>
 <h2>Casos que confunden</h2>
@@ -600,7 +600,7 @@ dict(
     key="giclee-and-reproductions", kind="k2", lang="es", path="/es/es-original/giclee-y-reproducciones/",
     title="¿Qué es un giclée? Impresiones giclée y reproducciones",
     desc=("Qué significa giclée: una impresión de chorro de tinta sobre papel o lienzo. En qué se diferencian "
-          "giclée, oleografías y láminas retocadas de un cuadro original."),
+          "giclée, oleografías y láminas retocadas de un original."),
     h1="¿Qué es un giclée? Las reproducciones, explicadas",
     intro=("Un giclée (se pronuncia «yiclé») es una impresión de chorro de tinta de alta calidad, normalmente sobre "
            "papel de bellas artes o lienzo. La palabra suena importante, pero siempre describe una impresión, nunca "
@@ -763,8 +763,8 @@ dict(
 dict(
     key="back-of-the-painting", kind="k2", lang="es", path="/es/es-original/reverso-del-cuadro/",
     title="El reverso de un cuadro: etiquetas, sellos y marcas",
-    desc=("Qué te dice el reverso de un cuadro: etiquetas de galería y exposiciones, marcas de subasta, sellos "
-          "del lienzo, inscripciones y reentelados. Cómo leerlos y anotarlos."),
+    desc=("Qué te dice el reverso de un cuadro: etiquetas de galería y exposiciones, marcas de subasta, sellos, "
+          "inscripciones y reentelados. Cómo leerlos y anotarlos."),
     h1="El reverso de un cuadro: etiquetas, sellos y marcas",
     intro=("La parte de atrás de un cuadro suele ser más informativa que la de delante. Etiquetas, sellos, marcas "
            "de tiza e inscripciones se acumulan a lo largo de su vida y pueden revelar su edad, sus propietarios y "
@@ -1087,7 +1087,7 @@ dict(
 dict(
     key="find-a-painting-by-description", kind="k3", lang="es", path="/es/guias/buscar-un-cuadro-por-descripcion/",
     title="Buscar un cuadro por descripción cuando no tienes foto",
-    desc=("Cómo encontrar un cuadro describiéndolo: frases de búsqueda que funcionan, colecciones de museos, "
+    desc=("Cómo encontrar un cuadro describiéndolo: frases de búsqueda útiles, colecciones de museos, "
           "palabras clave de tema y estilo, iconografía y a quién preguntar."),
     h1="Cómo buscar un cuadro por descripción",
     intro=("¿Recuerdas un cuadro pero no tienes ninguna foto? Una descripción cuidadosa, las palabras clave "
@@ -1141,8 +1141,8 @@ dict(
 dict(
     key="unsigned-paintings", kind="k3", lang="es", path="/es/guias/cuadros-sin-firma/",
     title="Cuadros sin firma: cómo averiguar quién lo pintó",
-    desc=("Cómo investigar un cuadro sin firma: estilo, materiales, etiquetas, búsqueda por imagen y términos de "
-          "atribución como atribuido a, taller de, círculo de y según."),
+    desc=("Cómo investigar un cuadro sin firma: estilo, materiales, etiquetas, búsqueda por imagen y términos como "
+          "atribuido a, taller de, círculo de y según."),
     h1="Cuadros sin firma: cómo identificar al artista",
     intro=("Que falte la firma es normal, sobre todo en obras antiguas, y no significa que el cuadro carezca de "
            "importancia. Las atribuciones se hacen combinando muchos tipos de pruebas, y puedes empezar a reunirlas tú mismo."),
@@ -1192,3 +1192,242 @@ dict(
           "enmarcador puede desmontar el marco con seguridad para que lo compruebes.")],
     related=["find-the-artist-signature", "how-to-identify-a-painting", "painting-provenance"],
 ),
+dict(
+    key="painting-condition-checklist", kind="k3", lang="es", path="/es/guias/revisar-estado-de-un-cuadro/",
+    title="Estado de conservación de un cuadro: lista de revisión",
+    desc=("Lista paso a paso para revisar el estado de un cuadro: marco, lienzo, pintura, barniz, reverso y "
+          "restauraciones anteriores, y cuándo llamar a un restaurador."),
+    h1="Lista para revisar el estado de un cuadro",
+    intro=("Tanto si vas a comprar, heredar o asegurar un cuadro como si simplemente lo cuidas, una revisión "
+           "ordenada de su estado te ayuda a detectar problemas a tiempo y a describirlos con precisión a un experto."),
+    facts=[],
+    body="""<h2>Antes de empezar</h2>
+<p>Trabaja con buena luz uniforme sobre una mesa limpia y acolchada. Lávate y sécate las manos o ponte guantes de nitrilo. Ten a mano una linterna para la luz rasante, una lupa y el móvil para fotografiarlo todo. No toques la superficie pintada y, si hay pintura suelta, deja de manipular el cuadro y mantenlo en horizontal.</p>
+<h2>La lista</h2>
+<ol class="checks">
+<li><b>Marco.</b> ¿Está firme? ¿Las esquinas están sanas, los herrajes de colgar son resistentes y el cuadro está bien sujeto en el rebaje, pero sin apretar demasiado? Un cristal suelto o el yeso y el dorado rotos pueden dañar la obra.</li>
+<li><b>Planitud general.</b> Pon los ojos a la altura de la superficie. ¿El lienzo está plano y tenso, o está destensado, ondulado o abombado? ¿Hay abolladuras o pliegues, sobre todo a lo largo de los travesaños del bastidor?</li>
+<li><b>Rotos y agujeros.</b> Busca perforaciones, desgarros y parches antiguos, por delante y por detrás.</li>
+<li><b>Capa pictórica.</b> Con luz rasante, busca grietas, pintura abarquillada, levantada o que se desprende, y lagunas donde asoma la preparación o el lienzo.</li>
+<li><b>Barniz.</b> ¿Tiene un brillo uniforme? ¿Está amarillento, turbio, con velo blanco, rayado o desigual? ¿Hay suciedad, película de humo o cagadas de mosca encima?</li>
+<li><b>Restauraciones anteriores.</b> Busca zonas cuyo color o brillo no casa, estucos lisos en una superficie agrietada o manchas de pintura por encima de las grietas. Con luz ultravioleta, los retoques suelen verse como manchas oscuras; los restauradores la usan de forma rutinaria.</li>
+<li><b>El reverso.</b> Revisa el lienzo en busca de manchas, moho, daños de insectos, rotos, parches o reentelado. Revisa las cuñas del bastidor, las etiquetas y las inscripciones.</li>
+<li><b>Obras sobre papel.</b> Busca manchas de óxido (puntos marrones), paspartús amarillentos, decoloración por luz, ondulaciones, rotos, cintas adhesivas y moho.</li>
+<li><b>Tablas.</b> Busca grietas a lo largo de la veta, alabeo, agujeros de carcoma y pintura levantada en las juntas.</li>
+</ol>
+<h2>Qué significan los problemas habituales</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Señal</th><th>Significado probable</th><th>Urgencia</th></tr></thead>
+<tbody>
+<tr><td>Craquelado fino y estable</td><td>Envejecimiento normal</td><td>Vigilar</td></tr>
+<tr><td>Pintura abarquillada, levantada o que se desprende</td><td>La pintura se separa de la preparación</td><td>Alta: llama a un restaurador</td></tr>
+<tr><td>Velo blanco en el barniz</td><td>Pasmado o velo, a menudo por humedad</td><td>Media</td></tr>
+<tr><td>Tono general amarillo parduzco</td><td>Barniz envejecido y suciedad</td><td>Baja: estético, tratable</td></tr>
+<tr><td>Lienzo destensado u ondulado</td><td>Falta de tensión, cambios de humedad</td><td>Media</td></tr>
+<tr><td>Roto o agujero</td><td>Daño físico</td><td>De media a alta</td></tr>
+<tr><td>Moho o manchas algodonosas</td><td>Almacenaje húmedo</td><td>Alta: aíslalo y pide consejo</td></tr>
+<tr><td>Puntos marrones en el papel</td><td>Manchas de óxido (foxing)</td><td>De baja a media</td></tr>
+</tbody></table></div>
+<h2>Anota lo que encuentres</h2>
+<p>Redacta un informe breve con la fecha, las medidas del cuadro y la descripción de cada problema y su ubicación, por ejemplo «arriba a la izquierda, roto de 3 cm, parcheado por detrás». Añade fotos generales del anverso y el reverso, fotos con luz rasante y primeros planos. Repite la revisión cada uno o dos años y después de cada traslado, para ver si algo cambia. Notas de estado como estas son exactamente lo que piden aseguradoras, tasadores y restauradores.</p>
+<h2>Estado y valor</h2>
+<p>El estado influye mucho en el valor. Se espera un desgaste antiguo y honesto, pero los repintes extensos, una limpieza agresiva o un lienzo recortado respecto a su tamaño original pueden reducir mucho el valor. Por eso tasadores y casas de subastas describen el estado con detalle.</p>
+<h2>Lo que no debes hacer</h2>
+<ul>
+<li>No vuelvas a aplastar escamas, no pongas cinta en los rotos ni planches lienzos.</li>
+<li>No limpies, barnices ni retoques.</li>
+<li>No tenses las cuñas del bastidor a martillazos con el cuadro en el marco; consulta a un restaurador.</li>
+</ul>
+<p>Painting Identifier puede indicarte la técnica, la fecha y la historia de una obra conocida, lo que te ayuda a saber qué esperar de su edad, y puedes hacer preguntas de seguimiento. Para un informe de estado profesional, un tratamiento o una tasación, consulta a un restaurador o tasador cualificado.</p>""",
+    faq=[("¿Cómo sé si mi cuadro necesita restauración?",
+          "La pintura que se levanta o se desprende, los rotos, el moho, el lienzo abombado y los daños por agua "
+          "necesitan un restaurador. El barniz amarillento y la suciedad son estéticos y pueden esperar, pero un restaurador puede aconsejarte."),
+         ("¿Qué aspecto tiene el pasmado en un cuadro?",
+          "Un velo blanquecino y lechoso en el barniz o la pintura, a menudo tras exponerse a la humedad. Un "
+          "restaurador suele poder tratarlo; no intentes quitarlo frotando."),
+         ("¿Cómo detecto restauraciones anteriores?",
+          "Busca zonas con distinto color, brillo o textura, parches lisos en una superficie agrietada y pintura por "
+          "encima de las grietas. Un examen ultravioleta hecho por un restaurador revela mucho más.")],
+    related=["craquelure-cracks", "painting-care-and-cleaning", "photographing-paintings"],
+),
+dict(
+    key="photographing-paintings", kind="k3", lang="es", path="/es/guias/fotografiar-cuadros/",
+    title="Cómo fotografiar un cuadro: luz, reflejos y detalles",
+    desc=("Cómo fotografiar un cuadro con el móvil: luz uniforme, sin reflejos, encuadre recto, fotos con luz "
+          "rasante y de detalle, el reverso y la firma."),
+    h1="Cómo fotografiar un cuadro",
+    intro=("Una buena foto es la base para identificar, investigar, asegurar o vender un cuadro. Con un móvil, luz "
+           "de día y un poco de cuidado puedes hacer fotos nítidas, de color fiel y útiles para los expertos."),
+    facts=[],
+    body="""<h2>Prepara la luz</h2>
+<ul>
+<li><b>Luz de día suave.</b> La luz natural indirecta y abundante junto a una ventana, sin sol directo sobre el cuadro, es la buena luz más sencilla.</li>
+<li><b>Dos focos a 45 grados.</b> Para más control, coloca dos lámparas iguales a cada lado, cada una a unos 45 grados del cuadro, para una luz uniforme sin reflejos.</li>
+<li><b>Sin flash.</b> El flash integrado crea un punto caliente y reflejos, sobre todo en el barniz y el cristal.</li>
+<li><b>Evita la luz mezclada.</b> La luz de día más bombillas cálidas da un color desigual. Apaga las luces de la habitación si usas una ventana.</li>
+</ul>
+<h2>Encuadra la foto</h2>
+<ol class="checks">
+<li><b>De frente.</b> Coloca la cámara a la altura del centro del cuadro, con el objetivo paralelo a la superficie. Inclinarla deforma el rectángulo en un trapecio.</li>
+<li><b>Aléjate y usa un poco de zoom.</b> Usar zoom 2x desde más lejos reduce la distorsión del gran angular.</li>
+<li><b>Llena el encuadre.</b> Incluye el cuadro entero con un pequeño margen. Haz una foto con marco y otra recortada a la imagen.</li>
+<li><b>Que salga nítida.</b> Sujeta el móvil con las dos manos, apóyate en algo o usa un trípode y el temporizador.</li>
+<li><b>Revisa la exposición.</b> Toca para enfocar el cuadro y ajusta el brillo para que los blancos no se quemen y los oscuros no queden negros.</li>
+</ol>
+<h2>Cristal y reflejos</h2>
+<p>Los cuadros tras cristal reflejan a ti, tu móvil y la habitación. Oscurece la habitación detrás de ti, viste ropa oscura y desplázate un poco del centro hasta que el reflejo desaparezca, corrigiendo después la perspectiva. Si es seguro y la obra no es frágil, un enmarcador puede quitar el cristal. Nunca quites tú mismo el cristal de un pastel o de una obra frágil sobre papel.</p>
+<h2>Las fotos que piden los expertos</h2>
+<ul>
+<li><b>Anverso, cuadro completo</b>, con y sin marco.</li>
+<li><b>Luz rasante</b>: una luz lateral, casi paralela a la superficie, para mostrar textura, pincelada y grietas.</li>
+<li><b>Detalles</b>: rostros, manos, la firma, las inscripciones, las zonas dañadas.</li>
+<li><b>Reverso</b>: todo el reverso y cada etiqueta, sello e inscripción.</li>
+<li><b>Cantos</b>: los laterales del lienzo o la tabla, para mostrar pintura, tachuelas o grapas.</li>
+<li><b>Escala</b>: una foto con una regla o cinta métrica, y anota el alto y el ancho exactos.</li>
+</ul>
+<p>Para registros en los que el color importa, añade en una de las fotos una pequeña carta gris o de color en el borde del encuadre.</p>
+<h2>Fotos para identificar</h2>
+<p>Para las apps de identificación y las búsquedas inversas de imágenes, la foto más importante es una imagen recta, sin reflejos y recortada del cuadro completo. En Painting Identifier, haz la foto directamente o súbela desde tu galería; la app responde con el artista, la fecha, la técnica, el lugar, el periodo, la ubicación actual y la historia, y puedes hacer preguntas de seguimiento en el chat. En los museos, respeta las normas de fotografía y no uses nunca el flash.</p>
+<h2>Ordena tus archivos</h2>
+<p>Pon nombres claros a las fotos, como «paisaje-anverso.jpg» y «paisaje-reverso-etiqueta-1.jpg», y guárdalas con tus notas y medidas. Un buen conjunto de fotos sirve para el seguro, para la primera valoración de un tasador y como registro si el cuadro sufre daños o lo roban.</p>
+<h2>Errores habituales</h2>
+<ul>
+<li>Fotografiar en ángulo para evitar reflejos y no corregir nunca la distorsión.</li>
+<li>Usar filtros o modos belleza que alteran los colores.</li>
+<li>Fotografiar solo el anverso.</li>
+</ul>
+<p>Las fotos ayudan a un experto a decidir si merece la pena un examen más detallado, pero no sustituyen al examen en persona cuando están en juego la autenticidad o el valor. Para eso, consulta a un tasador o restaurador cualificado.</p>""",
+    faq=[("¿Cómo fotografío un cuadro sin reflejos?",
+          "Usa luz de día suave o dos lámparas a 45 grados, apaga el flash, oscurece la habitación detrás de ti y, "
+          "con obras tras cristal, desplázate un poco del centro y corrige luego la perspectiva."),
+         ("¿Qué fotos necesita un tasador?",
+          "Normalmente el anverso completo, el reverso, la firma, las etiquetas e inscripciones, primeros planos de "
+          "los daños y las medidas exactas. Las fotos con luz rasante también ayudan."),
+         ("¿Debo sacar el cuadro del marco para fotografiarlo?",
+          "Solo si es seguro y sencillo. Con obras antiguas o frágiles, consulta a un enmarcador. Nunca quites tú "
+          "mismo el cristal de pasteles u obras frágiles sobre papel.")],
+    related=["how-to-identify-a-painting", "find-a-painting-by-image", "painting-condition-checklist"],
+),
+dict(
+    key="art-appraisal-basics", kind="k3", lang="es", path="/es/guias/tasacion-de-cuadros/",
+    title="Tasación de arte: cómo tasar un cuadro paso a paso",
+    desc=("Cómo funciona la tasación de un cuadro: tipos de valor, cómo encontrar un tasador cualificado, "
+          "honorarios, estimaciones de subasta y señales de alarma."),
+    h1="Tasación de arte: cómo tasar un cuadro",
+    intro=("Una tasación es la opinión profesional sobre el valor de un cuadro con un fin concreto, elaborada por "
+           "alguien cualificado para darla. Saber cómo funcionan las tasaciones te ayuda a elegir al experto "
+           "adecuado y a obtener un resultado útil."),
+    facts=[],
+    body="""<h2>¿Tasación, estimación o autenticación?</h2>
+<ul>
+<li><b>Tasación.</b> Una opinión de valor formal, normalmente por escrito, para un fin y una fecha determinados, elaborada por un tasador a cambio de honorarios.</li>
+<li><b>Estimación de subasta.</b> La opinión de un especialista de subastas sobre el rango probable del precio de remate si la obra sale a subasta. A menudo gratuita, y dada con la esperanza de que se la confíes para vender.</li>
+<li><b>Autenticación.</b> La opinión experta sobre si la obra es de un artista concreto. A menudo es una cuestión aparte para un especialista reconocido en ese artista, y el tasador puede basarse en ella.</li>
+</ul>
+<h2>Distintos tipos de valor</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Tipo de valor</th><th>Uso habitual</th></tr></thead>
+<tbody>
+<tr><td>Valor de reposición para el seguro</td><td>Lo que costaría sustituirlo por una obra comparable en el mercado minorista; se usa para seguros</td></tr>
+<tr><td>Valor razonable de mercado</td><td>El precio entre un comprador y un vendedor dispuestos y razonablemente informados; se usa en herencias, impuestos y donaciones</td></tr>
+<tr><td>Valor de liquidación</td><td>Lo que podrías obtener neto de una venta en un plazo razonable, descontados los gastos</td></tr>
+</tbody></table></div>
+<p>El mismo cuadro puede tener valores bastante distintos según el fin. Los valores de seguro suelen ser más altos que lo que recibirías al vender.</p>
+<h2>Cómo encontrar un tasador cualificado</h2>
+<ul>
+<li>Busca la pertenencia a una asociación profesional reconocida con requisitos de formación y código ético, como la American Society of Appraisers, la Appraisers Association of America o la International Society of Appraisers en EE. UU., un tasador registrado en RICS en el Reino Unido o la asociación equivalente de tu país.</li>
+<li>En EE. UU., las tasaciones con fines fiscales suelen tener que seguir las normas USPAP (Uniform Standards of Professional Appraisal Practice).</li>
+<li>Elige a alguien especializado en pintura, idealmente en el periodo o la escuela correspondiente.</li>
+<li>Pregunta por su experiencia, titulación, honorarios y el formato del informe.</li>
+</ul>
+<h2>Honorarios y señales de alarma</h2>
+<p>Los tasadores éticos cobran una tarifa fija o por horas, nunca un porcentaje del valor tasado, que les daría interés en una cifra alta. Desconfía si un tasador:</p>
+<ul>
+<li>Se ofrece a comprar el cuadro que acaba de tasar.</li>
+<li>Da rápidamente una cifra alta sin ver la obra ni preguntar por su estado e historia.</li>
+<li>Cobra un porcentaje del valor o una gran suma por adelantado por «certificados de autenticidad».</li>
+<li>Te presiona para vender a través de un marchante concreto.</li>
+</ul>
+<h2>Cómo prepararte</h2>
+<ol class="checks">
+<li>Mide el cuadro (medidas de la imagen y del marco).</li>
+<li>Fotografía el anverso, el reverso, la firma, las etiquetas y los daños.</li>
+<li>Reúne documentos: facturas, cartas, catálogos de exposiciones, fotos antiguas del cuadro en casa, pólizas de seguro.</li>
+<li>Anota lo que sepas de su historia, incluidas las historias familiares.</li>
+<li>Apunta lo que hayas averiguado sobre el artista y la técnica.</li>
+<li>No limpies, repares ni vuelvas a enmarcar el cuadro antes.</li>
+</ol>
+<h2>Qué incluye una tasación por escrito</h2>
+<p>Un informe de tasación como es debido suele incluir una descripción de la obra (artista o atribución, título, técnica, medidas, firma), su estado, su procedencia, el fin y el tipo de valor, la fecha de referencia, el método y las ventas comparables usadas, la cualificación del tasador y las condiciones limitativas. Guárdalo con el resto de tus documentos y actualiza las tasaciones para el seguro cada pocos años, porque los mercados cambian.</p>
+<h2>Dónde encaja la identificación</h2>
+<p>Antes de pagar una tasación, ayuda saber qué tienes. Painting Identifier puede sugerir el artista, la fecha, la técnica y el periodo a partir de una foto y reconoce composiciones famosas, lo que te dice si un cuadro es copia de una obra conocida. Puedes hacer preguntas de seguimiento en el chat. La app no tasa ni autentica cuadros; esas cuestiones corresponden a un tasador cualificado.</p>""",
+    faq=[("¿Cuánto cuesta tasar un cuadro?",
+          "Depende del tasador, el país, el fin y la complejidad. Los tasadores serios cobran una tarifa fija o por "
+          "horas, no un porcentaje. Las casas de subastas suelen dar estimaciones de subasta gratuitas."),
+         ("¿Puedo tasar un cuadro por internet?",
+          "Algunos tasadores y casas de subastas dan opiniones preliminares a partir de fotos. Para tasaciones "
+          "formales, sobre todo de obras importantes, suele hacer falta un examen en persona."),
+         ("¿Una estimación de subasta es lo mismo que una tasación?",
+          "No. Una estimación de subasta prevé un rango probable de precio de venta en subasta. Una tasación es una "
+          "valoración formal para un fin concreto, como un seguro o una herencia."),
+         ("¿Los tasadores autentican cuadros?",
+          "Normalmente no por sí solos. La autenticación suele depender de especialistas reconocidos en el artista, "
+          "análisis científicos y la procedencia; el tasador se apoya en ello para valorar.")],
+    related=["is-my-painting-valuable", "painting-provenance", "photographing-paintings"],
+),
+dict(
+    key="painting-provenance", kind="k3", lang="es", path="/es/guias/procedencia-de-un-cuadro/",
+    title="Procedencia de un cuadro: cómo investigar su historia",
+    desc=("Qué es la procedencia y cómo investigar los propietarios de un cuadro: documentos, etiquetas, "
+          "subastas, archivos, el periodo 1933-1945 y arte robado."),
+    h1="Procedencia de un cuadro: cómo investigar su historia",
+    intro=("La procedencia es la historia documentada de los propietarios de un cuadro, desde el taller del "
+           "artista hasta hoy. Una procedencia clara respalda la atribución, aporta valor y te protege de comprar "
+           "arte robado o expoliado."),
+    facts=[],
+    body="""<h2>Por qué importa la procedencia</h2>
+<ul>
+<li><b>Atribución.</b> Una cadena de propietarios que se remonta al artista o a un coleccionista temprano respalda la atribución.</li>
+<li><b>Valor.</b> Propietarios ilustres, exposiciones y publicaciones aumentan el valor y la confianza del comprador.</li>
+<li><b>Titularidad legal.</b> Los cuadros robados o expoliados pueden ser reclamados por sus legítimos propietarios o herederos, incluso décadas después.</li>
+<li><b>Comprensión.</b> La historia de dónde ha estado un cuadro forma parte de su interés.</li>
+</ul>
+<h2>Empieza por lo que tienes</h2>
+<ol class="checks">
+<li><b>Lo que sabe la familia.</b> Anota quién lo tuvo, dónde colgaba y cómo se adquirió, con fechas aproximadas. Pregunta a los familiares mayores mientras puedas.</li>
+<li><b>Documentos.</b> Recibos, facturas, cartas, testamentos, inventarios, pólizas de seguro y fotos antiguas en las que se vea el cuadro en una habitación.</li>
+<li><b>El reverso.</b> Etiquetas de marchantes, exposiciones y casas de subastas, números de lote estarcidos, marcas de inventario e inscripciones. Fotografía y transcribe cada una.</li>
+</ol>
+<h2>Sigue el rastro</h2>
+<ul>
+<li><b>Marchantes.</b> Si hay una etiqueta de galería, busca el nombre de la galería; los archivos de algunos marchantes históricos se conservan en museos e institutos de investigación.</li>
+<li><b>Exposiciones.</b> Busca el título y el año de la exposición; muchos catálogos están digitalizados y citan a los prestadores.</li>
+<li><b>Subastas.</b> Los catálogos de subastas antiguos suelen indicar la procedencia, y las casas de subastas pueden confirmar una venta con sus registros.</li>
+<li><b>Catálogo razonado.</b> Para un artista conocido, el catálogo razonado suele recoger la procedencia, las exposiciones y la bibliografía de cada obra.</li>
+<li><b>Bibliotecas y archivos.</b> Las bibliotecas de arte y los archivos fotográficos de los institutos de historia del arte conservan libros de existencias de marchantes, catálogos de ventas y fotografías de obras.</li>
+</ul>
+<h2>El periodo de 1933 a 1945</h2>
+<p>Entre 1933 y 1945 se confiscaron, se vendieron bajo coacción o se expoliaron en Europa grandes cantidades de cuadros. Un hueco en la historia de un cuadro durante esos años, o una venta a través de ciertos marchantes o subastas de la época, exige una comprobación cuidadosa. Existen recursos especializados, como la base de datos de la German Lost Art Foundation, el Art Loss Register y proyectos nacionales de investigación de procedencia. Museos y casas de subastas revisan sistemáticamente estos periodos, y un investigador de procedencia puede ayudar con obras privadas.</p>
+<h2>Consulta los registros de arte robado</h2>
+<p>Antes de comprar, y al investigar una obra con una historia incompleta, consulta registros de arte robado como el Art Loss Register y, cuando proceda, las bases de datos policiales nacionales y la base de datos de obras de arte robadas de INTERPOL. Una búsqueda sin resultados no es una garantía, pero es una buena práctica.</p>
+<h2>Crea un expediente de procedencia</h2>
+<p>Guárdalo todo en un mismo lugar: fotos del anverso y el reverso, etiquetas transcritas, copias de documentos, una cronología de propietarios con fechas y fuentes, y notas sobre lo que sigue sin saberse. Sé honesto con los huecos. Tasadores, casas de subastas y compradores confían en un expediente que distingue los hechos documentados de la tradición familiar.</p>
+<h2>Errores habituales</h2>
+<ul>
+<li><b>Creerse las etiquetas sin más.</b> Las etiquetas pueden trasladarse o falsificarse; comprueba que coinciden con el cuadro.</li>
+<li><b>Confundir versiones.</b> Una procedencia encontrada en internet puede pertenecer a otra versión o a una copia de la misma composición.</li>
+<li><b>Certificados sin fundamento.</b> Un certificado del vendedor no es una procedencia.</li>
+</ul>
+<p>Para una obra conocida, Painting Identifier puede darte su historia y su ubicación actual a partir de una foto, y puedes hacer preguntas de seguimiento en el chat; esto te ayuda a comprobar si tu cuadro podría ser la misma obra o una copia. Para cuestiones legales, autenticidad y valor, consulta a un investigador de procedencia, a un tasador cualificado o a un abogado especializado en arte.</p>""",
+    faq=[("¿Qué es la procedencia en el arte?",
+          "La procedencia es el registro de la historia de propietarios de una obra, idealmente desde el artista "
+          "hasta hoy, documentado con registros de ventas, etiquetas, cartas, exposiciones y publicaciones."),
+         ("¿Cómo averiguo quién tuvo antes mi cuadro?",
+          "Empieza por los papeles familiares y las etiquetas del reverso, y después sigue a marchantes, "
+          "exposiciones y subastas en archivos, catálogos digitalizados y el catálogo razonado si existe."),
+         ("¿Por qué es importante el periodo de 1933 a 1945 para la procedencia?",
+          "Muchas obras de arte se confiscaron, se expoliaron o se vendieron bajo coacción en Europa en esos años. "
+          "Los huecos en ese periodo deben cotejarse con bases de datos de arte perdido y expoliado.")],
+    related=["back-of-the-painting", "art-appraisal-basics", "is-my-painting-valuable"],
+),
+]

@@ -7,7 +7,7 @@ dict(
     key="oil-painting", kind="k1", lang="pt", path="/pt/tecnicas-de-pintura/pintura-a-oleo/",
     title="Pintura a óleo: como reconhecer um quadro a óleo",
     desc=("Como saber se um quadro é a óleo: brilho, profundidade, empastes, rachaduras, tela e verso. Técnicas "
-          "parecidas, exemplos famosos e erros comuns na hora de checar."),
+          "parecidas, exemplos famosos e erros comuns ao checar."),
     h1="Pintura a óleo: como reconhecer",
     intro=("A tinta a óleo é pigmento aglutinado em um óleo secativo, quase sempre de linhaça, e domina a pintura "
            "de cavalete ocidental há mais de cinco séculos. A secagem lenta, a cor profunda e o jeito próprio de "
@@ -381,7 +381,7 @@ dict(
     key="ink-painting", kind="k1", lang="pt", path="/pt/tecnicas-de-pintura/pintura-a-nanquim/",
     title="Pintura a nanquim: como reconhecer a aguada oriental",
     desc=("Como reconhecer pintura a nanquim e aguada: pincel e tinta sobre papel ou seda, selos, montagens em "
-          "rolo e aguadas tonais. Rolos pintados x impressos, com exemplos."),
+          "rolo e aguadas. Rolos pintados x impressos, com exemplos."),
     h1="Pintura a nanquim: como reconhecer",
     intro=("A pintura a nanquim usa pincel e tinta, geralmente feita de fuligem aglutinada com cola animal, para "
            "criar desde linhas caligráficas nítidas até aguadas suaves e enevoadas. Ela é central nas tradições de "
@@ -567,7 +567,7 @@ dict(
 <h2>Passo 3: confira as laterais e a assinatura</h2>
 <p>Numa tela, olhe as laterais. Uma tela pintada à mão muitas vezes mostra tinta passando da borda, cobertura irregular, tecido preparado à mostra ou furos antigos de tachas. Uma tela impressa costuma ter a imagem cortada de forma limpa ou uma faixa espelhada da imagem envolvendo a lateral. Num original, a assinatura é feita com tinta, às vezes com relevo; numa impressão ela faz parte da imagem plana, com os mesmos pontos que todo o resto.</p>
 <h2>Passo 4: procure marcas de tiragem</h2>
-<p>Um número a lápis como <b>25/200</b>, as letras <b>P.A.</b> ou <b>AP</b> (prova de artista), um carimbo seco em relevo na margem ou palavras como “giclée”, “edição limitada” ou o nome de uma editora indicam que é uma impressão. Um certificado de autenticidade de galeria para uma “edição” em tela também significa impressão.</p>
+<p>Um número a lápis como <b>25/200</b>, as letras <b>P.A.</b> (prova de artista, AP em inglês), um carimbo seco em relevo na margem ou palavras como “giclée”, “edição limitada” ou o nome de uma editora indicam que é uma impressão. Um certificado de autenticidade de galeria para uma “edição” em tela também significa impressão.</p>
 <h2>Passo 5: vire o quadro</h2>
 <p>Tela antiga é mais escura, mais macia e muitas vezes tem manchas, etiquetas e inscrições. Uma tela novinha de um branco brilhante, um fundo de papelão com código de barras impresso ou um kit de pendurar grampeado sugerem um produto moderno. Nosso guia sobre o verso do quadro explica o que significam as marcas mais comuns.</p>
 <h2>Casos que confundem</h2>
@@ -981,3 +981,446 @@ dict(
           "Condições estáveis e moderadas são as melhores.")],
     related=["painting-condition-checklist", "craquelure-cracks", "oil-painting"],
 ),
+dict(
+    key="how-to-identify-a-painting", kind="k3", lang="pt", path="/pt/guias/como-identificar-um-quadro/",
+    title="Como identificar um quadro: guia passo a passo",
+    desc=("Como identificar um quadro por foto ou pessoalmente: apps, pesquisa reversa de imagem, assinatura, "
+          "técnica, etiquetas e bases de dados de museus, passo a passo."),
+    h1="Como identificar um quadro, passo a passo",
+    intro=("Esteja ele num museu, num livro ou no seu sótão, um quadro geralmente pode ser identificado seguindo "
+           "alguns passos em ordem. Comece pelas verificações mais rápidas e só parta para a pesquisa detalhada se precisar."),
+    facts=[],
+    body="""<h2>1. Tire uma boa foto</h2>
+<p>Tudo começa com uma imagem nítida. Fotografe o quadro de frente, preenchendo o enquadramento, com luz natural uniforme, sem flash e sem reflexos. Se estiver atrás de vidro, posicione-se levemente de lado para evitar o brilho. Depois faça closes da assinatura, das inscrições e do verso. Nosso guia para fotografar quadros tem mais detalhes.</p>
+<h2>2. Experimente um app de identificação</h2>
+<p>O Painting Identifier foi feito para este passo. Tire ou envie a foto e o app responde num chat com o artista, a data, a técnica, o local, o período, onde o quadro está hoje e sua história. Para uma obra famosa, como <b>O Grito</b>, de Munch, <b>Napoleão Cruzando os Alpes</b>, de David, ou <b>A Torre de Babel</b>, de Bruegel, muitas vezes essa é a resposta completa. Depois você pode fazer perguntas de acompanhamento: o que significam os símbolos, por que o artista o pintou ou o que mais ele fez. Para um quadro desconhecido, a descrição do estilo, do período e da técnica provável dá um ponto de partida.</p>
+<h2>3. Faça uma pesquisa reversa de imagem</h2>
+<p>Buscadores conseguem relacionar sua foto a imagens na internet. Google Lens, Bing Visual Search e TinEye funcionam de jeitos diferentes, então teste mais de um. Recorte a foto na área pintada. Uma correspondência no site de um museu ou num catálogo de leilão é uma pista forte; uma correspondência numa loja de pôsteres só diz que a composição é conhecida. Veja nosso guia para encontrar um quadro por imagem.</p>
+<h2>4. Leia a assinatura e as inscrições</h2>
+<p>Olhe nos cantos e ao longo das bordas, use luz rasante e fotografe o que encontrar. Pesquise o nome com a palavra “pintor” e grafias alternativas. Nosso guia de assinaturas explica monogramas e inscrições em latim como <b>pinxit</b> e <b>fecit</b>.</p>
+<h2>5. Identifique a técnica e o suporte</h2>
+<p>É óleo, acrílica, aquarela, guache, têmpera, pastel ou nanquim? Em tela, painel, papel ou cartão? A técnica estreita o intervalo de datas e o tipo de artista. Experimente nosso identificador de técnica e os guias de técnicas.</p>
+<h2>6. Examine o verso</h2>
+<p>Etiquetas de galerias, exposições e leilões, carimbos de fornecedores e anotações à mão podem trazer o nome do artista ou o título diretamente. Fotografe e transcreva tudo.</p>
+<h2>7. Verifique se é original</h2>
+<p>Se a obra é sua, descarte com lupa e luz rasante a possibilidade de ser impressão ou reprodução antes de gastar tempo pesquisando. Nosso teste original ou cópia leva poucos minutos.</p>
+<h2>8. Pesquise em bases de museus e leilões</h2>
+<p>Muitos museus publicam seus acervos on-line com busca por artista, tema e data, e muitas imagens de domínio público podem ser vistas de graça. Casas de leilão publicam catálogos de vendas anteriores. Se você tem um artista provável, um <b>catálogo raisonné</b>, a lista acadêmica de todas as obras conhecidas daquele artista, pode mostrar o seu quadro ou um relacionado.</p>
+<h2>9. Consulte um especialista</h2>
+<p>Se a pista apontar para um artista importante, ou se você precisar de certeza, procure um curador, um especialista de casa de leilões ou um avaliador independente. Leve suas fotos, medidas, anotações sobre o verso e qualquer documento.</p>
+<h2>Armadilhas comuns</h2>
+<ul>
+<li><b>Parar na primeira correspondência.</b> Uma pesquisa reversa que encontra a mesma composição pode estar mostrando um original famoso, enquanto você tem uma cópia.</li>
+<li><b>Confiar só na assinatura.</b> Nomes podem ser acrescentados depois ou pertencer a outro artista com o mesmo sobrenome.</li>
+<li><b>Limpar antes de identificar.</b> Não mexa na superfície; evidências e valor podem se perder.</li>
+</ul>
+<p>A identificação é educativa: nem o app nem as ferramentas on-line autenticam um quadro ou dão um valor. Para isso, consulte um avaliador ou restaurador qualificado.</p>""",
+    faq=[("Qual é o jeito mais rápido de identificar um quadro?",
+          "Tire uma foto nítida e de frente e use um app de identificação como o Painting Identifier; depois "
+          "confirme com uma pesquisa reversa de imagem e a página do acervo do museu."),
+         ("Dá para identificar um quadro sem assinatura?",
+          "Sim. Estilo, tema, técnica, etiquetas no verso e pesquisas de imagem podem levar a uma identificação. "
+          "Muitos quadros famosos não são assinados."),
+         ("Identificar um quadro diz se o meu é o original?",
+          "Não. Identificar a composição diz o que ela mostra e quem criou o original. Saber se o seu é o original, "
+          "uma cópia ou uma impressão exige exame e, em obras importantes, um especialista.")],
+    related=["find-a-painting-by-image", "find-a-painting-by-description", "original-vs-print"],
+),
+dict(
+    key="find-a-painting-by-image", kind="k3", lang="pt", path="/pt/guias/encontrar-quadro-por-imagem/",
+    title="Encontrar um quadro por imagem: pesquisa reversa de arte",
+    desc=("Como encontrar um quadro a partir de uma foto: pesquisa reversa com Google Lens, Bing e TinEye, um "
+          "app para identificar pinturas, bases de museus e dicas úteis."),
+    h1="Como encontrar um quadro por imagem",
+    intro=("Se você tem uma foto de um quadro, muitas vezes consegue descobrir título, artista e localização em "
+           "minutos. O segredo é dar às ferramentas de busca uma imagem limpa e saber interpretar o que elas devolvem."),
+    facts=[],
+    body="""<h2>Prepare a imagem</h2>
+<ul>
+<li><b>Recorte no quadro.</b> Tire a moldura, a parede e o entorno. As ferramentas comparam a imagem, não o ambiente.</li>
+<li><b>Endireite.</b> Corrija a perspectiva para o quadro ficar retangular, e não um trapézio. A maioria dos editores de foto do celular faz isso.</li>
+<li><b>Ajuste a luz.</b> Evite reflexos, flash e dominantes de cor fortes. Se precisar, refaça a foto com luz do dia.</li>
+<li><b>Teste detalhes.</b> Se a imagem inteira não der resultado, recorte uma figura, um rosto ou um prédio marcante e pesquise de novo.</li>
+</ul>
+<h2>Use um app para identificar pinturas</h2>
+<p>O Painting Identifier foi pensado para quadros, e não para imagens em geral. Tire ou envie uma foto e o app responde num chat com o artista, a data, a técnica, o local, o período, a localização atual e a história. Como você pode fazer perguntas de acompanhamento, dá para ir além do nome: perguntar o que a cena retrata, o que significam os símbolos ou que outras versões existem. <b>O Grito</b>, de Munch, por exemplo, existe em várias versões pintadas e em pastel e numa litografia.</p>
+<h2>Use a pesquisa reversa de imagem</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Ferramenta</th><th>Pontos fortes</th></tr></thead>
+<tbody>
+<tr><td>Google Lens</td><td>Índice enorme; bom com obras famosas e imagens visualmente parecidas</td></tr>
+<tr><td>Bing Visual Search</td><td>Índice diferente; muitas vezes acha outras fontes e páginas de compra</td></tr>
+<tr><td>TinEye</td><td>Encontra cópias exatas ou quase exatas de uma imagem, com a data em que apareceram on-line</td></tr>
+</tbody></table></div>
+<p>Teste as três, porque cada uma encontra correspondências que as outras deixam passar. Procure primeiro resultados de sites de museus, Wikimedia Commons, casas de leilão e fontes acadêmicas, que costumam trazer títulos, datas e medidas corretos.</p>
+<h2>Pesquise direto nos acervos de museus</h2>
+<p>Grandes museus como o Metropolitan Museum of Art, o Rijksmuseum, a National Gallery de Londres e o Art Institute of Chicago têm acervos on-line pesquisáveis, muitos com imagens de acesso aberto. Se você desconfia de um artista, navegue pelas obras dele ali. Wikidata e Wikimedia Commons também indexam um grande número de quadros de domínio público por artista e tema.</p>
+<h2>Leia os resultados com atenção</h2>
+<ul>
+<li><b>Mesma imagem, muitos sites.</b> Lojas de pôsteres e reproduções reaproveitam imagens de museus. Siga a trilha até a instituição dona do quadro.</li>
+<li><b>Parecido não é igual.</b> Resultados “visualmente semelhantes” podem ser quadros diferentes no mesmo estilo. Compare detalhes: número de figuras, posição dos objetos, assinatura.</li>
+<li><b>Versões e cópias.</b> Muitos artistas pintaram várias versões, e ateliês produziam réplicas. Confira medidas e técnica.</li>
+<li><b>O seu quadro x o famoso.</b> Se um quadro famoso de museu coincide com o seu, o seu é quase certamente uma cópia ou reprodução. Isso continua sendo uma informação útil.</li>
+</ul>
+<h2>Pesquise mais de uma vez</h2>
+<p>Os resultados mudam a cada recorte. Pesquise a imagem inteira, depois a figura central, depois um detalhe do fundo. Se o quadro for um retrato, um recorte do rosto pode achar outros retratos da mesma pessoa, o que às vezes leva ao artista.</p>
+<h2>Se nada bater</h2>
+<p>Muitos quadros, sobretudo de artistas pouco conhecidos ou regionais, nunca foram fotografados on-line. Passe para a assinatura, o verso do quadro e a técnica, e tente pesquisar por descrição usando tema, estilo e período provável. Comunidades on-line de historiadores da arte e colecionadores também podem ajudar se você postar fotos nítidas da frente, do verso e da assinatura.</p>
+<p>Lembre-se de que identificar não é autenticar. Se a sua pesquisa apontar para um artista importante, consulte um avaliador qualificado ou o especialista adequado antes de tirar conclusões sobre autenticidade ou valor.</p>""",
+    faq=[("O Google consegue identificar um quadro por foto?",
+          "O Google Lens muitas vezes reconhece quadros famosos e indica páginas sobre eles. Funciona melhor com uma "
+          "foto recortada, reta e sem reflexos, e pior com quadros desconhecidos."),
+         ("E se a pesquisa reversa não encontrar nada?",
+          "Tente recortar detalhes, outros buscadores e um app para identificar pinturas. Depois pesquise a "
+          "assinatura, as etiquetas do verso e o estilo, e procure por descrição nos acervos de museus."),
+         ("Dá para encontrar um quadro a partir de um print ou de um livro?",
+          "Sim. Um print de tela ou uma foto reta da página de um livro funcionam bem para identificar, desde que "
+          "estejam nítidos e sem distorção por reflexo ou pela curva da página.")],
+    related=["how-to-identify-a-painting", "find-a-painting-by-description", "photographing-paintings"],
+),
+dict(
+    key="find-a-painting-by-description", kind="k3", lang="pt", path="/pt/guias/encontrar-quadro-por-descricao/",
+    title="Encontrar um quadro pela descrição quando não há foto",
+    desc=("Como encontrar um quadro descrevendo-o: frases de busca que funcionam, acervos de museus, palavras de "
+          "tema e estilo, iconografia e a quem perguntar."),
+    h1="Como encontrar um quadro pela descrição",
+    intro=("Lembra de um quadro mas não tem nenhuma foto? Uma descrição cuidadosa, as palavras-chave certas e "
+           "algumas bases de dados especializadas podem levar você até ele, muitas vezes mais rápido do que imagina."),
+    facts=[],
+    body="""<h2>Anote o que você lembra</h2>
+<p>Antes de pesquisar, anote tudo o que conseguir lembrar, mesmo sem certeza:</p>
+<ul>
+<li><b>Tema:</b> quem ou o que aparece, quantas figuras, o que estão fazendo.</li>
+<li><b>Cenário:</b> paisagem, interior, mar, cidade, noite ou dia, estação do ano.</li>
+<li><b>Cores e clima:</b> escuro e dramático, claro e enevoado, vivo e chapado.</li>
+<li><b>Estilo:</b> realista, impressionista com pinceladas visíveis, muito detalhado, chapado e decorativo.</li>
+<li><b>Pistas de época:</b> roupas, prédios, navios, veículos.</li>
+<li><b>Contexto:</b> onde você viu (qual museu, cidade, livro, filme, capa de disco) e mais ou menos quando.</li>
+</ul>
+<h2>Frases de busca que funcionam</h2>
+<p>Os buscadores respondem melhor às palavras que um historiador da arte usaria. Combine termos de tema, época e estilo:</p>
+<ul>
+<li>“pintura mulher lendo carta perto da janela holandesa século XVII”</li>
+<li>“pintura naufrágio tempestade romantismo século XIX”</li>
+<li>“pintura torre muitos trabalhadores bíblica flamenga” (que leva a <b>A Torre de Babel</b>, de Bruegel)</li>
+<li>“pintura homem em cavalo empinado atravessando montanhas” (que leva a <b>Napoleão Cruzando os Alpes</b>, de David)</li>
+</ul>
+<p>Use os resultados de imagens para passar por muitos candidatos rapidamente. Acrescente ou tire um termo de cada vez: “óleo sobre tela”, “museu”, um século, um país ou um movimento.</p>
+<h2>Use termos iconográficos</h2>
+<p>Muitos quadros retratam histórias conhecidas da Bíblia, da mitologia ou da história, e elas têm títulos consagrados. Uma mulher segurando a cabeça de um homem numa bandeja é <b>Salomé</b> ou <b>Judite</b>; um anjo falando com uma mulher ajoelhada é a <b>Anunciação</b>; um grupo numa mesa comprida é a <b>Última Ceia</b>; uma caveira, uma vela apagada e frutas formam uma natureza-morta de <b>vanitas</b>. Pesquisar o título do tema mais um século estreita muito a busca. O sistema Iconclass, usado por muitos museus, classifica os temas em detalhe e ajuda a encontrar o termo certo.</p>
+<h2>Pesquise em acervos de museus</h2>
+<p>Se você sabe ou desconfia em que museu viu o quadro, pesquise no acervo on-line por palavra-chave, data e departamento. Grandes acervos como os do Metropolitan Museum of Art, do Rijksmuseum e da National Gallery de Londres permitem buscas por palavras em títulos e descrições. Se não souber o museu, use uma base mais ampla como Wikimedia Commons ou Wikidata, onde os quadros são marcados por tema e objetos retratados.</p>
+<h2>Pergunte a outras pessoas</h2>
+<p>Fóruns de história da arte e comunidades on-line dedicadas a identificar obras são surpreendentemente bons em reconhecer quadros por descrições. Publique a descrição completa, onde e quando você viu e o que já descartou. Balcões de informação de museus e bibliotecários também ajudam, principalmente com obras dos próprios acervos.</p>
+<h2>Quando tiver um candidato</h2>
+<p>Abra a página do museu sobre o quadro e compare os detalhes. Se encontrá-lo em exposição, num livro ou num pôster, fotografe e use o Painting Identifier: o app informa o artista, a data, a técnica, o período, onde ele está hoje e sua história, e você pode fazer perguntas de acompanhamento no chat. O app funciona a partir de uma foto, então ele é o próximo passo quando a busca por descrição encontrar uma imagem.</p>
+<h2>Armadilhas comuns</h2>
+<ul>
+<li><b>Confundir obras parecidas.</b> Artistas muitas vezes pintavam o mesmo tema várias vezes, e artistas diferentes pintaram as mesmas histórias.</li>
+<li><b>A memória engana.</b> Cores, tamanhos e detalhes mudam na lembrança. Seja flexível com as palavras-chave.</li>
+<li><b>Filmes e capas de disco.</b> Muitas imagens que as pessoas lembram são detalhes de quadros usados em capas ou filmes; pesquisar o filme ou o disco pode levar ao quadro.</li>
+</ul>
+<p>Se o quadro que você procura foi seu ou da sua família, acrescente fotos antigas, cartas e recibos à busca. Para rastrear a história e o valor de uma obra própria, consulte um pesquisador de procedência ou um avaliador qualificado.</p>""",
+    faq=[("Como encontrar um quadro se só lembro como ele era?",
+          "Pesquise combinando termos de tema, cenário, estilo e época, use a busca de imagens para passar pelos "
+          "resultados e pesquise em acervos de museus. Comunidades on-line de identificação de arte também ajudam."),
+         ("Quais palavras-chave ajudam a encontrar um quadro?",
+          "Combine o que aparece (tema, história), como ele é (estilo, cores), quando foi provavelmente feito "
+          "(século) e onde (país ou escola), mais a palavra “pintura”."),
+         ("O Painting Identifier encontra um quadro pela descrição?",
+          "O app funciona a partir de uma foto. Use primeiro uma busca por descrição para achar uma imagem e depois "
+          "fotografe ou envie para obter artista, data, técnica e história, e fazer perguntas.")],
+    related=["find-a-painting-by-image", "how-to-identify-a-painting", "unsigned-paintings"],
+),
+dict(
+    key="unsigned-paintings", kind="k3", lang="pt", path="/pt/guias/quadros-sem-assinatura/",
+    title="Quadros sem assinatura: como descobrir quem pintou",
+    desc=("Como pesquisar um quadro sem assinatura: estilo, materiais, etiquetas, busca por imagem e termos como "
+          "atribuído a, ateliê de, círculo de e segundo."),
+    h1="Quadros sem assinatura: como identificar o artista",
+    intro=("A falta de assinatura é normal, sobretudo em obras antigas, e não significa que o quadro não tenha "
+           "importância. Atribuições são feitas combinando vários tipos de evidência, e você mesmo pode começar a reuni-las."),
+    facts=[],
+    body="""<h2>Por que tantos quadros não são assinados</h2>
+<p>Antes do século XVIII, assinar estava longe de ser regra. Muitos pintores trabalhavam por encomenda, e o cliente sabia quem tinha feito a obra. Os ateliês produziam quadros em colaboração, sob o nome do mestre mas com muitas mãos. Retábulos, retratos e obras decorativas muitas vezes não tinham assinatura alguma. Mesmo depois, artistas deixavam sem assinatura esboços, estudos e obras que consideravam inacabadas. Assinaturas também podem ficar escondidas sob a moldura, se perder em restaurações antigas ou estar pintadas no verso.</p>
+<h2>Procure primeiro uma assinatura escondida</h2>
+<ul>
+<li>Olhe cada canto e as bordas com luz rasante.</li>
+<li>Peça a um moldureiro que retire a moldura para ver a faixa coberta.</li>
+<li>Verifique o verso da tela, as travessas do chassi e o painel em busca de inscrições.</li>
+<li>Um restaurador pode examinar a superfície com luz ultravioleta ou infravermelha, que às vezes revela inscrições apagadas ou repintadas.</li>
+</ul>
+<h2>Reúna outras evidências</h2>
+<ol class="checks">
+<li><b>Etiquetas e histórico.</b> Etiquetas de galerias, exposições e leilões, registros de família, recibos ou antigas listas de seguro muitas vezes trazem o nome do artista.</li>
+<li><b>Busca por imagem.</b> Faça uma pesquisa reversa de imagem e use o Painting Identifier, que sugere artista, data, técnica e período a partir de uma foto. Você pode fazer perguntas de acompanhamento, como quais pintores trabalharam num estilo parecido.</li>
+<li><b>Materiais.</b> Suporte, tela, chassi, pigmentos e técnica definem um intervalo de datas e às vezes uma região.</li>
+<li><b>Tema.</b> Paisagens locais, prédios reconhecíveis ou retratados podem apontar para um lugar e um círculo de artistas.</li>
+<li><b>Estilo e fatura.</b> O modo de pintar rostos, mãos, folhagens e céus é a base da conoisseurship, a comparação especializada de um quadro com obras documentadas.</li>
+</ol>
+<h2>Como as atribuições são descritas</h2>
+<p>Casas de leilão e museus usam um conjunto padrão de termos para expressar o grau de certeza de uma atribuição. Embora cada casa os defina em seu catálogo, os significados gerais são:</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Termo do catálogo</th><th>Significado geral</th></tr></thead>
+<tbody>
+<tr><td>Nome completo (ex.: Rembrandt van Rijn)</td><td>Na opinião do especialista, obra do artista</td></tr>
+<tr><td>Atribuído a</td><td>Provavelmente do artista, mas com menos certeza</td></tr>
+<tr><td>Ateliê de / Oficina de</td><td>Feito no ateliê do artista, possivelmente sob sua supervisão</td></tr>
+<tr><td>Círculo de</td><td>De mão desconhecida, muito ligada ao artista, da mesma época</td></tr>
+<tr><td>Seguidor de / À maneira de</td><td>No estilo do artista, por um pintor contemporâneo ou posterior</td></tr>
+<tr><td>Segundo / Cópia de</td><td>Cópia de uma obra conhecida do artista, de qualquer data</td></tr>
+</tbody></table></div>
+<p>As diferenças importam enormemente para o valor. Um quadro “segundo” um mestre pode valer uma pequena fração de um “atribuído a” esse mesmo mestre.</p>
+<h2>Expectativas realistas</h2>
+<p>Muitos quadros sem assinatura podem ser situados num período, numa região ou numa escola, como “escola holandesa, século XVII” ou “escola provincial inglesa, c. 1840”, sem nunca ganhar um nome. É um resultado legítimo e útil. Desconfie de quem atribui rapidamente um nome famoso a uma obra sem assinatura, principalmente se também quiser comprá-la ou vendê-la.</p>
+<h2>Quando chamar um especialista</h2>
+<p>Se as evidências apontarem para um artista conhecido, procure um especialista nesse artista ou período, o comitê ou pesquisador responsável pelo catálogo raisonné, se houver, ou uma casa de leilões de boa reputação. Um avaliador independente pode avaliar o quadro quando a atribuição estiver clara. O Painting Identifier oferece identificação educativa e não autentica obras.</p>""",
+    faq=[("Um quadro sem assinatura vale menos?",
+          "Não necessariamente. Muitos quadros importantes de grandes mestres não são assinados. O valor depende da "
+          "atribuição, da qualidade, do estado e da procedência, e a assinatura é só uma evidência entre outras."),
+         ("O que significa “círculo de” num quadro?",
+          "Significa que a obra foi pintada por um artista não identificado, da mesma época e muito ligado ao "
+          "artista citado, mas não pelo próprio artista."),
+         ("Uma assinatura pode estar escondida sob a moldura?",
+          "Sim. O rebaixo da moldura cobre uma faixa em volta da borda, e às vezes há assinaturas escondidas ali. Um "
+          "moldureiro pode retirar a moldura com segurança para você verificar.")],
+    related=["find-the-artist-signature", "how-to-identify-a-painting", "painting-provenance"],
+),
+dict(
+    key="painting-condition-checklist", kind="k3", lang="pt", path="/pt/guias/checklist-estado-de-conservacao/",
+    title="Estado de conservação de um quadro: checklist de inspeção",
+    desc=("Checklist passo a passo para inspecionar o estado de um quadro: moldura, tela, tinta, verniz, verso e "
+          "restaurações anteriores, e quando chamar um restaurador."),
+    h1="Checklist do estado de conservação de um quadro",
+    intro=("Seja para comprar, herdar, segurar ou simplesmente cuidar de um quadro, uma inspeção organizada do "
+           "estado ajuda você a perceber problemas cedo e a descrevê-los com precisão para um especialista."),
+    facts=[],
+    body="""<h2>Antes de começar</h2>
+<p>Trabalhe com luz boa e uniforme sobre uma mesa limpa e acolchoada. Lave e seque as mãos ou use luvas de nitrilo. Tenha à mão uma lanterna para luz rasante, uma lupa e o celular para fotografar tudo. Não toque na superfície pintada e, se houver tinta solta, pare de manusear o quadro e mantenha-o na horizontal.</p>
+<h2>O checklist</h2>
+<ol class="checks">
+<li><b>Moldura.</b> Está firme? Os cantos estão inteiros, as ferragens de pendurar são resistentes e o quadro está bem preso no rebaixo, sem apertar demais? Vidro solto ou gesso e douração quebrados podem danificar a obra.</li>
+<li><b>Planeza geral.</b> Coloque os olhos na altura da superfície. A tela está plana e esticada, ou frouxa, ondulada ou estufada? Há amassados ou vincos, sobretudo ao longo das travessas do chassi?</li>
+<li><b>Rasgos e furos.</b> Procure perfurações, rasgos e remendos antigos, pela frente e por trás.</li>
+<li><b>Camada de tinta.</b> Com luz rasante, procure rachaduras, tinta em concha, levantando ou descascando, e lacunas onde aparece a preparação ou a tela.</li>
+<li><b>Verniz.</b> O brilho é uniforme? Está amarelado, turvo, com véu branco, riscado ou manchado? Há sujeira, película de fumaça ou sujeira de mosca por cima?</li>
+<li><b>Restaurações anteriores.</b> Procure áreas cuja cor ou brilho não combina, massas lisas numa superfície rachada ou manchas de tinta por cima das rachaduras. Sob luz ultravioleta, retoques costumam aparecer como manchas escuras; restauradores usam isso rotineiramente.</li>
+<li><b>O verso.</b> Verifique na tela manchas, mofo, danos de insetos, rasgos, remendos ou reentelamento. Confira as cunhas do chassi, as etiquetas e as inscrições.</li>
+<li><b>Obras sobre papel.</b> Procure foxing (pontos marrons), passe-partouts amarelados, desbotamento pela luz, ondulações, rasgos, fitas adesivas e mofo.</li>
+<li><b>Painéis.</b> Procure fendas ao longo do veio, empenamento, furos de cupim e tinta levantando nas emendas.</li>
+</ol>
+<h2>O que os problemas comuns significam</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Sinal</th><th>Significado provável</th><th>Urgência</th></tr></thead>
+<tbody>
+<tr><td>Craquelê fino e estável</td><td>Envelhecimento normal</td><td>Acompanhar</td></tr>
+<tr><td>Tinta em concha, levantando ou descascando</td><td>Tinta se soltando da preparação</td><td>Alta: chame um restaurador</td></tr>
+<tr><td>Véu branco no verniz</td><td>Esbranquiçamento, muitas vezes por umidade</td><td>Média</td></tr>
+<tr><td>Tom geral amarelo-amarronzado</td><td>Verniz envelhecido e sujeira</td><td>Baixa: estético, tratável</td></tr>
+<tr><td>Tela frouxa ou ondulada</td><td>Perda de tensão, variações de umidade</td><td>Média</td></tr>
+<tr><td>Rasgo ou furo</td><td>Dano físico</td><td>De média a alta</td></tr>
+<tr><td>Mofo ou manchas felpudas</td><td>Armazenamento úmido</td><td>Alta: isole e peça orientação</td></tr>
+<tr><td>Pontos marrons no papel</td><td>Foxing</td><td>De baixa a média</td></tr>
+</tbody></table></div>
+<h2>Registre o que encontrar</h2>
+<p>Escreva um relatório curto com a data, as medidas do quadro e a descrição de cada problema e sua localização, por exemplo “canto superior esquerdo, rasgo de 3 cm, remendado no verso”. Acrescente fotos gerais da frente e do verso, fotos com luz rasante e closes. Repita a inspeção a cada um ou dois anos e depois de mudanças, para ver se algo está mudando. Anotações de estado como essas são exatamente o que seguradoras, avaliadores e restauradores pedem.</p>
+<h2>Estado e valor</h2>
+<p>O estado afeta muito o valor. Desgaste antigo e honesto é esperado, mas repinturas extensas, limpeza agressiva ou uma tela cortada do tamanho original podem reduzir bastante o valor. Por isso avaliadores e casas de leilão descrevem o estado em detalhe.</p>
+<h2>O que não fazer</h2>
+<ul>
+<li>Não aperte lascas de volta, não cole fita em rasgos nem passe ferro em telas.</li>
+<li>Não limpe, não envernize nem retoque.</li>
+<li>Não aperte as cunhas do chassi a marteladas com o quadro na moldura; consulte um restaurador.</li>
+</ul>
+<p>O Painting Identifier pode informar a técnica, a data e a história de uma obra conhecida, o que ajuda a entender o que esperar da idade dela, e você pode fazer perguntas de acompanhamento. Para um laudo profissional de estado, tratamento ou avaliação, consulte um restaurador ou avaliador qualificado.</p>""",
+    faq=[("Como saber se meu quadro precisa de restauração?",
+          "Tinta levantando ou descascando, rasgos, mofo, tela estufada e danos por água precisam de um restaurador. "
+          "Verniz amarelado e sujeira são estéticos e podem esperar, mas um restaurador pode orientar."),
+         ("Como é o esbranquiçamento num quadro?",
+          "Um véu esbranquiçado e leitoso no verniz ou na tinta, muitas vezes depois de exposição à umidade. "
+          "Geralmente um restaurador consegue tratar; não tente tirar esfregando."),
+         ("Como identificar restaurações anteriores?",
+          "Procure áreas com cor, brilho ou textura diferentes, manchas lisas numa superfície rachada e tinta por "
+          "cima das rachaduras. Um exame de ultravioleta feito por um restaurador revela muito mais.")],
+    related=["craquelure-cracks", "painting-care-and-cleaning", "photographing-paintings"],
+),
+dict(
+    key="photographing-paintings", kind="k3", lang="pt", path="/pt/guias/fotografar-quadros/",
+    title="Como fotografar um quadro: luz, reflexos e detalhes",
+    desc=("Como fotografar um quadro com o celular: luz uniforme, sem reflexos, enquadramento reto, fotos com luz "
+          "rasante e de detalhes, o verso e a assinatura."),
+    h1="Como fotografar um quadro",
+    intro=("Uma boa foto é a base para identificar, pesquisar, segurar ou vender um quadro. Com um celular, luz do "
+           "dia e um pouco de cuidado, você faz fotos nítidas, com cor fiel e úteis para especialistas."),
+    facts=[],
+    body="""<h2>Prepare a luz</h2>
+<ul>
+<li><b>Luz do dia suave.</b> Luz natural indireta e farta perto de uma janela, sem sol direto no quadro, é a boa luz mais simples.</li>
+<li><b>Duas luzes a 45 graus.</b> Para mais controle, coloque duas luminárias iguais, uma de cada lado, cada uma a uns 45 graus do quadro, para uma luz uniforme sem reflexos.</li>
+<li><b>Sem flash.</b> O flash embutido cria um ponto estourado e reflexos, principalmente no verniz e no vidro.</li>
+<li><b>Evite luz misturada.</b> Luz do dia mais lâmpadas quentes deixa a cor irregular. Apague as luzes do cômodo se estiver usando uma janela.</li>
+</ul>
+<h2>Enquadre a foto</h2>
+<ol class="checks">
+<li><b>De frente.</b> Posicione a câmera na altura do centro do quadro, com a lente paralela à superfície. Inclinar deforma o retângulo num trapézio.</li>
+<li><b>Afaste-se e use um pouco de zoom.</b> Usar zoom de 2x de mais longe reduz a distorção da grande-angular.</li>
+<li><b>Preencha o enquadramento.</b> Inclua o quadro inteiro com uma pequena margem. Faça uma foto com moldura e outra recortada na imagem.</li>
+<li><b>Mantenha nítido.</b> Segure o celular com as duas mãos, apoie-se em algo ou use um tripé e o temporizador.</li>
+<li><b>Confira a exposição.</b> Toque para focar no quadro e ajuste o brilho para que os brancos não estourem e os escuros não fiquem pretos.</li>
+</ol>
+<h2>Vidro e reflexos</h2>
+<p>Quadros atrás de vidro refletem você, o celular e o ambiente. Escureça o cômodo atrás de você, use roupa escura e saia um pouco do centro até o reflexo sumir, corrigindo a perspectiva depois. Se for seguro e a obra não for frágil, um moldureiro pode tirar o vidro. Nunca tire você mesmo o vidro de um pastel ou de uma obra frágil sobre papel.</p>
+<h2>As fotos que os especialistas querem</h2>
+<ul>
+<li><b>Frente, quadro inteiro</b>, com e sem moldura.</li>
+<li><b>Luz rasante</b>: uma luz lateral, quase paralela à superfície, para mostrar textura, pinceladas e rachaduras.</li>
+<li><b>Detalhes</b>: rostos, mãos, a assinatura, inscrições, áreas danificadas.</li>
+<li><b>Verso</b>: o verso inteiro e cada etiqueta, carimbo e inscrição.</li>
+<li><b>Laterais</b>: as bordas da tela ou do painel, para mostrar tinta, tachas ou grampos.</li>
+<li><b>Escala</b>: uma foto com régua ou fita métrica, e anote a altura e a largura exatas.</li>
+</ul>
+<p>Para registros em que a cor é crítica, inclua numa das fotos um pequeno cartão cinza ou de cores na borda do enquadramento.</p>
+<h2>Fotos para identificação</h2>
+<p>Para apps de identificação e pesquisas reversas de imagem, a foto mais importante é uma imagem reta, sem reflexos e recortada do quadro inteiro. No Painting Identifier, tire a foto direto ou envie uma da galeria; o app responde com o artista, a data, a técnica, o local, o período, a localização atual e a história, e você pode fazer perguntas de acompanhamento no chat. Em museus, respeite as regras de fotografia e nunca use flash.</p>
+<h2>Organize seus arquivos</h2>
+<p>Dê nomes claros às fotos, como “paisagem-frente.jpg” e “paisagem-verso-etiqueta-1.jpg”, e guarde-as com suas anotações e medidas. Um bom conjunto de fotos serve para o seguro, para a primeira olhada de um avaliador e como registro se o quadro for danificado ou roubado.</p>
+<h2>Erros comuns</h2>
+<ul>
+<li>Fotografar de lado para evitar reflexos e nunca corrigir a distorção.</li>
+<li>Usar filtros ou modos de beleza que alteram as cores.</li>
+<li>Fotografar só a frente.</li>
+</ul>
+<p>As fotos ajudam um especialista a decidir se vale a pena um exame mais detalhado, mas não substituem o exame pessoal quando autenticidade ou valor estão em jogo. Para isso, consulte um avaliador ou restaurador qualificado.</p>""",
+    faq=[("Como fotografar um quadro sem reflexo?",
+          "Use luz do dia suave ou duas luminárias a 45 graus, desligue o flash, escureça o cômodo atrás de você e, "
+          "em obras com vidro, saia um pouco do centro e corrija a perspectiva depois."),
+         ("Que fotos um avaliador precisa?",
+          "Geralmente a frente inteira, o verso, a assinatura, etiquetas e inscrições, closes dos danos e as medidas "
+          "exatas. Fotos com luz rasante também ajudam."),
+         ("Devo tirar o quadro da moldura para fotografar?",
+          "Só se for seguro e fácil. Para obras antigas ou frágeis, procure um moldureiro. Nunca tire você mesmo o "
+          "vidro de pastéis ou de obras frágeis sobre papel.")],
+    related=["how-to-identify-a-painting", "find-a-painting-by-image", "painting-condition-checklist"],
+),
+dict(
+    key="art-appraisal-basics", kind="k3", lang="pt", path="/pt/guias/avaliacao-de-quadros/",
+    title="Avaliação de arte: como avaliar um quadro passo a passo",
+    desc=("Como funciona a avaliação de um quadro: tipos de valor, como achar um avaliador qualificado, "
+          "honorários, estimativas de leilão e sinais de alerta."),
+    h1="Avaliação de arte: como avaliar um quadro",
+    intro=("Uma avaliação é a opinião profissional sobre o valor de um quadro para um fim específico, preparada por "
+           "alguém qualificado para dá-la. Entender como as avaliações funcionam ajuda você a escolher o especialista "
+           "certo e a obter um resultado útil."),
+    facts=[],
+    body="""<h2>Avaliação, estimativa ou autenticação?</h2>
+<ul>
+<li><b>Avaliação.</b> Uma opinião de valor formal, geralmente por escrito, para um fim e uma data declarados, preparada por um avaliador mediante honorários.</li>
+<li><b>Estimativa de leilão.</b> A visão de um especialista de leilões sobre a faixa provável do preço de arremate se a obra for a leilão. Muitas vezes gratuita, e dada na esperança de que você consigne a obra.</li>
+<li><b>Autenticação.</b> A opinião especializada sobre se a obra é de determinado artista. Muitas vezes é uma questão à parte, para um especialista reconhecido naquele artista, e o avaliador pode se basear nela.</li>
+</ul>
+<h2>Diferentes tipos de valor</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Tipo de valor</th><th>Uso típico</th></tr></thead>
+<tbody>
+<tr><td>Valor de reposição para seguro</td><td>Quanto custaria substituir por uma obra comparável no mercado varejista; usado para seguro</td></tr>
+<tr><td>Valor justo de mercado</td><td>O preço entre comprador e vendedor dispostos e razoavelmente informados; usado em inventários, impostos e doações</td></tr>
+<tr><td>Valor de liquidez</td><td>Quanto você receberia líquido numa venda em prazo razoável, descontados os custos</td></tr>
+</tbody></table></div>
+<p>O mesmo quadro pode ter valores bem diferentes conforme o fim. Valores de seguro costumam ser mais altos do que você receberia ao vender.</p>
+<h2>Como encontrar um avaliador qualificado</h2>
+<ul>
+<li>Procure filiação a uma entidade profissional reconhecida, com exigências de formação e código de ética, como a American Society of Appraisers, a Appraisers Association of America ou a International Society of Appraisers nos EUA, um avaliador registrado na RICS no Reino Unido ou a entidade equivalente no seu país.</li>
+<li>Nos EUA, avaliações para fins fiscais em geral devem seguir as normas USPAP (Uniform Standards of Professional Appraisal Practice).</li>
+<li>Escolha alguém especializado em pintura, de preferência no período ou na escola em questão.</li>
+<li>Pergunte sobre experiência, qualificações, honorários e o formato do laudo.</li>
+</ul>
+<h2>Honorários e sinais de alerta</h2>
+<p>Avaliadores éticos cobram um valor fixo ou por hora, nunca uma porcentagem do valor avaliado, o que lhes daria interesse num número alto. Desconfie se um avaliador:</p>
+<ul>
+<li>Se oferece para comprar o quadro que acabou de avaliar.</li>
+<li>Dá rapidamente um valor alto sem ver a obra nem perguntar sobre estado e histórico.</li>
+<li>Cobra uma porcentagem do valor ou uma taxa alta adiantada por “certificados de autenticidade”.</li>
+<li>Pressiona você a vender por meio de um marchand específico.</li>
+</ul>
+<h2>Como se preparar</h2>
+<ol class="checks">
+<li>Meça o quadro (tamanho da imagem e da moldura).</li>
+<li>Fotografe a frente, o verso, a assinatura, as etiquetas e os danos.</li>
+<li>Reúna documentos: recibos, cartas, catálogos de exposições, fotos antigas mostrando o quadro em casa, apólices de seguro.</li>
+<li>Anote o que você sabe da história dele, inclusive histórias de família.</li>
+<li>Registre o que descobriu sobre o artista e a técnica.</li>
+<li>Não limpe, conserte nem troque a moldura antes.</li>
+</ol>
+<h2>O que um laudo de avaliação contém</h2>
+<p>Um laudo de avaliação adequado geralmente inclui a descrição da obra (artista ou atribuição, título, técnica, medidas, assinatura), o estado, a procedência, o fim e o tipo de valor, a data de referência, o método e as vendas comparáveis usadas, as qualificações do avaliador e eventuais condições limitantes. Guarde-o com os outros documentos e atualize as avaliações para seguro a cada poucos anos, porque os mercados mudam.</p>
+<h2>Onde entra a identificação</h2>
+<p>Antes de pagar por uma avaliação, ajuda saber o que você tem. O Painting Identifier pode sugerir artista, data, técnica e período a partir de uma foto e reconhece composições famosas, o que mostra se um quadro é cópia de uma obra conhecida. Você pode fazer perguntas de acompanhamento no chat. O app não avalia nem autentica quadros; essas questões são para um avaliador qualificado.</p>""",
+    faq=[("Quanto custa avaliar um quadro?",
+          "Depende do avaliador, do país, do fim e da complexidade. Avaliadores sérios cobram um valor fixo ou por "
+          "hora, e não uma porcentagem. Casas de leilão muitas vezes dão estimativas de leilão gratuitas."),
+         ("Dá para avaliar um quadro on-line?",
+          "Alguns avaliadores e casas de leilão dão opiniões preliminares a partir de fotos. Para avaliações formais, "
+          "sobretudo de obras importantes, geralmente é preciso um exame presencial."),
+         ("Estimativa de leilão é o mesmo que avaliação?",
+          "Não. A estimativa de leilão prevê uma faixa provável de preço de venda em leilão. A avaliação é uma "
+          "valoração formal para um fim declarado, como seguro ou inventário."),
+         ("Avaliadores autenticam quadros?",
+          "Normalmente não sozinhos. A autenticação costuma depender de especialistas reconhecidos no artista, de "
+          "análises científicas e da procedência; o avaliador se apoia nisso ao avaliar.")],
+    related=["is-my-painting-valuable", "painting-provenance", "photographing-paintings"],
+),
+dict(
+    key="painting-provenance", kind="k3", lang="pt", path="/pt/guias/procedencia-de-um-quadro/",
+    title="Procedência de um quadro: como pesquisar a história dele",
+    desc=("O que é procedência e como pesquisar o histórico de donos de um quadro: documentos, etiquetas, "
+          "leilões, arquivos, o período 1933-1945 e arte roubada."),
+    h1="Procedência de um quadro: como pesquisar sua história",
+    intro=("Procedência é a história documentada dos donos de um quadro, do ateliê do artista até hoje. Uma "
+           "procedência clara sustenta a atribuição, agrega valor e protege você de comprar arte roubada ou saqueada."),
+    facts=[],
+    body="""<h2>Por que a procedência importa</h2>
+<ul>
+<li><b>Atribuição.</b> Uma cadeia de donos que remonta ao artista ou a um colecionador antigo sustenta a atribuição.</li>
+<li><b>Valor.</b> Donos ilustres, exposições e publicações aumentam o valor e a confiança do comprador.</li>
+<li><b>Titularidade legal.</b> Quadros roubados ou saqueados podem ser reivindicados pelos donos legítimos ou seus herdeiros, mesmo décadas depois.</li>
+<li><b>Compreensão.</b> A história de por onde um quadro passou faz parte do interesse dele.</li>
+</ul>
+<h2>Comece pelo que você tem</h2>
+<ol class="checks">
+<li><b>O que a família sabe.</b> Anote quem foi dono, onde ficava pendurado e como foi adquirido, com datas aproximadas. Pergunte aos parentes mais velhos enquanto é possível.</li>
+<li><b>Documentos.</b> Recibos, notas fiscais, cartas, testamentos, inventários, apólices de seguro e fotos antigas mostrando o quadro num cômodo.</li>
+<li><b>O verso.</b> Etiquetas de marchands, exposições e casas de leilão, números de lote em estêncil, marcas de inventário e inscrições. Fotografe e transcreva cada uma.</li>
+</ol>
+<h2>Siga a trilha</h2>
+<ul>
+<li><b>Marchands.</b> Se houver etiqueta de galeria, pesquise o nome dela; os arquivos de alguns marchands históricos estão em museus e institutos de pesquisa.</li>
+<li><b>Exposições.</b> Pesquise o título e o ano da exposição; muitos catálogos estão digitalizados e listam os emprestadores.</li>
+<li><b>Leilões.</b> Catálogos de leilões antigos muitas vezes trazem a procedência, e as casas de leilão podem confirmar uma venda pelos registros.</li>
+<li><b>Catálogo raisonné.</b> Para um artista conhecido, o catálogo raisonné costuma listar a procedência, as exposições e a bibliografia de cada obra.</li>
+<li><b>Bibliotecas e arquivos.</b> Bibliotecas de arte e arquivos fotográficos de institutos de história da arte guardam livros de estoque de marchands, catálogos de vendas e fotos de obras.</li>
+</ul>
+<h2>O período de 1933 a 1945</h2>
+<p>Entre 1933 e 1945, um grande número de quadros foi confiscado, vendido sob coação ou saqueado na Europa. Uma lacuna na história de um quadro nesses anos, ou uma venda por certos marchands ou leilões da época, exige verificação cuidadosa. Existem recursos especializados, como a base de dados da German Lost Art Foundation, o Art Loss Register e projetos nacionais de pesquisa de procedência. Museus e casas de leilão verificam esses períodos rotineiramente, e um pesquisador de procedência pode ajudar com obras particulares.</p>
+<h2>Consulte registros de arte roubada</h2>
+<p>Antes de comprar, e ao pesquisar uma obra com histórico incompleto, consulte registros de arte roubada como o Art Loss Register e, quando for o caso, bases de dados policiais nacionais e a base de obras de arte roubadas da INTERPOL. Uma busca sem resultados não é garantia, mas é uma boa prática.</p>
+<h2>Monte um dossiê de procedência</h2>
+<p>Guarde tudo num só lugar: fotos da frente e do verso, etiquetas transcritas, cópias de documentos, uma linha do tempo dos donos com datas e fontes, e notas sobre o que continua desconhecido. Seja honesto sobre as lacunas. Avaliadores, casas de leilão e compradores confiam num dossiê que separa fatos documentados de tradição familiar.</p>
+<h2>Armadilhas comuns</h2>
+<ul>
+<li><b>Aceitar etiquetas sem questionar.</b> Etiquetas podem ser trocadas de lugar ou falsificadas; confira se batem com o quadro.</li>
+<li><b>Confundir versões.</b> Uma procedência encontrada on-line pode pertencer a outra versão ou a uma cópia da mesma composição.</li>
+<li><b>Certificados sem fundamento.</b> Um certificado do vendedor não é procedência.</li>
+</ul>
+<p>Para uma obra conhecida, o Painting Identifier pode informar a história e a localização atual a partir de uma foto, e você pode fazer perguntas de acompanhamento no chat; isso ajuda a verificar se o seu quadro pode ser a mesma obra ou uma cópia. Para questões legais, autenticidade e valor, consulte um pesquisador de procedência, um avaliador qualificado ou um advogado especializado em arte.</p>""",
+    faq=[("O que é procedência na arte?",
+          "Procedência é o registro do histórico de donos de uma obra, idealmente do artista até hoje, documentado "
+          "por registros de venda, etiquetas, cartas, exposições e publicações."),
+         ("Como descobrir quem foi dono do meu quadro antes?",
+          "Comece pelos registros da família e pelas etiquetas do verso, depois siga marchands, exposições e leilões "
+          "em arquivos, catálogos digitalizados e no catálogo raisonné, se existir."),
+         ("Por que o período de 1933 a 1945 é importante para a procedência?",
+          "Muitas obras de arte foram confiscadas, saqueadas ou vendidas sob coação na Europa nesses anos. Lacunas "
+          "nesse período precisam ser verificadas em bases de dados de arte perdida e saqueada.")],
+    related=["back-of-the-painting", "art-appraisal-basics", "is-my-painting-valuable"],
+),
+]
