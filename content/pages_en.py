@@ -547,9 +547,9 @@ dict(
     title="Is My Painting an Original or a Print? How to Tell",
     desc='How to tell if a painting is original or a print: raking light, magnifier dot patterns, edges, signatures, edition numbers, the back and tricky look-alikes.',
     h1="Original or print? How to tell at home",
-    intro=("Most framed pictures in homes are reproductions, and modern printing can be very convincing. A torch, "
+    intro=("Most framed pictures in homes are reproductions, and modern printing can be very convincing. A flashlight, "
            "a magnifier and ten minutes of careful looking will usually tell you which you have."),
-    facts=[("Tools", "Torch or phone light, magnifier or phone macro, soft gloves"),
+    facts=[("Tools", "Flashlight or phone light, magnifier or phone macro, soft gloves"),
            ("Time", "10 to 15 minutes"),
            ("Key clue", "Printed dot patterns under magnification"),
            ("Next step", "Appraiser or conservator if it looks original")],
@@ -561,7 +561,7 @@ dict(
 <li><b>Continuous strokes</b>, with colors mixed inside a stroke, bristle marks, drips and trapped dust, mean paint applied by hand.</li>
 </ul>
 <h2>Step 2: use raking light</h2>
-<p>Hold a torch almost flat against the surface. Real brushwork casts small shadows that follow the forms in the image: a stroke shaping a cloud, a ridge along an arm. Many reproductions are printed on canvas and then brushed with clear gel to fake texture. That texture looks random, glossy and unrelated to what is painted underneath, and the printed dots stay visible between the ridges.</p>
+<p>Hold a flashlight almost flat against the surface. Real brushwork casts small shadows that follow the forms in the image: a stroke shaping a cloud, a ridge along an arm. Many reproductions are printed on canvas and then brushed with clear gel to fake texture. That texture looks random, glossy and unrelated to what is painted underneath, and the printed dots stay visible between the ridges.</p>
 <h2>Step 3: check the edges and the signature</h2>
 <p>On a canvas, look at the sides. A hand-painted canvas often shows paint lapping over the edge, uneven coverage, bare primed fabric or old tack holes. A printed canvas often has a clean, cut-off image or a mirrored strip of the picture wrapped around the edge. A signature on an original sits in paint, sometimes with texture; on a print it is part of the flat image, with the same dots as everything else.</p>
 <h2>Step 4: look for edition marks</h2>
@@ -580,7 +580,7 @@ dict(
 <p>Finding real paint means the painting was made by hand. It does not tell you who painted it, when, or what it is worth. Painting Identifier can help with the next step: photograph the work and the app suggests the artist, date, medium and period, or recognizes a famous composition, so you know if you are looking at a copy of a known work. It does not authenticate paintings. For attribution and value, take the work to a qualified appraiser, an auction house specialist or a paintings conservator.</p>""",
     faq=[("How can I tell if a painting is real without a magnifier?",
           "Use your phone camera zoomed in as far as possible, or the macro mode, on a smooth area. Combine it "
-          "with raking light from a torch to check whether the texture follows the image."),
+          "with raking light from a flashlight to check whether the texture follows the image."),
          ("Can a print be on canvas?",
           "Yes. Canvas giclées and canvas transfers are printed directly onto canvas and stretched like a "
           "painting, sometimes with added brushstrokes. Look for dots in smooth areas."),
@@ -708,7 +708,7 @@ dict(
     intro=("A painting's age is written in its materials as much as in its style. The canvas, the stretcher, the "
            "way it is fastened, the labels and even the pigments set limits on when it could have been made."),
     facts=[("Best clues", "Support, stretcher, fastenings, labels, pigments"),
-           ("Tools", "Torch, magnifier, camera"),
+           ("Tools", "Flashlight, magnifier, camera"),
            ("Limit", "Old materials can be reused; style can be copied"),
            ("Confirmation", "Conservator analysis or appraiser")],
     body="""<h2>Think in "not before" and "not after"</h2>
@@ -760,7 +760,7 @@ dict(
     intro=("The reverse of a painting is often more informative than the front. Labels, stamps, chalk marks and "
            "inscriptions build up over its life and can reveal its age, its owners and where it has been shown."),
     facts=[("Look for", "Labels, stamps, stencils, inscriptions, chalk marks"),
-           ("Tools", "Torch, phone camera, soft surface to lay the painting on"),
+           ("Tools", "Flashlight, phone camera, soft surface to lay the painting on"),
            ("Rule", "Never remove or clean labels"),
            ("Time", "15 to 30 minutes to photograph and record")],
     body="""<h2>How to examine the back safely</h2>
@@ -1186,7 +1186,7 @@ dict(
            "condition check helps you notice problems early and describe them accurately to an expert."),
     facts=[],
     body="""<h2>Before you start</h2>
-<p>Work in good, even light on a clean, padded table. Wash and dry your hands or wear nitrile gloves. Have a torch for raking light, a magnifier and your phone ready to photograph everything. Do not touch the painted surface, and if any paint is loose, stop handling the painting and keep it flat.</p>
+<p>Work in good, even light on a clean, padded table. Wash and dry your hands or wear nitrile gloves. Have a flashlight for raking light, a magnifier and your phone ready to photograph everything. Do not touch the painted surface, and if any paint is loose, stop handling the painting and keep it flat.</p>
 <h2>The checklist</h2>
 <ol class="checks">
 <li><b>Frame.</b> Is it secure? Are the corners sound, the hanging fittings strong, and the painting held firmly but not too tightly in the rebate? Loose glass or broken gesso and gilding can damage the picture.</li>
